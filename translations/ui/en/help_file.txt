@@ -24,13 +24,13 @@ page_area
 #------------------------------------------------------------------------------
 
 ITEM_LOAD	ITEM_QUICK	ITEM_AUTO
-	Load data from slot ${_curHelpNum}.
+	Load data from ${_curHelpNum}.
 
 ITEM_SAVE
-	Save data to slot ${_curHelpNum}.
+	Save data to ${_curHelpNum}.
 
 ITEM_VOICE
-	Play the bookmarked voice in slot ${_curHelpNum}.
+	Play the bookmarked voice (${_curHelpNum}).
 
 #------------------------------------------------------------------------------
 
@@ -46,6 +46,6 @@ EDIT_REMOVE
 #------------------------------------------------------------------------------
 
 HELP_COPY
-	Select the destination slot to copy ${_curHelpNum} to.
+	Select the destination to copy ${_curHelpNum} to.
 HELP_SWAP
-	Select the destination slot to swap with ${_curHelpNum}.
+	Select the destination to swap with ${_curHelpNum}.

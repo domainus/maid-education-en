@@ -973,7 +973,7 @@
       "speaker_en": "",
       "jp": "引き寄せられたことで、レイナの顔が間近になった。\\n人形のように美しい顔は表情一つ変わらず、レイナは淡々と説明する。",
       "jp_plain": "引き寄せられたことで、レイナの顔が間近になった。人形のように美しい顔は表情一つ変わらず、レイナは淡々と説明する。",
-      "en": "Drawn close by her grip, Reina's face was right beside mine. Her doll-like beauty did not flicker by a single expression as she explained matter-of-factly.",
+      "en": "Pulled close by her grip, I found Reina's face right beside mine. Her doll-like features did not shift by a single flicker of expression as she explained matter-of-factly.",
       "tags": []
     },
     {
@@ -1218,7 +1218,7 @@
       "speaker_en": "",
       "jp": "レイナの手が離れた途端、腕に痛みが走る。\\n思いの外レイナは強く、私の腕を掴んでいたようだ。",
       "jp_plain": "レイナの手が離れた途端、腕に痛みが走る。思いの外レイナは強く、私の腕を掴んでいたようだ。",
-      "en": "The instant her hand let go, a dull ache throbbed where she had held me. She had gripped my arm far more tightly than I realized.",
+      "en": "The instant her hand let go, a dull ache throbbed where she had held me. She had gripped my arm far more tightly than I had realized.",
       "tags": []
     },
     {
@@ -1444,7 +1444,7 @@
       "speaker_en": "",
       "jp": "だけど、今の私は%p-1;%fＭＳ ゴシック;――%p;%fuser;。\\nポイマンに買われたメイドだ。",
       "jp_plain": "だけど、今の私は――。ポイマンに買われたメイドだ。",
-      "en": "Yet who was I now—nothing more than a maid bought by Poiman.",
+      "en": "Yet who was I now? Nothing more than a maid bought by Poiman.",
       "tags": [
         "%p-1;",
         "%fＭＳ ゴシック;",
@@ -1713,7 +1713,7 @@
       "speaker_en": "",
       "jp": "ポイマンに教育を受けたことを隠すことに必死になって、\\n自分のことしか考えられなくなっていたことを痛感した。",
       "jp_plain": "ポイマンに教育を受けたことを隠すことに必死になって、自分のことしか考えられなくなっていたことを痛感した。",
-      "en": "It hit home how desperately consumed I had been with hiding what Poiman did to me, thinking of nothing but myself.",
+      "en": "It hit home how desperately consumed I had been with hiding what Poiman had done to me, thinking of nothing but myself.",
       "tags": []
     },
     {
@@ -2050,7 +2050,7 @@
       "speaker_en": "",
       "jp": "私はレイナに微笑んだ。泣きそうな顔を叱咤して。",
       "jp_plain": "私はレイナに微笑んだ。泣きそうな顔を叱咤して。",
-      "en": "Chiding my face when it threatened to crumple into tears, I offered Reina a composed smile.",
+      "en": "Steeling my face as it threatened to crumple into tears, I offered Reina a composed smile.",
       "tags": []
     },
     {
@@ -2218,7 +2218,7 @@
       "speaker_en": "",
       "jp": "倒れないようゆっくりと進む中、\\nふと、鏡に映る自分と目が合った。",
       "jp_plain": "倒れないようゆっくりと進む中、ふと、鏡に映る自分と目が合った。",
-      "en": "Stepping slowly so I would not collapse, my eyes happened to meet my own reflection in the mirror.",
+      "en": "Stepping slowly so I would not collapse, I happened to meet my own reflection in the mirror.",
       "tags": []
     },
     {
@@ -2295,7 +2295,7 @@
       "speaker_en": "",
       "jp": "瑠璃川の名に恥じない行いをやり遂げた私を、\\n私は誇らく思う。",
       "jp_plain": "瑠璃川の名に恥じない行いをやり遂げた私を、私は誇らく思う。",
-      "en": "I felt proud of myself for conducting myself in a manner worthy of the Rurikawa name.",
+      "en": "I felt proud of having conducted myself in a manner worthy of the Rurikawa name.",
       "tags": []
     },
     {
@@ -2379,7 +2379,7 @@
       "speaker_en": "",
       "jp": "そうして、ようやくベッドに辿り着くと、\\n私はやっと安心して眠りついた。",
       "jp_plain": "そうして、ようやくベッドに辿り着くと、私はやっと安心して眠りついた。",
-      "en": "At last reaching the bed, I finally sank into a peaceful sleep.",
+      "en": "Reaching the bed at last, I sank into a peaceful sleep.",
       "tags": []
     }
   ]

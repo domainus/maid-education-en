@@ -609,7 +609,7 @@
       "speaker_en": "",
       "jp": "『[水　の　妖　精,7]Ｎｙｍｐｈａｅａ』。\\n背景は水辺でもないけれど、この美しい人にふさわしい。",
       "jp_plain": "『水の妖精』。背景は水辺でもないけれど、この美しい人にふさわしい。",
-      "en": "\"Nymphaea\"—the Water Nymph. Though there is no waterside in the background, the title befits this lovely woman.",
+      "en": "\"Nymphaea\"—the Water Nymph. Though there was no waterside in the background, the title befitted this lovely woman.",
       "tags": []
     },
     {
@@ -830,7 +830,7 @@
       "speaker_en": "",
       "jp": "私はモロッコ皮の本たちの背を指でなぞる。\\nこの本は何人の手を経てきたのかと。",
       "jp_plain": "私はモロッコ皮の本たちの背を指でなぞる。この本は何人の手を経てきたのかと。",
-      "en": "I traced my fingers lightly across the spines of Morocco-leather volumes, wondering how many hands had held these books before.",
+      "en": "I traced my fingers lightly across the spines of the morocco-leather volumes, wondering how many hands had held these books before.",
       "tags": []
     },
     {
@@ -1706,7 +1706,7 @@
       "speaker_en": "",
       "jp": "「仮面でもつけていないと、立っていられない。\\n心がつぶれて、足元も砂になって崩れそう」",
       "jp_plain": "「仮面でもつけていないと、立っていられない。心がつぶれて、足元も砂になって崩れそう」",
-      "en": "\"Without a mask to hold me together, I couldn't even stand. My heart would crush inward, and the ground beneath my feet would crumble into sand.\"",
+      "en": "\"Without a mask to hold me together, I couldn't even stand. My heart would cave in, and the ground beneath my feet would crumble into sand.\"",
       "tags": []
     },
     {
@@ -2090,7 +2090,7 @@
       "speaker_en": "",
       "jp": "%p-1;%fＭＳ ゴシック;――%p;%fuser;二人は無言で、完璧な造作の花を選んで摘んだ。\\n主の食卓を飾るにふさわしいそれを、私に差し出した。",
       "jp_plain": "――二人は無言で、完璧な造作の花を選んで摘んだ。主の食卓を飾るにふさわしいそれを、私に差し出した。",
-      "en": "—Without another word, we chose and cut blooms of flawless form. She handed me the bouquet worthy of adorning our master's table.",
+      "en": "—Without another word, we chose and cut blooms of flawless form, and she handed me a bouquet worthy of adorning our master's table.",
       "tags": [
         "%p-1;",
         "%fＭＳ ゴシック;",
@@ -2119,7 +2119,7 @@
       "speaker_en": "",
       "jp": "──寄り添うことなく、離れていく二つの影。\\n私は食卓のための花を、レイナは貧弱な一輪を携えて。",
       "jp_plain": "──寄り添うことなく、離れていく二つの影。私は食卓のための花を、レイナは貧弱な一輪を携えて。",
-      "en": "—Two shadows drifting apart without ever drawing close. I carrying flowers for the dinner table; Reina carrying that one frail bloom.",
+      "en": "—Two shadows drifting apart without ever drawing close. I with flowers for the dinner table; Reina with that one frail bloom.",
       "tags": []
     },
     {

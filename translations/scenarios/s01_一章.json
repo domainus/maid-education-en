@@ -105,7 +105,7 @@
       "speaker_en": "",
       "jp": "近年の産業発達により作られた\\nガラス板や鉄筋を用いた最新の建物と、",
       "jp_plain": "近年の産業発達により作られたガラス板や鉄筋を用いた最新の建物と、",
-      "en": "Modern buildings erected through recent industrial advances using plate glass and iron reinforcement,",
+      "en": "Modern buildings erected through recent industrial advances, built with plate glass and iron reinforcement,",
       "tags": []
     },
     {
@@ -153,7 +153,7 @@
       "speaker_en": "",
       "jp": "四方八方に伸びる石畳の狭い路地は他国からの侵入者を防ぐために作られ、訪れた人は誰もが見上げてしまう大聖堂は、本来は国を守る砦であり、要塞の一つであった。",
       "jp_plain": "四方八方に伸びる石畳の狭い路地は他国からの侵入者を防ぐために作られ、訪れた人は誰もが見上げてしまう大聖堂は、本来は国を守る砦であり、要塞の一つであった。",
-      "en": "Narrow cobblestone alleys branching in every direction had been laid out to thwart foreign invaders, and the grand cathedral every visitor gazed up at in awe had originally stood as a bastion and stronghold defending the realm.",
+      "en": "Narrow cobblestone alleys branching in every direction were laid out to thwart invaders, and the grand cathedral every visitor gazed up at in awe had originally stood as a fortress defending the realm.",
       "tags": []
     },
     {
@@ -206,7 +206,7 @@
       "speaker_en": "",
       "jp": "商業が活性化したことで城塞都市から商業都市へと改名され、\\n街の守護の要でもあった大聖堂は平和と祈りの象徴となり、\\n今ではこの街の観光名所の一つとなった。",
       "jp_plain": "商業が活性化したことで城塞都市から商業都市へと改名され、街の守護の要でもあった大聖堂は平和と祈りの象徴となり、今ではこの街の観光名所の一つとなった。",
-      "en": "As commerce flourished, it shed the title of fortress city for that of commercial capital; the cathedral that had once anchored its defense became a symbol of peace and prayer, and now stood as one of the city's famous landmarks.",
+      "en": "As commerce flourished, it became a commercial city rather than a fortress; the cathedral that once anchored its defense turned into a symbol of peace and prayer, now one of its famed landmarks.",
       "tags": []
     },
     {
@@ -290,7 +290,7 @@
       "speaker_en": "",
       "jp": "そんなキッシュアは全て名門大貴族の領地を\\n統べるのは%p-1;%fＭＳ ゴシック;――",
       "jp_plain": "そんなキッシュアは全て名門大貴族の領地を統べるのは――",
-      "en": "And the one who presided over this grand city of Kishua, realm of illustrious noble houses, was—",
+      "en": "And the one who presided over this grand city of Kishua, domain of an illustrious noble house, was—",
       "tags": [
         "%p-1;",
         "%fＭＳ ゴシック;"
@@ -907,7 +907,7 @@
       "speaker_en": "",
       "jp": "後ろめたいことがあるから、驚きと動揺を隠せない。",
       "jp_plain": "後ろめたいことがあるから、驚きと動揺を隠せない。",
-      "en": "Because I had something to hide, I could not conceal my startlement and unease.",
+      "en": "Because I had something to hide, I could not conceal my alarm and unease.",
       "tags": []
     },
     {
@@ -1318,7 +1318,7 @@
       "speaker_en": "",
       "jp": "仕事。主の直々の命令なら光栄かも知れない。\\nお父様が執事を呼んで仕事の指示をしている姿を思い出す。\\n能力と人柄を信頼しているから頼むのだ。",
       "jp_plain": "仕事。主の直々の命令なら光栄かも知れない。お父様が執事を呼んで仕事の指示をしている姿を思い出す。能力と人柄を信頼しているから頼むのだ。",
-      "en": "A task. A direct command from the master might even be an honor. I recalled my father summoning our butler to give him orders—he entrusted them precisely because he trusted the man's ability and character.",
+      "en": "A task. A direct order from the master might even be an honor. I recalled Father summoning our butler to issue commands—he did so precisely because he trusted the man's skill and character.",
       "tags": []
     },
     {
@@ -1342,7 +1342,7 @@
       "speaker_en": "",
       "jp": "どんな仕事を任されるのだろう。やりがいがあればいいけれど。\\n代筆、通訳、簿記……必要なら覚えてみせる。\\nもちろん、最後までやり遂げる覚悟だ。",
       "jp_plain": "どんな仕事を任されるのだろう。やりがいがあればいいけれど。代筆、通訳、簿記……必要なら覚えてみせる。もちろん、最後までやり遂げる覚悟だ。",
-      "en": "What sort of work would he assign me? I hoped it would be something worthwhile. Correspondence, translation, bookkeeping... if I lacked the skill, I would master it. Naturally, I was resolved to see it through to the end.",
+      "en": "What work would he assign me? I hoped it would be worthwhile. Correspondence, translation, bookkeeping... whatever I lacked, I would master. Naturally, I was resolved to see it through.",
       "tags": []
     },
     {
@@ -1539,7 +1539,7 @@
       "speaker_en": "",
       "jp": "扉を前にして、そんなことに気付いた。\\n気付いた途端、胸の間に冷たい汗を感じた。",
       "jp_plain": "扉を前にして、そんなことに気付いた。気付いた途端、胸の間に冷たい汗を感じた。",
-      "en": "Standing before the door, the realization struck me. Instantly, cold sweat broke out between my breasts.",
+      "en": "Standing before the door, I was struck by that realization. Instantly, cold sweat broke out between my breasts.",
       "tags": []
     },
     {
@@ -1791,7 +1791,7 @@
       "speaker_en": "",
       "jp": "過剰なほど柔和に笑う姿に、笑い切ってはいない眼鏡の奥の光に、私は悟った。\\nきっと私にとって望ましくない何かが起きる。",
       "jp_plain": "過剰なほど柔和に笑う姿に、笑い切ってはいない眼鏡の奥の光に、私は悟った。きっと私にとって望ましくない何かが起きる。",
-      "en": "From that overly gentle smile, and the glint behind his glasses that never quite laughed along with it, I understood. Something I would not wish for was about to happen.",
+      "en": "From that overly gentle smile, and the unsmiling glint behind his glasses, I understood. Something I would not wish for was about to happen.",
       "tags": []
     },
     {

@@ -159,12 +159,19 @@ def norm_jp_preview_key(s: str) -> str:
 
 
 def build_save_preview_map(staging_dir: Path, glossary: dict) -> None:
-    """Emit lazy-loaded en_savepreview.tjs so pre-patch Japanese saves & Continue
-    popups automatically translate their stored JP chapter title and lastText preview.
+    """Emit lazy-loaded en_savepreview.tjs so pre-patch Japanese saves, Continue
+    popups, and Favorite Voices automatically translate stored JP text.
     """
     scn_dir = TRANSLATIONS_DIR / "scenarios"
     title_map = dict(glossary.get("chapter_titles", {}))
-    prefix_map: dict[str, str] = {}
+    speaker_map = {}
+    speaker_map.update(glossary.get("speakers", {}))
+    speaker_map.update(glossary.get("speaker_display_overrides", {}))
+    prefix_map: dict[str, str] = {
+        "ポイマンの音声を再生する": "Play Poiman's voice",
+        "ポイマンの音声を再生しない": "Mute Poiman's voice",
+    }
+    short_prefix_map: dict[str, str] = {}
     for tr_path in sorted(scn_dir.glob("*.json")):
         tr = json.loads(tr_path.read_text(encoding="utf-8"))
         for e in tr.get("entries", []):
@@ -176,18 +183,27 @@ def build_save_preview_map(staging_dir: Path, glossary: dict) -> None:
             key = norm_jp_preview_key(jp)
             if not key:
                 continue
-            # Store 12-char normalized prefix (and full short lines) for fast lookup
+            # Store longer 24-char prefix (or full short line) first to avoid collisions,
+            # plus 12-char fallback for truncated save previews.
+            k24 = key[:24]
+            if k24 not in prefix_map:
+                prefix_map[k24] = plain_en
             k12 = key[:12]
-            if k12 not in prefix_map:
-                prefix_map[k12] = plain_en
-            if len(key) < 12 and key not in prefix_map:
-                prefix_map[key] = plain_en
+            if k12 not in short_prefix_map:
+                short_prefix_map[k12] = plain_en
+    for k12, v in short_prefix_map.items():
+        if k12 not in prefix_map:
+            prefix_map[k12] = v
 
     lines = [
         "// Auto-generated English preview map for pre-patch Japanese saves / Continue popups",
         "global._enSaveTitleMap = %[",
     ]
     for k, v in title_map.items():
+        lines.append(f'\t"{tjs_escape(k)}" => "{tjs_escape(v)}",')
+    lines.append("];")
+    lines.append("global._enSaveSpeakerMap = %[")
+    for k, v in speaker_map.items():
         lines.append(f'\t"{tjs_escape(k)}" => "{tjs_escape(v)}",')
     lines.append("];")
     lines.append("global._enSavePreviewMap = %[")
@@ -221,8 +237,22 @@ try {
 	if (typeof global.SystemConfig == "Object") {
 		SystemConfig.gameContSuspendBootAskMessage = "Skip the title screen and continue from where you last left off?";
 		SystemConfig.EmergencyRebootFailed = "Failed to load resume data. Starting normally.";
+		SystemConfig.ErrorSaveSystemVars = "Failed to save system data.\n(${reason})";
+		SystemConfig.DisableWindowResizeTextFormat = "Fixed at ${w} x ${h} (${amp}F)";
+		SystemConfig.voiceClipRepairConfirm = "Voice clip index is corrupted. Attempt repair?\n(This may take a while depending on the number of clips.)";
+		SystemConfig.voiceClipRepairSkipped = "Starting without repair; the voice clip index will be reset.";
+		SystemConfig.voiceClipRepairComplete = "Repair complete.";
+		SystemConfig.voiceClipRepairFailed = "Repair failed. Starting with a reset index.\n(${_1})";
 	}
 } catch (e) {}
+
+addKagHookCallback("onAutoLabelStoreHook", function(info) {
+	try {
+		if (typeof info == "Object" && info !== null && typeof info.text == "String" && info.text.indexOf("スキップ中のため") >= 0) {
+			info.text = "▲ (History paused during Skip mode; resumes when Skip stops)";
+		}
+	} catch (e) {}
+} incontextof global);
 
 global._enPatchWalkMenu = function(item, enMenuMap) {
 	if (item === void || item === null) return;
@@ -379,12 +409,43 @@ addKagHookCallback("onKAGSetupMenuVisible", function(kag) {
 		if (typeof kag.aboutDialogConfig == "Object" && kag.aboutDialogConfig !== null) {
 			kag.aboutDialogConfig.title = "About";
 		}
+		if (typeof kag._saveBookMarkWithAskPrompt == "String") {
+			kag._saveBookMarkWithAskPrompt = "Save to ${index}${exist} (${curpage})?";
+		}
+		if (typeof kag._loadBookMarkWithAskPrompt == "String") {
+			kag._loadBookMarkWithAskPrompt = "Load ${index}${pagename}?";
+		}
+		if (typeof kag._errorInformMessageMap == "Object" && kag._errorInformMessageMap !== null) {
+			var em = kag._errorInformMessageMap;
+			em.savefail = "Could not save file (unable to open file or write-protected).";
+			em.loadfail = "Attempted to load save data from a different system.";
+			em.loadforce = %[ message:"Save data ID mismatch, but forcing load in debug mode.", caption:"Warning" ];
+			em.loadexception = "Save data could not be loaded, is corrupted, or is in an incompatible format (${_1}).";
+			em.initexception = "System variable data could not be loaded or is corrupted (${_1}).\nStarting with all settings reset.";
+			em.savemydoc = %[ message:"No write permission in the game folder. Saving data under Documents instead.", caption:"Information" ];
+			em.readonly = %[ message:"No write permission to save files. Running in Read-Only Mode.", caption:"Warning" ];
+			em.gamefatal = "A fatal error has occurred.\nDepending on the severity, gameplay may become unstable\nor progress flags may be lost.";
+			em.nobmpmem = "Failed to allocate memory for bitmap.\nRestart the game and attempt to recover?";
+			em.tracelog = "*To help resolve this issue, please share the details below with support\n(Press Ctrl+C to copy this message to the clipboard)";
+			em.btn_yes = "Yes";
+			em.btn_no = "No";
+			em.btn_ok = "OK";
+			em.btn_cancel = "Cancel";
+			em.btn_retry = "Retry";
+			em.btn_abort = "Abort";
+			em.btn_ignore = "Ignore";
+			em.btn_continue = "Continue";
+			em.btn_try = "Try Again";
+			em.press_title = "- Press \"${_1}\" to return to the Title screen.";
+			em.press_exit = "- Press \"${_1}\" to force-exit the game.";
+			em.press_reboot = "- Press \"${_1}\" to restart the game.";
+			em.press_restore = "- Press \"${_1}\" to restart and attempt to resume gameplay.";
+		}
 		if (typeof global._enOrigGetSysLang == "undefined" && typeof global.GetSystemLangMessage == "Object") {
 			global._enOrigGetSysLang = global.GetSystemLangMessage;
 			global._enSysLangMap = %[
 				"DialogOK" => "OK",
 				"DialogCancel" => "Cancel",
-				"SaveCommentDialog" => "Edit Comment (${num})",
 				"EditStickyLabelComment" => "Comment:",
 				"EditStickyLabelIcon" => "Icon:",
 				"PanicModeConfirm" => "Confirm",
@@ -394,13 +455,21 @@ addKagHookCallback("onKAGSetupMenuVisible", function(kag) {
 				"LangChangeConfirm" => "Return to the title screen to apply changes?",
 				"GamePadFailed" => "Could not enable gamepad because the plugin is not loaded.",
 				"MenuTreeSeparator" => " / ",
+				"D3DFail" => "Failed to initialize DirectX. The latest version of DirectX is required: ${message}",
+				"Live2D" => "Failed to initialize Live2D: ${message}",
+				"Skia" => "Failed to initialize Skia: ${message}",
 			];
 			global.GetSystemLangMessage = function(key, def) {
-				if (typeof key == "String" && global._enSysLangMap[key] !== void) {
-					return global._enSysLangMap[key];
+				if (typeof key == "String") {
+					if (key == "SaveCommentDialog") {
+						return (typeof def == "String" && def.indexOf("%s") >= 0) ? "Edit Comment (%s)" : "Edit Comment (${num})";
+					}
+					if (global._enSysLangMap[key] !== void) {
+						return global._enSysLangMap[key];
+					}
 				}
 				return global._enOrigGetSysLang(key, def);
-			};
+			} incontextof global;
 		}
 		if (typeof global._enOrigAskYesNo == "undefined" && typeof global.askYesNo == "Object") {
 			global._enOrigAskYesNo = global.askYesNo;
@@ -440,7 +509,7 @@ addKagHookCallback("onKAGSetupMenuVisible", function(kag) {
 					}
 				}
 				return global._enOrigAskYesNo(m2, c2, yesfunc, nofunc, param, done);
-			};
+			} incontextof global;
 		}
 		if (typeof global._enOrigInputString == "undefined" && typeof System.inputString == "Object") {
 			global._enOrigInputString = System.inputString;
@@ -454,19 +523,19 @@ addKagHookCallback("onKAGSetupMenuVisible", function(kag) {
 				}
 				if (typeof p2 == "String") {
 					if (p2 == "0(内接)～100(外接)を入力") p2 = "Enter a value from 0 (Fit) to 100 (Fill):";
-					else if (p2.indexOf("のコメントを編集") >= 0) p2 = "Edit comment for slot " + p2.replace("のコメントを編集", "").trim() + ":";
+					else if (p2.indexOf("のコメントを編集") >= 0) p2 = "Edit comment for " + p2.replace("のコメントを編集", "").trim() + ":";
 				}
 				return global._enOrigInputString(c2, p2, initial);
-			};
+			} incontextof global;
 		}
-		// Localize pre-patch Japanese save & Continue popup chapter titles and preview text on the fly
+		// Localize pre-patch Japanese save, Continue popup, Edit Comment, and Favorite Voice preview text on the fly
 		if (typeof global._enSavePreviewHooked == "undefined" && typeof global.SystemConfig == "Object" && typeof SystemConfig.qlpopupTextMap == "Object") {
 			global._enSavePreviewHooked = true;
 			global._enEnsureSavePreviewMap = function() {
 				if (typeof global._enSavePreviewMap == "undefined") {
 					try { Scripts.execStorage("en_savepreview.tjs"); } catch (e) {}
 				}
-			};
+			} incontextof global;
 			global._enTranslateSaveTitle = function(t) {
 				if (typeof t != "String" || t == "") return t;
 				global._enEnsureSavePreviewMap();
@@ -474,7 +543,15 @@ addKagHookCallback("onKAGSetupMenuVisible", function(kag) {
 					return global._enSaveTitleMap[t];
 				}
 				return t;
-			};
+			} incontextof global;
+			global._enTranslateSpeakerName = function(n) {
+				if (typeof n != "String" || n == "") return n;
+				global._enEnsureSavePreviewMap();
+				if (typeof global._enSaveSpeakerMap == "Object" && global._enSaveSpeakerMap[n] !== void) {
+					return global._enSaveSpeakerMap[n];
+				}
+				return n;
+			} incontextof global;
 			global._enTranslateSaveText = function(t) {
 				if (typeof t != "String" || t == "") return t;
 				// Fast path: pure ASCII needs no lookup
@@ -483,31 +560,79 @@ addKagHookCallback("onKAGSetupMenuVisible", function(kag) {
 					if (#(t.charAt(i)) > 0x7F) { hasNonAscii = true; break; }
 				}
 				if (!hasNonAscii) return t;
+				// Translate voice playlist labels ("【プレイリスト】\n（N個のボイス）")
+				if (t.indexOf("【プレイリスト】") >= 0) {
+					var m = /([0-9]+)個のボイス/.match(t);
+					if (m.count >= 2) {
+						var cnt = +m[1];
+						return "[Playlist]\n(" + m[1] + (cnt == 1 ? " voice)" : " voices)");
+					}
+					return "[Playlist]";
+				}
 				global._enEnsureSavePreviewMap();
 				if (typeof global._enSavePreviewMap != "Object") return t;
 				var norm = t.replace(/[\r\n\t 　…]+/g, "");
-				var k = norm.length > 12 ? norm.substr(0, 12) : norm;
-				if (global._enSavePreviewMap[k] !== void) {
-					return global._enSavePreviewMap[k];
+				if (global._enSavePreviewMap[norm] !== void) {
+					return global._enSavePreviewMap[norm];
+				}
+				if (norm.length > 24) {
+					var k24 = norm.substr(0, 24);
+					if (global._enSavePreviewMap[k24] !== void) {
+						return global._enSavePreviewMap[k24];
+					}
+				}
+				var k12 = norm.length > 12 ? norm.substr(0, 12) : norm;
+				if (global._enSavePreviewMap[k12] !== void) {
+					return global._enSavePreviewMap[k12];
 				}
 				return t;
-			};
+			} incontextof global;
 			var qm = SystemConfig.qlpopupTextMap;
 			global._enOrigQlTitle = qm.title;
-			qm.title = function(info) {
+			qm.title = function(info, idx) {
 				var v = "";
-				if (typeof global._enOrigQlTitle == "Object") v = global._enOrigQlTitle(info);
+				if (typeof global._enOrigQlTitle == "Object") v = global._enOrigQlTitle(info, idx);
 				else if (info !== void && info !== null && typeof global._enOrigQlTitle == "String") v = info[global._enOrigQlTitle];
 				else if (info !== void && info !== null) v = info.title;
 				return global._enTranslateSaveTitle(v);
-			};
+			} incontextof global;
 			global._enOrigQlText = qm.text;
-			qm.text = function(info) {
+			qm.text = function(info, idx) {
 				var v = "";
-				if (typeof global._enOrigQlText == "Object") v = global._enOrigQlText(info);
+				if (typeof global._enOrigQlText == "Object") v = global._enOrigQlText(info, idx);
 				else if (info !== void && info !== null) v = (info.comment != "" ? info.comment : info.lastText);
 				return global._enTranslateSaveText(v);
-			};
+			} incontextof global;
+			// Localize Favorite Voice & Voice Playlist slot previews
+			if (typeof SystemConfig.voiceClipPopupTextMap == "Object" && SystemConfig.voiceClipPopupTextMap !== null) {
+				var vm = SystemConfig.voiceClipPopupTextMap;
+				global._enOrigVcText = vm.text;
+				vm.text = function(info, idx) {
+					if (info === void || info === null) return void;
+					var rawTxt = info.text;
+					if (typeof rawTxt == "String" && rawTxt != "") {
+						if (rawTxt.indexOf("【プレイリスト】") >= 0) {
+							return global._enTranslateSaveText(rawTxt);
+						}
+						var trTxt = global._enTranslateSaveText(rawTxt);
+						var spk = info.name;
+						if (typeof spk == "String" && spk != "") {
+							return "[" + global._enTranslateSpeakerName(spk) + "] " + trTxt;
+						}
+						return trTxt;
+					}
+					if (typeof global._enOrigVcText == "Object") return global._enOrigVcText(info, idx);
+					return void;
+				} incontextof global;
+			}
+			// Localize Edit Comment initial text when SaveLoadBase.getCommentText falls back to JP lastText
+			if (typeof global._enOrigEditCommentText == "undefined" && typeof global.EditCommentText == "Object") {
+				global._enOrigEditCommentText = global.EditCommentText;
+				global.EditCommentText = function(prompt, text, title, dlg, opt) {
+					var t2 = (typeof text == "String") ? global._enTranslateSaveText(text) : text;
+					return global._enOrigEditCommentText(prompt, t2, title, dlg, opt);
+				} incontextof global;
+			}
 		}
 	} catch (e) {}
 }, 1);
@@ -523,6 +648,8 @@ addKagHookCallback("onKAGSetupMenuVisible", function(kag) {
     default_src = next((extracted_root / "_hxv4_hash" / "F051058EFED71C42").glob("0000006f_*.txt"))
     default_text = default_src.read_bytes()[2:].decode("utf-16le")
     replacements = [
+        ('配信外シーンをスキップしました', 'Skipped non-streamable scene.'),
+        ('配信外シーンのためＱロード不可', 'Cannot Quick-Load non-streamable scene.'),
         ('※配信対象外', '*Not available in Stream Mode'),
         ('テキストとオートモード速度のサンプルです\\n１２３４５６７８９０１２３４５６７８９０',
          'Sample text for message speed and auto-mode timing.\\nThe quick brown fox jumps over the lazy dog.'),

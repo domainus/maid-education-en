@@ -16,7 +16,7 @@
       "speaker_en": "",
       "jp": "……疲れを感じる。\\nそれにそろそろ小腹が空く時間。",
       "jp_plain": "……疲れを感じる。それにそろそろ小腹が空く時間。",
-      "en": "...I felt weary. And it was nearly time for my stomach to grow empty as well.",
+      "en": "...I felt weary. And it was nearly the hour when hunger began to creep in as well.",
       "tags": []
     },
     {
@@ -244,7 +244,7 @@
       "speaker_en": "",
       "jp": "実家で食べた味わいを思い出した。そういえば長く食べていない。懐かしい味。",
       "jp_plain": "実家で食べた味わいを思い出した。そういえば長く食べていない。懐かしい味。",
-      "en": "I remembered their flavor from my family's estate. Come to think of it, I hadn't tasted them in so long. Such a nostalgic flavor.",
+      "en": "I remembered how they tasted back at my family's estate. Come to think of it, I hadn't had them in so long. Such a nostalgic flavor.",
       "tags": []
     },
     {
@@ -772,7 +772,7 @@
       "speaker_en": "",
       "jp": "「大丈夫……。\\nすごく思い悩んでいるようだけど、何かあった？」",
       "jp_plain": "「大丈夫……。すごく思い悩んでいるようだけど、何かあった？」",
-      "en": "\"I'm quite alright... You seemed deeply troubled. Has something happened?\"",
+      "en": "\"I'm quite all right... You seemed deeply troubled. Has something happened?\"",
       "tags": []
     },
     {
@@ -1228,7 +1228,7 @@
       "speaker_en": "",
       "jp": "ここに来てだいぶ経つというのに、『お肉が分厚い』『服にお金かかってる』『シーツが新品』なんて何事にも感動されたら覚えてしまう。",
       "jp_plain": "ここに来てだいぶ経つというのに、『お肉が分厚い』『服にお金かかってる』『シーツが新品』なんて何事にも感動されたら覚えてしまう。",
-      "en": "Even though she had been here quite some time now, she still marveled at everything—\"The meat is so thick!\" \"These clothes must cost a fortune!\" \"The sheets are brand new!\"—making it impossible not to remember.",
+      "en": "Even after all this time, she still marveled at everything—\"The meat is so thick!\" \"These clothes must cost a fortune!\" \"Brand-new sheets!\"—how could I not remember?",
       "tags": []
     },
     {
@@ -1360,7 +1360,7 @@
       "speaker_en": "",
       "jp": "「は、はい」",
       "jp_plain": "「は、はい」",
-      "en": "\"Y-Yes, ma'am.\"",
+      "en": "\"Y-Yes, of course.\"",
       "tags": []
     },
     {
@@ -1708,7 +1708,7 @@
       "speaker_en": "",
       "jp": "ふと、カレンの顔を見ると、\\n理解が追いつかないのか、カレンは大きな目をしばたいていた。ふさふさのまつげが揺れる。",
       "jp_plain": "ふと、カレンの顔を見ると、理解が追いつかないのか、カレンは大きな目をしばたいていた。ふさふさのまつげが揺れる。",
-      "en": "Glancing over at Karen, I saw her blinking her wide eyes rapidly, clearly struggling to keep up, her thick lashes fluttering.",
+      "en": "Glancing over at Karen, I saw her blinking rapidly in bewilderment, her thick lashes fluttering as she struggled to keep up.",
       "tags": []
     },
     {
@@ -1900,7 +1900,7 @@
       "speaker_en": "",
       "jp": "「（こんな……穢れてしまった[私]娘が存在してる[こ]事[と]実が、\\n瑠璃川の、貴族の誇りを穢してしまう）」",
       "jp_plain": "「（こんな……穢れてしまった私が存在してることが、瑠璃川の、貴族の誇りを穢してしまう）」",
-      "en": "(The very fact that such a... a defiled daughter—that I—still exist stains the noble pride of House Rurikawa.)",
+      "en": "(The very fact that a... a defiled daughter like me still exists stains the noble pride of House Rurikawa.)",
       "tags": []
     },
     {
@@ -1965,7 +1965,7 @@
       "speaker_en": "",
       "jp": "「よかったら大丈夫か見てくれませんか？」",
       "jp_plain": "「よかったら大丈夫か見てくれませんか？」",
-      "en": "\"If you don't mind, could you look it over and make sure it's alright?\"",
+      "en": "\"If you don't mind, could you look it over and make sure it's all right?\"",
       "tags": []
     },
     {
@@ -2505,7 +2505,7 @@
       "speaker_en": "",
       "jp": "「大丈夫よ。日記といっても、今日の出来事を簡単に\\n二、三行くらいで短く書いてもいいんだから」",
       "jp_plain": "「大丈夫よ。日記といっても、今日の出来事を簡単に二、三行くらいで短く書いてもいいんだから」",
-      "en": "\"It's alright. Even for a diary, you only need to jot down two or three short lines summarizing the day's events.\"",
+      "en": "\"It's all right. Even for a diary, you only need to jot down two or three short lines summarizing the day's events.\"",
       "tags": []
     },
     {

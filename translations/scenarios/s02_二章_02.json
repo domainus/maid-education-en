@@ -502,7 +502,7 @@
       "speaker_en": "",
       "jp": "その質問に一瞬手を止めたが、すぐに窓拭きを再開する。",
       "jp_plain": "その質問に一瞬手を止めたが、すぐに窓拭きを再開する。",
-      "en": "My hand froze for a fraction of a second, before I resumed wiping the windowpane.",
+      "en": "My hand froze for a fraction of a second before I resumed wiping the windowpane.",
       "tags": []
     },
     {
@@ -1096,7 +1096,7 @@
       "speaker_en": "",
       "jp": "不快感も一緒に。\\n喉の奥で胃が裏返る錯覚が一瞬。",
       "jp_plain": "不快感も一緒に。喉の奥で胃が裏返る錯覚が一瞬。",
-      "en": "The revulsion came rushing back with it. For a fleeting moment, my stomach threatened to turn over in the back of my throat.",
+      "en": "The revulsion came rushing back with it—for a fleeting moment, it felt as though my stomach had turned over in my throat.",
       "tags": []
     },
     {
@@ -1384,7 +1384,7 @@
       "speaker_en": "",
       "jp": "「使用人である私たちが不衛生だと、\\n主人であるポイマン様の品位が下がることになる」",
       "jp_plain": "「使用人である私たちが不衛生だと、主人であるポイマン様の品位が下がることになる」",
-      "en": "\"If we servants are unclean, it reflects poorly on our master, Lord Poiman's dignity.\"",
+      "en": "\"If we servants are unclean, it reflects poorly on the dignity of our master, Lord Poiman.\"",
       "tags": []
     },
     {
@@ -1492,7 +1492,7 @@
       "speaker_en": "",
       "jp": "そんな使用人たちが不衛生から伝染病などに罹患した%p-1;%fＭＳ ゴシック;――\\n%p;%fuser;となれば、主人たちも影響を受けることになる。",
       "jp_plain": "そんな使用人たちが不衛生から伝染病などに罹患した――となれば、主人たちも影響を受けることになる。",
-      "en": "Should they fall ill with some contagion from poor hygiene—\\nThen their masters would be affected as well.",
+      "en": "Should they fall ill with some contagion from poor hygiene—\\nthen their masters would be affected as well.",
       "tags": [
         "%p-1;",
         "%fＭＳ ゴシック;",

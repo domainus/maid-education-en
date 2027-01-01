@@ -340,7 +340,7 @@
       "speaker_en": "",
       "jp": "……これが[この男,3]ポイマンの領主としての顔。",
       "jp_plain": "……これがこの男の領主としての顔。",
-      "en": "...So this was the face Poiman—this man—wore as a lord.",
+      "en": "...So this was the face Poiman wore as a lord.",
       "tags": []
     },
     {
@@ -422,7 +422,7 @@
       "speaker_en": "",
       "jp": "例え、[この男,3]ポイマンが表向きでは\\n善良な顔で領民たちを魅了していたとしても%p-1;%fＭＳ ゴシック;――",
       "jp_plain": "例え、この男が表向きでは善良な顔で領民たちを魅了していたとしても――",
-      "en": "Even if Poiman—this man—charmed his subjects behind a benevolent public mask—",
+      "en": "Even if this man charmed his subjects behind a benevolent public mask—",
       "tags": [
         "%p-1;",
         "%fＭＳ ゴシック;"
@@ -1117,7 +1117,7 @@
       "speaker_en": "",
       "jp": "だからこそ、[　　　あ]ポ[　　　の]イ[　　　男]マンを心から立派な領主だと、尊敬し、慕うことができるのだ。",
       "jp_plain": "だからこそ、あの男ンを心から立派な領主だと、尊敬し、慕うことができるのだ。",
-      "en": "That was why she could sincerely admire and adore that man—Poiman—as a noble lord.",
+      "en": "That was why she could sincerely admire and adore that man as a noble lord.",
       "tags": []
     },
     {
@@ -1333,7 +1333,7 @@
       "speaker_en": "",
       "jp": "「そうか、じゃあ女将、私にもパンひとつ。お代は？」",
       "jp_plain": "「そうか、じゃあ女将、私にもパンひとつ。お代は？」",
-      "en": "\"Is that so? Then madam, one loaf for me as well. How much do I owe you?\"",
+      "en": "\"Is that so? Then, madam, one loaf for me as well. How much do I owe you?\"",
       "tags": []
     },
     {
@@ -1537,7 +1537,7 @@
       "speaker_en": "",
       "jp": "%p-1;%fＭＳ ゴシック;――%p;%fuser;それでも、この街の人たちにとって、\\n[この男,3]ポイマンは紛れもなく素晴らしい領主だ。",
       "jp_plain": "――それでも、この街の人たちにとって、この男は紛れもなく素晴らしい領主だ。",
-      "en": "—And yet, to the people of this town, Poiman—this man—was unmistakably a magnificent lord.",
+      "en": "—And yet, to the people of this town, this man was unmistakably a magnificent lord.",
       "tags": [
         "%p-1;",
         "%fＭＳ ゴシック;",

@@ -768,7 +768,7 @@
       "speaker_en": "",
       "jp": "ゆっくり、ゆっくりと、少し引きずる足音と杖の音が階段を登る。\\n磨いたばかりのしっとりした手摺に体重を預けながら。",
       "jp_plain": "ゆっくり、ゆっくりと、少し引きずる足音と杖の音が階段を登る。磨いたばかりのしっとりした手摺に体重を預けながら。",
-      "en": "Slowly, deliberately, a slightly dragging footstep and the tap of a cane climbed the staircase, leaning his weight onto the banister I had just oiled to a soft sheen.",
+      "en": "Slowly, deliberately, he climbed the staircase with a slightly dragging step and the tap of his cane, leaning his weight onto the banister I had just oiled to a soft sheen.",
       "tags": []
     },
     {
@@ -864,7 +864,7 @@
       "speaker_en": "",
       "jp": "それは旧知を懐かしむものではなく%p-1;%fＭＳ ゴシック;――\\n%p;%fuser;『過去を知る者の視線』だった。",
       "jp_plain": "それは旧知を懐かしむものではなく――『過去を知る者の視線』だった。",
-      "en": "It was not the look of fond reminiscence between old acquaintances—\\nIt was \"the gaze of one who knows the past.\"",
+      "en": "It was not the look of fond reminiscence between old acquaintances—\\nit was \"the gaze of one who knows the past.\"",
       "tags": [
         "%p-1;",
         "%fＭＳ ゴシック;",
@@ -1294,7 +1294,7 @@
       "speaker_en": "",
       "jp": "それは糾弾でも同情でもなく%p-1;%fＭＳ ゴシック;――\\n%p;%fuser;ただ『知っている者』の言葉だった。",
       "jp_plain": "それは糾弾でも同情でもなく――ただ『知っている者』の言葉だった。",
-      "en": "It held neither accusation nor pity—\\nIt was simply the voice of \"one who knew.\"",
+      "en": "It held neither accusation nor pity—\\nit was simply the voice of \"one who knew.\"",
       "tags": [
         "%p-1;",
         "%fＭＳ ゴシック;",
@@ -1460,7 +1460,7 @@
       "speaker_en": "",
       "jp": "立ち上がったライゼン卿にコートを着せ掛ける仕草は悠然として、床に美しい影を生み出していた。",
       "jp_plain": "立ち上がったライゼン卿にコートを着せ掛ける仕草は悠然として、床に美しい影を生み出していた。",
-      "en": "The grace with which she draped his coat over his shoulders as he stood cast an elegant shadow across the floor.",
+      "en": "With serene grace, she draped his coat over his shoulders as he stood, casting an elegant shadow across the floor.",
       "tags": []
     },
     {
@@ -1665,7 +1665,7 @@
       "speaker_en": "",
       "jp": "踏みとどまったレイナの足元で、砂利が小さく音を立てた。",
       "jp_plain": "踏みとどまったレイナの足元で、砂利が小さく音を立てた。",
-      "en": "Checking herself, her shoes crunched faintly against the gravel.",
+      "en": "As she checked herself, gravel crunched faintly beneath her shoes.",
       "tags": []
     },
     {

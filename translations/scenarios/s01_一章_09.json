@@ -302,7 +302,7 @@
       "speaker_en": "",
       "jp": "心の中で小さく毒気づくが%p-1;%fＭＳ ゴシック;――",
       "jp_plain": "心の中で小さく毒気づくが――",
-      "en": "I let a bitter barb slip inside my head—",
+      "en": "A bitter barb rose in my mind—",
       "tags": [
         "%p-1;",
         "%fＭＳ ゴシック;"
@@ -401,7 +401,7 @@
       "speaker_en": "",
       "jp": "人柄から沢山の領民たちに慕われていたけど%p-1;%fＭＳ ゴシック;――\\n%p;%fuser;経営のことはわからないが、この仕事場のような活気がなかった。",
       "jp_plain": "人柄から沢山の領民たちに慕われていたけど――経営のことはわからないが、この仕事場のような活気がなかった。",
-      "en": "He was loved by many for his gentle character, and yet—\\nI knew nothing of estate management, still our lands had never possessed the vitality of this workshop.",
+      "en": "He was loved by many for his gentle character, and yet—\\nThough I knew nothing of estate management, our lands had never possessed the vitality of this workshop.",
       "tags": [
         "%p-1;",
         "%fＭＳ ゴシック;",
@@ -457,7 +457,7 @@
       "speaker_en": "",
       "jp": "ポイマンの領主としての手腕を見せつけられ、\\n私は自分の無力さや考えの甘さを痛感し、目を伏せる。",
       "jp_plain": "ポイマンの領主としての手腕を見せつけられ、私は自分の無力さや考えの甘さを痛感し、目を伏せる。",
-      "en": "Forced to witness Poiman's prowess as a ruler, I felt the sting of my own helplessness and naivete, and lowered my eyes.",
+      "en": "Forced to witness Poiman's prowess as a ruler, I felt the sting of my own helplessness and naivety, and lowered my eyes.",
       "tags": []
     },
     {
@@ -517,7 +517,7 @@
       "speaker_en": "",
       "jp": "「なんてこった、この紋章、領主様に出くわすとは！\\n神様、この奇跡に感謝します」",
       "jp_plain": "「なんてこった、この紋章、領主様に出くわすとは！神様、この奇跡に感謝します」",
-      "en": "\"Well I'll be—that crest! To cross paths with the lord himself! Praise Heaven for such a miracle!\"",
+      "en": "\"Well, I'll be—that crest! To cross paths with the lord himself! Praise Heaven for such a miracle!\"",
       "tags": []
     },
     {
@@ -964,7 +964,7 @@
       "speaker_en": "",
       "jp": "また別の門から城砦の中に戻り、商工会議所や聖堂のある街の中心%p-1;%fＭＳ ゴシック;――\\n%p;%fuser;広場は人で埋め尽くされていた。",
       "jp_plain": "また別の門から城砦の中に戻り、商工会議所や聖堂のある街の中心――広場は人で埋め尽くされていた。",
-      "en": "Passing back inside the fortified walls through another gate, we reached the heart of town where the chamber of commerce and the cathedral stood—\\nThe central square was packed solid with people.",
+      "en": "Passing back inside the walls through another gate, we reached the heart of town by the chamber of commerce and cathedral—\\nThe central square was packed solid with people.",
       "tags": [
         "%p-1;",
         "%fＭＳ ゴシック;",
@@ -1328,7 +1328,7 @@
       "speaker_en": "",
       "jp": "「そうよね、出来すぎよねポイマン様！\\nキッシュアって、やっぱり他よりずっとすごいの？」",
       "jp_plain": "「そうよね、出来すぎよねポイマン様！キッシュアって、やっぱり他よりずっとすごいの？」",
-      "en": "\"Right?! Lord Poiman really is almost too good to be true! Is Kishua really that much more amazing than everywhere else?\"",
+      "en": "\"Right?! Lord Poiman really is almost too good to be true! Is Kishua truly that much more amazing than everywhere else?\"",
       "tags": []
     },
     {
@@ -1405,7 +1405,7 @@
       "speaker_en": "",
       "jp": "今の、メイドとなった自分が%p-1;%fＭＳ ゴシック;――\\n%p;%fuser;過去の記憶にしがみつく自分があまりにも惨めだった。",
       "jp_plain": "今の、メイドとなった自分が――過去の記憶にしがみつく自分があまりにも惨めだった。",
-      "en": "What I had become now, dressed as a maid—\\nclinging to memories of the past felt unbearably pathetic.",
+      "en": "Seeing myself as I was now, dressed as a maid—\\nclinging to memories of the past felt unbearably pathetic.",
       "tags": [
         "%p-1;",
         "%fＭＳ ゴシック;",

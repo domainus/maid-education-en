@@ -1,7 +1,7 @@
 # Stream Mode Help Tips
 
 dsload
-	Cannot load save outside stream-safe scenes.	Please change your setting in CONFIG.
+	Cannot load a save outside stream-safe scenes.	Please change your setting in CONFIG.
 
 &savedata
 	${Current.action("getItemHelpText",this,"dsload")}

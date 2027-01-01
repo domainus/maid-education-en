@@ -71,4 +71,4 @@ ctrl_load
 	Load a previously saved scene setup.
 
 ctrl_init
-	Reset everything to default.
+	Reset everything to defaults.
