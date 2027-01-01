@@ -1,0 +1,38 @@
+# Extracted game assets and binaries (never commit copyrighted game files)
+extracted/
+game_dump/
+work/
+build/
+dist/
+*.xp3
+*.xp3.sig
+*.exe
+*.dll
+*.sig
+*.png
+*.jpg
+*.jpeg
+*.bmp
+*.tlg
+*.ogg
+*.opus
+*.wav
+*.mpg
+*.wmv
+*.mp4
+*.amv
+*.pbd
+*.psb
+
+# Third-party tools & build outputs
+tools/
+target/
+src/patch_packer/target/
+.cargo/config.toml
+
+# Python / OS / IDE
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+*.log

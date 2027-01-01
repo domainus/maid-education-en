@@ -1,0 +1,11 @@
+[package]
+name = "maid-patch-pack"
+version = "0.1.0"
+edition = "2021"
+description = "PSB v3 rebuilder and Hxv4 patch.xp3 packer for Maid Education EN patch"
+
+[dependencies]
+chacha20poly1305 = "0.10"
+flate2 = "1"
+sha2 = "0.10"
+xp3-brute = { git = "https://github.com/xmoezzz/xp3-brute.git", rev = "0bc162ef1e5acc8dc2841d9aabe05a4b6467366a", default-features = false, features = ["magic-sniff"] }

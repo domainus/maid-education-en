@@ -1,0 +1,183 @@
+# Config Screen Help Text
+#------------------------------------------------------------------------------
+
+back
+	Return to the previous screen.
+
+title
+	Return to the Title screen.
+
+exit
+	Exit the game.
+
+reset
+	Reset settings to defaults.
+
+
+page0
+	Switch to System settings.
+
+page1
+	Switch to Message settings.
+
+page2
+	Switch to Sound settings.
+
+page3
+	Switch to Dialog settings.
+
+page4
+	Switch to Character Voice settings.
+
+page5
+	View Keyboard Shortcuts.
+
+_sealed
+	*This setting cannot be changed in the trial version.
+
+#------------------------------------------------------------------------------
+
+fullscreen
+	Toggle fullscreen display mode.
+
+noeffect
+	Enable or disable visual effects.
+
+curmove
+	Toggle automatic cursor movement on choices and dialogs.
+
+voicecut
+	Choose whether voices stop when advancing text.
+
+bgmtitle
+	Toggle the in-game BGM title pop-up.
+
+afterskip
+	Configure Skip behavior after making a choice.
+
+afterauto
+	Configure Auto mode behavior after making a choice.
+
+#------------------------------------------------------------------------------
+
+textspeed
+	Adjust message display speed.
+
+autospeed
+	Adjust Auto mode advance speed.
+
+autovwait_0
+	Always wait for voices to finish in Auto mode.
+autovwait_1
+	Do not wait for voices to finish in Auto mode.
+autovwait_2
+	Only wait for voices to finish if the next line is voiced.
+
+skipall
+	Choose whether Skip affects unread text.
+
+ctrlskip
+	Configure CTRL key fast-skip behavior.
+
+windowsample
+	Live preview of your current message settings.
+
+
+winopac
+	Adjust message window opacity.
+
+font
+	Select the message font.
+
+
+rcolchg
+	Toggle color change for previously read text.
+
+rselchg
+	Toggle color change for previously selected choices.
+
+hsv	hsv_read
+	Set the text color for read messages.
+hsv_text
+	Set the text color for unread messages.
+
+hsv_direct
+	Current color sample.
+hsv_direct_text
+	Current unread text color sample.
+hsv_direct_read
+	Current read text color sample.
+
+hsv_reset
+	Restore default text colors.
+hsv_reset_text
+	Restore default unread text color.
+hsv_reset_read
+	Restore default read text color.
+
+#------------------------------------------------------------------------------
+
+wave
+	Adjust master volume.
+
+bgm
+	Adjust BGM volume.
+
+down
+	Adjust BGM volume during voice playback.
+
+bgv2
+	Adjust background voice (BGV) volume.
+
+se
+	Adjust sound effects volume.
+
+hse
+	Adjust H-scene sound effects volume.
+
+sysvo
+	Adjust system voice volume.
+
+voice
+	Adjust master voice volume.
+
+#------------------------------------------------------------------------------
+
+cf_save
+	Toggle confirmation prompt when saving.
+
+cf_overwrite
+	Toggle confirmation prompt when overwriting a save.
+cf_load
+	Toggle confirmation prompt when loading.
+cf_qsave
+	Toggle confirmation prompt when quick-saving.
+cf_qload
+	Toggle confirmation prompt when quick-loading.
+cf_jump
+	Toggle confirmation prompt when jumping from the backlog.
+cf_next
+	Toggle confirmation prompt when jumping to the next choice.
+cf_backto
+	Toggle confirmation prompt when returning to the previous choice.
+cf_title
+	Toggle confirmation prompt when returning to the title screen.
+cf_exit
+	Toggle confirmation prompt when exiting the game.
+cf_init
+	Toggle confirmation prompt when resetting settings.
+cf_quitreplay
+	Toggle confirmation prompt when leaving scene replay.
+
+#------------------------------------------------------------------------------
+
+chvol_all
+	Adjust voice volume for each character individually.
+
+partial_left	partial_right
+	Scroll the displayed list. (Mouse wheel supported.)
+
+#------------------------------------------------------------------------------
+
+scut_keyboard
+	List of keyboard shortcut assignments.

@@ -1,0 +1,17 @@
+# Playlist Help
+
+pmode_rnd
+	Play tracks in random order.
+pmode_all
+	Repeat all tracks in order.
+pmode_one
+	Repeat the current track.
+
+pprev
+	Return to the previous track.
+play
+	Play / Stop playback.
+playpause
+	Pause playback.
+pnext
+	Advance to the next track.

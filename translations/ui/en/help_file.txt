@@ -1,0 +1,51 @@
+# Save/Load Screen Help Text
+#------------------------------------------------------------------------------
+
+back
+	Return to the previous screen.
+
+to_save
+	Switch to the Save screen.
+to_load
+	Switch to the Load screen.
+
+edit_copy
+	Switch to Copy mode.
+edit_swap
+	Switch to Swap mode.
+edit_comment
+	Switch to Edit Comment mode.
+edit_remove
+	Switch to Delete mode.
+
+page_area
+	Change page.
+
+#------------------------------------------------------------------------------
+
+ITEM_LOAD	ITEM_QUICK	ITEM_AUTO
+	Load data from slot ${_curHelpNum}.
+
+ITEM_SAVE
+	Save data to slot ${_curHelpNum}.
+
+ITEM_VOICE
+	Play the bookmarked voice in slot ${_curHelpNum}.
+
+#------------------------------------------------------------------------------
+
+EDIT_COPY
+	Select the slot to copy.
+EDIT_SWAP
+	Select the slot to swap.
+EDIT_COMMENT
+	Select the slot whose comment you want to edit.
+EDIT_REMOVE
+	Select the slot to delete.
+
+#------------------------------------------------------------------------------
+
+HELP_COPY
+	Select the destination slot to copy ${_curHelpNum} to.
+HELP_SWAP
+	Select the destination slot to swap with ${_curHelpNum}.

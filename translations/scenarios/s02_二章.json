@@ -1,0 +1,197 @@
+{
+  "name": "s02_二章",
+  "source_file": "s02_二章.txt.scn",
+  "source_bin_rel": "_hxv4_hash/0FD3480DDD67B91E/00000124_75D864D159316033F3B76EE2AE3E275B381686A2029540448CED32F44E336ABC.bin",
+  "source_json_rel": "_hxv4_hash/0FD3480DDD67B91E/00000124_75D864D159316033F3B76EE2AE3E275B381686A2029540448CED32F44E336ABC.bin.json",
+  "scene_title_jp": "二章",
+  "scene_title_en": "",
+  "line_count": 15,
+  "entries": [
+    {
+      "id": 0,
+      "scene_idx": 0,
+      "text_idx": 0,
+      "speaker_raw": "カレン",
+      "speaker_disp_jp": "メイド達",
+      "speaker_en": "",
+      "jp": "「お帰りなさいませ、ご主人様」",
+      "jp_plain": "「お帰りなさいませ、ご主人様」",
+      "en": "",
+      "tags": []
+    },
+    {
+      "id": 1,
+      "scene_idx": 0,
+      "text_idx": 1,
+      "speaker_raw": null,
+      "speaker_disp_jp": null,
+      "speaker_en": "",
+      "jp": "夜。",
+      "jp_plain": "夜。",
+      "en": "",
+      "tags": []
+    },
+    {
+      "id": 2,
+      "scene_idx": 0,
+      "text_idx": 2,
+      "speaker_raw": null,
+      "speaker_disp_jp": null,
+      "speaker_en": "",
+      "jp": "豪華な装飾の馬車が到着して、\\n出迎えに並んでいたメイドたちが一斉に頭を下げる。",
+      "jp_plain": "豪華な装飾の馬車が到着して、出迎えに並んでいたメイドたちが一斉に頭を下げる。",
+      "en": "",
+      "tags": []
+    },
+    {
+      "id": 3,
+      "scene_idx": 0,
+      "text_idx": 3,
+      "speaker_raw": null,
+      "speaker_disp_jp": null,
+      "speaker_en": "",
+      "jp": "私もその頭を下げたメイドたちの一人だ。",
+      "jp_plain": "私もその頭を下げたメイドたちの一人だ。",
+      "en": "",
+      "tags": []
+    },
+    {
+      "id": 4,
+      "scene_idx": 0,
+      "text_idx": 4,
+      "speaker_raw": null,
+      "speaker_disp_jp": null,
+      "speaker_en": "",
+      "jp": "あれから一ヵ月%p-1;%fＭＳ ゴシック;――",
+      "jp_plain": "あれから一ヵ月――",
+      "en": "",
+      "tags": [
+        "%p-1;",
+        "%fＭＳ ゴシック;"
+      ]
+    },
+    {
+      "id": 5,
+      "scene_idx": 0,
+      "text_idx": 5,
+      "speaker_raw": "ポイマン",
+      "speaker_disp_jp": null,
+      "speaker_en": "",
+      "jp": "「瑠璃川君、このまま私についてきなさい」",
+      "jp_plain": "「瑠璃川君、このまま私についてきなさい」",
+      "en": "",
+      "tags": []
+    },
+    {
+      "id": 6,
+      "scene_idx": 0,
+      "text_idx": 6,
+      "speaker_raw": "椿",
+      "speaker_disp_jp": null,
+      "speaker_en": "",
+      "jp": "「分かりました、ご主人様」",
+      "jp_plain": "「分かりました、ご主人様」",
+      "en": "",
+      "tags": []
+    },
+    {
+      "id": 7,
+      "scene_idx": 0,
+      "text_idx": 7,
+      "speaker_raw": null,
+      "speaker_disp_jp": null,
+      "speaker_en": "",
+      "jp": "この屋敷の主人。\\nポイマンの手で……。",
+      "jp_plain": "この屋敷の主人。ポイマンの手で……。",
+      "en": "",
+      "tags": []
+    },
+    {
+      "id": 8,
+      "scene_idx": 0,
+      "text_idx": 8,
+      "speaker_raw": null,
+      "speaker_disp_jp": null,
+      "speaker_en": "",
+      "jp": "私の“メイド教育”は続いている%p-1;%fＭＳ ゴシック;――",
+      "jp_plain": "私の“メイド教育”は続いている――",
+      "en": "",
+      "tags": [
+        "%p-1;",
+        "%fＭＳ ゴシック;"
+      ]
+    },
+    {
+      "id": 9,
+      "scene_idx": 0,
+      "text_idx": 9,
+      "speaker_raw": "カレン",
+      "speaker_disp_jp": null,
+      "speaker_en": "",
+      "jp": "「最近、椿先輩。\\n　呼び出されること多いですね？」",
+      "jp_plain": "「最近、椿先輩。　呼び出されること多いですね？」",
+      "en": "",
+      "tags": []
+    },
+    {
+      "id": 10,
+      "scene_idx": 0,
+      "text_idx": 10,
+      "speaker_raw": "レイナ",
+      "speaker_disp_jp": null,
+      "speaker_en": "",
+      "jp": "「……そうね」",
+      "jp_plain": "「……そうね」",
+      "en": "",
+      "tags": []
+    },
+    {
+      "id": 11,
+      "scene_idx": 0,
+      "text_idx": 11,
+      "speaker_raw": "カレン",
+      "speaker_disp_jp": null,
+      "speaker_en": "",
+      "jp": "「それだけポイマン様に\\n信頼されてるってことですよね！　きっと」",
+      "jp_plain": "「それだけポイマン様に信頼されてるってことですよね！　きっと」",
+      "en": "",
+      "tags": []
+    },
+    {
+      "id": 12,
+      "scene_idx": 0,
+      "text_idx": 12,
+      "speaker_raw": "レイナ",
+      "speaker_disp_jp": null,
+      "speaker_en": "",
+      "jp": "「ええ、そうね。\\nいつも頑張っているもの。彼女」",
+      "jp_plain": "「ええ、そうね。いつも頑張っているもの。彼女」",
+      "en": "",
+      "tags": []
+    },
+    {
+      "id": 13,
+      "scene_idx": 0,
+      "text_idx": 13,
+      "speaker_raw": "カレン",
+      "speaker_disp_jp": null,
+      "speaker_en": "",
+      "jp": "「ですよね……！\\n私も椿先輩に負けないくらい頑張らないとっ」",
+      "jp_plain": "「ですよね……！私も椿先輩に負けないくらい頑張らないとっ」",
+      "en": "",
+      "tags": []
+    },
+    {
+      "id": 14,
+      "scene_idx": 0,
+      "text_idx": 14,
+      "speaker_raw": "レイナ",
+      "speaker_disp_jp": null,
+      "speaker_en": "",
+      "jp": "「…………」",
+      "jp_plain": "「…………」",
+      "en": "",
+      "tags": []
+    }
+  ]
+}

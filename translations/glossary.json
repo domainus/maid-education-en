@@ -1,0 +1,76 @@
+{
+  "project": {
+    "title_jp": "メイド教育。―没落貴族・瑠璃川椿とメイドたち―",
+    "title_en": "Maid Education: Fallen Aristocrat Tsubaki Rurikawa and the Maids",
+    "short_title_en": "Maid Education",
+    "style_notes": [
+      "Aristocratic European/Victorian manor atmosphere; preserve Tsubaki's refined, composed noblewoman narration.",
+      "Poiman speaks with calm, cultured formality (addresses Tsubaki as 'Miss Rurikawa').",
+      "Maids address Poiman as 'Master' (ご主人様) or 'Lord Poiman' / 'Master Poiman' (ポイマン様) depending on context.",
+      "Convert Japanese quotation marks 「」 to standard English double quotes \"\", inner thoughts 「（...）」 to italics or parenthetical thoughts, and Japanese em-dash switches (%p-1;%fＭＳ ゴシック;――%p;%fuser;) to clean em-dashes (—).",
+      "Preserve %d; pause tags if present. Let KiriKiri native word-wrapping handle line breaks; only keep \\n for intentional dramatic pauses or multi-line beats."
+    ]
+  },
+  "chapter_titles": {
+    "プロローグ": "Prologue",
+    "一章": "Chapter 1",
+    "二章": "Chapter 2",
+    "三章": "Chapter 3",
+    "四章": "Chapter 4"
+  },
+  "speakers": {
+    "椿": "Tsubaki",
+    "ポイマン": "Poiman",
+    "レイナ": "Reina",
+    "カレン": "Karen",
+    "アンナ": "Anna",
+    "ジリアン": "Jillian",
+    "マリー": "Marie",
+    "メイ": "May",
+    "ジェーン": "Jane",
+    "ライゼン": "Reizen",
+    "バルト": "Bart",
+    "ブラウン老人": "Old Man Brown",
+    "貴族Ａ": "Nobleman A",
+    "貴族Ｂ": "Nobleman B",
+    "貴族Ｃ": "Nobleman C",
+    "領民": "Villager",
+    "領民Ａ": "Villager A",
+    "領民（母親）": "Villager (Mother)",
+    "領民（子供）": "Villager (Child)",
+    "領民（学生）": "Villager (Student)",
+    "領民（少年）": "Villager (Boy)",
+    "領民（少女）": "Villager (Girl)",
+    "子供": "Child",
+    "旅人": "Traveler",
+    "パン屋": "Baker",
+    "商人": "Merchant",
+    "住民": "Townsperson",
+    "鍛冶職人": "Blacksmith",
+    "木工職人": "Carpenter",
+    "女将": "Innkeeper",
+    "メイド": "Maid",
+    "モブメイドA": "Maid A",
+    "モブメイドB": "Maid B",
+    "男性Ａ": "Man A",
+    "男性Ｂ": "Man B"
+  },
+  "speaker_display_overrides": {
+    "？？？": "???",
+    "男": "Man",
+    "椿・レイナ": "Tsubaki & Reina",
+    "椿・カレン": "Tsubaki & Karen",
+    "メイド達": "Maids",
+    "モブメイド": "Maid"
+  },
+  "terms": {
+    "瑠璃川 椿": "Tsubaki Rurikawa",
+    "瑠璃川家": "House Rurikawa",
+    "瑠璃川君": "Miss Rurikawa",
+    "ご主人様": "Master",
+    "ポイマン様": "Lord Poiman",
+    "レディーズメイド / 侍女": "lady's maid",
+    "ヴァレット / 従僕": "valet",
+    "メイド教育": "Maid Education"
+  }
+}

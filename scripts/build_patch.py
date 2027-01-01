@@ -1,0 +1,238 @@
+#!/usr/bin/env python3
+"""Build a lightweight, single-file Hxv4 drag-and-drop patch.xp3."""
+
+import argparse
+import json
+import os
+import re
+import shutil
+import subprocess
+import sys
+from pathlib import Path
+
+REPO_ROOT = Path(__file__).resolve().parent.parent
+DEFAULT_GAME_DIR = Path("/home/ryan/Games/doujin_d_823484/メイド教育_v102/メイド教育")
+DEFAULT_EXTRACTED = REPO_ROOT / "extracted" / "data"
+TRANSLATIONS_DIR = REPO_ROOT / "translations"
+PACKER_BIN = REPO_ROOT / "src" / "patch_packer" / "target" / "release" / "maid-patch-pack"
+DIST_OUT = REPO_ROOT / "dist" / "patch.xp3"
+
+
+def psb_str(s: str) -> dict:
+    return {"$type": "string", "value": s}
+
+
+def psb_int(n: int) -> dict:
+    return {"$type": "int", "value": int(n)}
+
+
+def psb_dict_get(obj: dict, key: str):
+    if obj.get("$type") in ("object", "dict"):
+        for entry in obj.get("entries", []):
+            if entry["key"] == key:
+                return entry["value"]
+    return None
+
+
+def psb_dict_set(obj: dict, key: str, value: dict):
+    if obj.get("$type") in ("object", "dict"):
+        for entry in obj.get("entries", []):
+            if entry["key"] == key:
+                entry["value"] = value
+                return True
+    return False
+
+
+def strip_tags(s: str) -> str:
+    return re.sub(r"%[^;]*;", "", s)
+
+
+def resolve_speaker(entry: dict, glossary: dict) -> str | None:
+    """Resolve English display name for a dialogue entry (None for narration)."""
+    raw = entry.get("speaker_raw")
+    disp_jp = entry.get("speaker_disp_jp")
+    if raw is None and disp_jp is None:
+        return None
+    if entry.get("speaker_en"):
+        return entry["speaker_en"]
+    disp_map = glossary.get("speaker_display_overrides", {})
+    raw_map = glossary.get("speakers", {})
+    if disp_jp is not None:
+        if disp_jp in disp_map:
+            return disp_map[disp_jp]
+        if disp_jp in raw_map:
+            return raw_map[disp_jp]
+        return disp_jp
+    if raw in raw_map:
+        return raw_map[raw]
+    return raw
+
+
+def write_utf16le(path: Path, text: str):
+    # KiriKiri scripts expect UTF-16LE with BOM and CRLF line endings
+    normalized = text.replace("\r\n", "\n").replace("\n", "\r\n")
+    path.write_bytes(b"\xff\xfe" + normalized.encode("utf-16le"))
+
+
+def build_scenarios(extracted_root: Path, staging_dir: Path, work_dir: Path, glossary: dict, include_untranslated: bool):
+    scn_dir = TRANSLATIONS_DIR / "scenarios"
+    chapter_titles = glossary.get("chapter_titles", {})
+    rebuilt_count = 0
+    translated_lines_total = 0
+
+    for tr_path in sorted(scn_dir.glob("*.json")):
+        tr = json.loads(tr_path.read_text(encoding="utf-8"))
+        entries = tr.get("entries", [])
+        translated = [e for e in entries if (e.get("en") or "").strip()]
+        if not translated and not include_untranslated:
+            continue
+
+        src_bin = extracted_root / tr["source_bin_rel"]
+        src_json = extracted_root / tr["source_json_rel"]
+        doc = json.loads(src_json.read_text(encoding="utf-8"))
+        root = doc["psb"]["root"]
+        scenes_node = psb_dict_get(root, "scenes")
+        if not scenes_node or scenes_node.get("$type") not in ("array", "list"):
+            continue
+
+        scenes = scenes_node["items"]
+        # Patch chapter/scene title if translated
+        title_en = tr.get("scene_title_en") or chapter_titles.get(tr.get("scene_title_jp", ""), "")
+        if title_en:
+            for sc in scenes:
+                if psb_dict_get(sc, "title") is not None:
+                    psb_dict_set(sc, "title", psb_str(title_en))
+
+        for e in entries:
+            en = (e.get("en") or "").strip()
+            spk_en = resolve_speaker(e, glossary)
+            if not en and not include_untranslated:
+                continue
+            sc = scenes[e["scene_idx"]]
+            texts_node = psb_dict_get(sc, "texts")
+            t_node = texts_node["items"][e["text_idx"]]
+            # t_node: [raw_speaker, [ [disp_name, fmt_text, char_len, (plain1, plain2)] ], ...]
+            langs = t_node["items"][1]["items"]
+            l0 = langs[0]["items"]
+
+            if spk_en is not None:
+                l0[0] = psb_str(spk_en)
+
+            if en:
+                plain_en = strip_tags(en)
+                l0[1] = psb_str(en)
+                l0[2] = psb_int(len(plain_en))
+                if len(l0) >= 5:
+                    l0[3] = psb_str(plain_en)
+                    l0[4] = psb_str(plain_en)
+                translated_lines_total += 1
+
+        edited_json = work_dir / f"{tr['name']}.edited.bin.json"
+        edited_json.write_text(json.dumps(doc, ensure_ascii=False), encoding="utf-8")
+        out_scn = staging_dir / tr["source_file"].lower()
+        subprocess.run(
+            [str(PACKER_BIN), "rebuild-psb", str(src_bin), str(edited_json), str(out_scn)],
+            check=True,
+        )
+        rebuilt_count += 1
+
+    print(f"Rebuilt {rebuilt_count} scenario .scn files ({translated_lines_total} translated lines)")
+
+
+def build_ui_and_engine_overrides(extracted_root: Path, staging_dir: Path):
+    # 1. Copy translated UI files from translations/ui/en/
+    ui_en_dir = TRANSLATIONS_DIR / "ui" / "en"
+    copied = 0
+    if ui_en_dir.exists():
+        for p in sorted(ui_en_dir.iterdir()):
+            if p.is_file():
+                text = p.read_text(encoding="utf-8")
+                write_utf16le(staging_dir / p.name.lower(), text)
+                copied += 1
+
+    # 2. Patch custom.tjs to enable native English word-wrapping in LangRender & Backlog!
+    custom_src = next((extracted_root / "_hxv4_hash" / "F051058EFED71C42").glob("0000006e_*.txt"))
+    custom_text = custom_src.read_bytes()[2:].decode("utf-16le")
+    en_hook = """
+
+// === English Translation Patch: Word-Wrapping & Typography ===
+// word_break = 0 enables proper English space-delimited word wrapping in TextRender/LangRender & Backlog.
+global.LanguageWordBreaks = [ 0 ];
+global.LanguageWidthTimeScales = [ 1 ];
+"""
+    write_utf16le(staging_dir / "custom.tjs", custom_text + en_hook)
+    copied += 1
+
+    # 3. Patch default.tjs for English UI strings (speed sample, color picker, stream notice, English font sizing)
+    default_src = next((extracted_root / "_hxv4_hash" / "F051058EFED71C42").glob("0000006f_*.txt"))
+    default_text = default_src.read_bytes()[2:].decode("utf-16le")
+    replacements = [
+        ('※配信対象外', '*Not available in Stream Mode'),
+        ('テキストとオートモード速度のサンプルです\\n１２３４５６７８９０１２３４５６７８９０',
+         'Sample text for message speed and auto-mode timing.\\nThe quick brown fox jumps over the lazy dog.'),
+        ('１２３４５６７８９０１２３４５６７８９０\\nテキストとオートモード速度のサンプルです',
+         'The quick brown fox jumps over the lazy dog.\\nSample text for message speed and auto-mode timing.'),
+        ('text:"未読カラー", read:"既読カラー"', 'text:"Unread Color", read:"Read Color"'),
+        ('"message" => %[ size:36, linespacing:16+5, bigsize:48 ]',
+         '"message" => %[ size:32, linespacing:14, bigsize:44 ]'),
+        ('"exnovel" => %[ size:36, linespacing:16+5, bigsize:48 ]',
+         '"exnovel" => %[ size:32, linespacing:14, bigsize:44 ]'),
+    ]
+    for old, new in replacements:
+        if old in default_text:
+            default_text = default_text.replace(old, new)
+    write_utf16le(staging_dir / "default.tjs", default_text)
+    copied += 1
+
+    # 4. Patch Config.tjs defaultFontSize & defaultLineSpacing to match English message window tuning
+    config_src = next((extracted_root / "_hxv4_hash" / "F051058EFED71C42").glob("0000006c_*.txt"))
+    config_text = config_src.read_bytes()[2:].decode("utf-16le")
+    config_text = config_text.replace(";defaultFontSize = 36;", ";defaultFontSize = 32;")
+    config_text = config_text.replace(";defaultLineSpacing = 16;", ";defaultLineSpacing = 14;")
+    write_utf16le(staging_dir / "config.tjs", config_text)
+    copied += 1
+
+    print(f"Staged {copied} UI/engine override files")
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--game-dir", type=Path, default=DEFAULT_GAME_DIR)
+    parser.add_argument("--extracted", type=Path, default=DEFAULT_EXTRACTED)
+    parser.add_argument("--out", type=Path, default=DIST_OUT)
+    parser.add_argument("--include-untranslated", action="store_true")
+    parser.add_argument("--install", action="store_true", help="Also copy patch.xp3 into game-dir")
+    args = parser.parse_args()
+
+    if not PACKER_BIN.exists():
+        print(f"ERROR: {PACKER_BIN} not found. Build it with:")
+        print(f"  cargo build --release --manifest-path {REPO_ROOT / 'src/patch_packer/Cargo.toml'}")
+        sys.exit(1)
+
+    glossary = json.loads((TRANSLATIONS_DIR / "glossary.json").read_text(encoding="utf-8"))
+
+    work_dir = REPO_ROOT / "work" / "build_tmp"
+    staging_dir = REPO_ROOT / "work" / "staging"
+    for d in (work_dir, staging_dir):
+        if d.exists():
+            shutil.rmtree(d)
+        d.mkdir(parents=True, exist_ok=True)
+
+    build_scenarios(args.extracted, staging_dir, work_dir, glossary, args.include_untranslated)
+    build_ui_and_engine_overrides(args.extracted, staging_dir)
+
+    exe_path = args.game_dir / "maid01.exe"
+    data_xp3 = args.game_dir / "data.xp3"
+    subprocess.run(
+        [str(PACKER_BIN), "pack-hxv4", str(exe_path), str(data_xp3), str(staging_dir), str(args.out)],
+        check=True,
+    )
+
+    if args.install:
+        dst = args.game_dir / "patch.xp3"
+        shutil.copy2(args.out, dst)
+        print(f"Installed patch -> {dst}")
+
+
+if __name__ == "__main__":
+    main()

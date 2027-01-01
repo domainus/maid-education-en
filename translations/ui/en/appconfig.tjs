@@ -1,0 +1,12 @@
+// Environment configuration
+with (typeof global.ENV_context == "Object" ? global.ENV_context : global) {
+	.ENV_Maker     = "Kyockcho-kyoku";
+	.ENV_MakerURL  = "https://x.com/kyockcho";
+	.ENV_GameName  = "Maid Education - Fallen Aristocrat Tsubaki Rurikawa and the Maids";
+	.ENV_GameURL   = "https://x.com/kyockcho";
+	.ENV_GameId    = "{C9EECFB0-4E99-4B81-8244-C2BC6F9B0E20}";
+	.ENV_ReadmeFile= "readme.txt";
+	.ENV_ReadmeName= "Read Me";
+	.ENV_IconFile  = "setup/game.ico";
+	.ENV_PKeyName  = "";
+}

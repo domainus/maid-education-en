@@ -1,0 +1,13 @@
+# 配信モード向けヘルプチップ
+
+dsload
+	配信外シーンのためロードできません	CONFIG画面で設定を変更してください
+
+&savedata
+	${Current.action("getItemHelpText",this,"dsload")}
+
+dsextra
+	配信向けモード中は使用できません	CONFIG画面で設定を変更してください
+
+dsconf
+	配信外シーン中のため現在変更できません

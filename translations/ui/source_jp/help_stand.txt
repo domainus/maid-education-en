@@ -1,0 +1,74 @@
+# 立ち絵鑑賞ヘルプ
+
+to_cg	to_voice	to_scene	to_movie
+	鑑賞画面モードを変更します
+
+back
+	タイトル画面に戻ります
+
+
+dress_up	dress_down
+	選択中キャラの服装を変更します
+
+dress_prop
+	選択中キャラの服装を選択します
+
+pose_up	pose_down
+	選択中キャラのポーズを変更します
+
+pose_prop
+	選択中キャラのポーズを選択します
+
+face_up	face_down
+	選択中キャラの表情を変更します
+
+face_prop
+	選択中キャラの表情を選択します
+
+emo_up	emo_down
+	選択中キャラのエモーションを変更します
+
+emo_prop
+	選択中キャラのエモーションを選択します
+
+dst_up	dst_down
+	選択中キャラの距離（大きさ）を変更します
+
+dst_prop
+	選択中キャラの距離（大きさ）を選択します
+
+bg_up	bg_down
+	背景を変更します
+
+bg_prop
+	背景を選択します
+
+time_up	time_down
+	背景差分（時間帯）を変更します
+
+time_prop
+	背景差分（時間帯）を選択します
+
+meswin
+	メッセージウインドウを表示・テキスト変更します
+
+charea
+	キャラクターを選択します（再クリックで消去）
+
+ctrl_capt
+	ボタンを非表示にして画面を撮影（画像保存）します
+
+ctrl_hide
+	操作ボタンを非表示にします
+
+ctrl_move
+	表示中のキャラクターの位置を移動できます
+
+ctrl_save
+	現在の状態をファイルに保存します
+
+ctrl_load
+	ファイルに保存された状態を復帰します
+
+ctrl_init
+	全て初期状態に戻します

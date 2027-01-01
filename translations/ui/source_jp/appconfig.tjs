@@ -1,0 +1,14 @@
+// 環境情報用変数
+with (typeof global.ENV_context == "Object" ? global.ENV_context : global) {
+	.ENV_Maker     = "きょくちょ局";
+	.ENV_MakerURL  = "https://x.com/kyockcho";
+	.ENV_GameName  = "メイド教育。-没落貴族・瑠璃川椿とメイドたち-";
+	.ENV_GameURL   = "https://x.com/kyockcho";
+	.ENV_GameId    = "{C9EECFB0-4E99-4B81-8244-C2BC6F9B0E20}";
+	.ENV_ReadmeFile= "readme.txt";
+	.ENV_ReadmeName= "お読みください";
+	.ENV_IconFile  = "setup/game.ico";
+	.ENV_PKeyName  = "";
+}
+// ※このファイルは直接編集しないでください
+// （元となる MakeConfig.txt を編集して MakeMenuから直makeの「gameconfig」で更新）

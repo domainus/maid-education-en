@@ -1,0 +1,74 @@
+# Stand Viewer Help
+
+to_cg	to_voice	to_scene	to_movie
+	Switch gallery viewing mode.
+
+back
+	Return to the Title screen.
+
+
+dress_up	dress_down
+	Change the selected character's outfit.
+
+dress_prop
+	Choose the selected character's outfit.
+
+pose_up	pose_down
+	Change the selected character's pose.
+
+pose_prop
+	Choose the selected character's pose.
+
+face_up	face_down
+	Change the selected character's expression.
+
+face_prop
+	Choose the selected character's expression.
+
+emo_up	emo_down
+	Change the selected character's emotion icon.
+
+emo_prop
+	Choose the selected character's emotion icon.
+
+dst_up	dst_down
+	Change the selected character's distance (scale).
+
+dst_prop
+	Choose the selected character's distance (scale).
+
+bg_up	bg_down
+	Change the background.
+
+bg_prop
+	Choose the background.
+
+time_up	time_down
+	Change the background time-of-day variant.
+
+time_prop
+	Choose the background time-of-day variant.
+
+meswin
+	Toggle the message window and edit its text.
+
+charea
+	Select a character (click again to hide).
+
+ctrl_capt
+	Hide buttons and save a screenshot.
+
+ctrl_hide
+	Hide the control buttons.
+
+ctrl_move
+	Reposition the displayed character.
+
+ctrl_save
+	Save the current scene setup to a file.
+
+ctrl_load
+	Load a previously saved scene setup.
+
+ctrl_init
+	Reset everything to default.

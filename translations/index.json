@@ -1,0 +1,349 @@
+{
+  "total_files": 49,
+  "total_lines": 7588,
+  "scenarios": [
+    {
+      "name": "s00_プロローグ",
+      "file": "scenarios/s00_プロローグ.json",
+      "source_file": "s00_プロローグ.txt.scn",
+      "scene_title_jp": "プロローグ",
+      "line_count": 134
+    },
+    {
+      "name": "s00_プロローグ_02",
+      "file": "scenarios/s00_プロローグ_02.json",
+      "source_file": "s00_プロローグ_02.txt.scn",
+      "scene_title_jp": "プロローグ",
+      "line_count": 101
+    },
+    {
+      "name": "s00_プロローグ_03",
+      "file": "scenarios/s00_プロローグ_03.json",
+      "source_file": "s00_プロローグ_03.txt.scn",
+      "scene_title_jp": "プロローグ",
+      "line_count": 31
+    },
+    {
+      "name": "s00_プロローグh01",
+      "file": "scenarios/s00_プロローグh01.json",
+      "source_file": "s00_プロローグh01.txt.scn",
+      "scene_title_jp": "プロローグ",
+      "line_count": 229
+    },
+    {
+      "name": "s00_プロローグh02",
+      "file": "scenarios/s00_プロローグh02.json",
+      "source_file": "s00_プロローグh02.txt.scn",
+      "scene_title_jp": "プロローグ",
+      "line_count": 276
+    },
+    {
+      "name": "s01_一章",
+      "file": "scenarios/s01_一章.json",
+      "source_file": "s01_一章.txt.scn",
+      "scene_title_jp": "一章",
+      "line_count": 205
+    },
+    {
+      "name": "s01_一章_02",
+      "file": "scenarios/s01_一章_02.json",
+      "source_file": "s01_一章_02.txt.scn",
+      "scene_title_jp": "一章",
+      "line_count": 193
+    },
+    {
+      "name": "s01_一章_03",
+      "file": "scenarios/s01_一章_03.json",
+      "source_file": "s01_一章_03.txt.scn",
+      "scene_title_jp": "一章",
+      "line_count": 85
+    },
+    {
+      "name": "s01_一章_04",
+      "file": "scenarios/s01_一章_04.json",
+      "source_file": "s01_一章_04.txt.scn",
+      "scene_title_jp": "一章",
+      "line_count": 139
+    },
+    {
+      "name": "s01_一章_05",
+      "file": "scenarios/s01_一章_05.json",
+      "source_file": "s01_一章_05.txt.scn",
+      "scene_title_jp": "一章",
+      "line_count": 21
+    },
+    {
+      "name": "s01_一章_06",
+      "file": "scenarios/s01_一章_06.json",
+      "source_file": "s01_一章_06.txt.scn",
+      "scene_title_jp": "一章",
+      "line_count": 88
+    },
+    {
+      "name": "s01_一章_07",
+      "file": "scenarios/s01_一章_07.json",
+      "source_file": "s01_一章_07.txt.scn",
+      "scene_title_jp": "一章",
+      "line_count": 133
+    },
+    {
+      "name": "s01_一章_08",
+      "file": "scenarios/s01_一章_08.json",
+      "source_file": "s01_一章_08.txt.scn",
+      "scene_title_jp": "一章",
+      "line_count": 126
+    },
+    {
+      "name": "s01_一章_09",
+      "file": "scenarios/s01_一章_09.json",
+      "source_file": "s01_一章_09.txt.scn",
+      "scene_title_jp": "一章",
+      "line_count": 139
+    },
+    {
+      "name": "s01_一章_10",
+      "file": "scenarios/s01_一章_10.json",
+      "source_file": "s01_一章_10.txt.scn",
+      "scene_title_jp": "一章",
+      "line_count": 63
+    },
+    {
+      "name": "s01_一章_11",
+      "file": "scenarios/s01_一章_11.json",
+      "source_file": "s01_一章_11.txt.scn",
+      "scene_title_jp": "一章",
+      "line_count": 80
+    },
+    {
+      "name": "s01_一章_12",
+      "file": "scenarios/s01_一章_12.json",
+      "source_file": "s01_一章_12.txt.scn",
+      "scene_title_jp": "一章",
+      "line_count": 193
+    },
+    {
+      "name": "s01_一章_13",
+      "file": "scenarios/s01_一章_13.json",
+      "source_file": "s01_一章_13.txt.scn",
+      "scene_title_jp": "一章",
+      "line_count": 113
+    },
+    {
+      "name": "s01_一章h01",
+      "file": "scenarios/s01_一章h01.json",
+      "source_file": "s01_一章h01.txt.scn",
+      "scene_title_jp": "一章",
+      "line_count": 305
+    },
+    {
+      "name": "s01_一章h02",
+      "file": "scenarios/s01_一章h02.json",
+      "source_file": "s01_一章h02.txt.scn",
+      "scene_title_jp": "一章",
+      "line_count": 243
+    },
+    {
+      "name": "s02_二章",
+      "file": "scenarios/s02_二章.json",
+      "source_file": "s02_二章.txt.scn",
+      "scene_title_jp": "二章",
+      "line_count": 15
+    },
+    {
+      "name": "s02_二章_02",
+      "file": "scenarios/s02_二章_02.json",
+      "source_file": "s02_二章_02.txt.scn",
+      "scene_title_jp": "二章",
+      "line_count": 129
+    },
+    {
+      "name": "s02_二章_03",
+      "file": "scenarios/s02_二章_03.json",
+      "source_file": "s02_二章_03.txt.scn",
+      "scene_title_jp": "二章",
+      "line_count": 72
+    },
+    {
+      "name": "s02_二章_04",
+      "file": "scenarios/s02_二章_04.json",
+      "source_file": "s02_二章_04.txt.scn",
+      "scene_title_jp": "二章",
+      "line_count": 167
+    },
+    {
+      "name": "s02_二章_05",
+      "file": "scenarios/s02_二章_05.json",
+      "source_file": "s02_二章_05.txt.scn",
+      "scene_title_jp": "二章",
+      "line_count": 68
+    },
+    {
+      "name": "s02_二章_06",
+      "file": "scenarios/s02_二章_06.json",
+      "source_file": "s02_二章_06.txt.scn",
+      "scene_title_jp": "二章",
+      "line_count": 117
+    },
+    {
+      "name": "s02_二章_07",
+      "file": "scenarios/s02_二章_07.json",
+      "source_file": "s02_二章_07.txt.scn",
+      "scene_title_jp": "二章",
+      "line_count": 176
+    },
+    {
+      "name": "s02_二章_08",
+      "file": "scenarios/s02_二章_08.json",
+      "source_file": "s02_二章_08.txt.scn",
+      "scene_title_jp": "二章",
+      "line_count": 203
+    },
+    {
+      "name": "s02_二章_09",
+      "file": "scenarios/s02_二章_09.json",
+      "source_file": "s02_二章_09.txt.scn",
+      "scene_title_jp": "二章",
+      "line_count": 79
+    },
+    {
+      "name": "s02_二章_10",
+      "file": "scenarios/s02_二章_10.json",
+      "source_file": "s02_二章_10.txt.scn",
+      "scene_title_jp": "二章",
+      "line_count": 98
+    },
+    {
+      "name": "s02_二章h01",
+      "file": "scenarios/s02_二章h01.json",
+      "source_file": "s02_二章h01.txt.scn",
+      "scene_title_jp": "二章",
+      "line_count": 305
+    },
+    {
+      "name": "s03_三章",
+      "file": "scenarios/s03_三章.json",
+      "source_file": "s03_三章.txt.scn",
+      "scene_title_jp": "三章",
+      "line_count": 58
+    },
+    {
+      "name": "s03_三章_02",
+      "file": "scenarios/s03_三章_02.json",
+      "source_file": "s03_三章_02.txt.scn",
+      "scene_title_jp": "三章",
+      "line_count": 58
+    },
+    {
+      "name": "s03_三章_03",
+      "file": "scenarios/s03_三章_03.json",
+      "source_file": "s03_三章_03.txt.scn",
+      "scene_title_jp": "三章",
+      "line_count": 218
+    },
+    {
+      "name": "s03_三章_04",
+      "file": "scenarios/s03_三章_04.json",
+      "source_file": "s03_三章_04.txt.scn",
+      "scene_title_jp": "三章",
+      "line_count": 177
+    },
+    {
+      "name": "s03_三章_05",
+      "file": "scenarios/s03_三章_05.json",
+      "source_file": "s03_三章_05.txt.scn",
+      "scene_title_jp": "三章",
+      "line_count": 87
+    },
+    {
+      "name": "s03_三章_06",
+      "file": "scenarios/s03_三章_06.json",
+      "source_file": "s03_三章_06.txt.scn",
+      "scene_title_jp": "三章",
+      "line_count": 106
+    },
+    {
+      "name": "s03_三章_07",
+      "file": "scenarios/s03_三章_07.json",
+      "source_file": "s03_三章_07.txt.scn",
+      "scene_title_jp": "三章",
+      "line_count": 231
+    },
+    {
+      "name": "s03_三章_08",
+      "file": "scenarios/s03_三章_08.json",
+      "source_file": "s03_三章_08.txt.scn",
+      "scene_title_jp": "三章",
+      "line_count": 101
+    },
+    {
+      "name": "s03_三章_09",
+      "file": "scenarios/s03_三章_09.json",
+      "source_file": "s03_三章_09.txt.scn",
+      "scene_title_jp": "三章",
+      "line_count": 69
+    },
+    {
+      "name": "s03_三章h01",
+      "file": "scenarios/s03_三章h01.json",
+      "source_file": "s03_三章h01.txt.scn",
+      "scene_title_jp": "三章",
+      "line_count": 305
+    },
+    {
+      "name": "s03_三章h02",
+      "file": "scenarios/s03_三章h02.json",
+      "source_file": "s03_三章h02.txt.scn",
+      "scene_title_jp": "三章",
+      "line_count": 321
+    },
+    {
+      "name": "s03_三章h03",
+      "file": "scenarios/s03_三章h03.json",
+      "source_file": "s03_三章h03.txt.scn",
+      "scene_title_jp": "三章",
+      "line_count": 266
+    },
+    {
+      "name": "s04_四章",
+      "file": "scenarios/s04_四章.json",
+      "source_file": "s04_四章.txt.scn",
+      "scene_title_jp": "四章",
+      "line_count": 256
+    },
+    {
+      "name": "s04_四章_02",
+      "file": "scenarios/s04_四章_02.json",
+      "source_file": "s04_四章_02.txt.scn",
+      "scene_title_jp": "四章",
+      "line_count": 41
+    },
+    {
+      "name": "s04_四章_03",
+      "file": "scenarios/s04_四章_03.json",
+      "source_file": "s04_四章_03.txt.scn",
+      "scene_title_jp": "四章",
+      "line_count": 115
+    },
+    {
+      "name": "s04_四章h01",
+      "file": "scenarios/s04_四章h01.json",
+      "source_file": "s04_四章h01.txt.scn",
+      "scene_title_jp": "四章",
+      "line_count": 320
+    },
+    {
+      "name": "s04_四章h02",
+      "file": "scenarios/s04_四章h02.json",
+      "source_file": "s04_四章h02.txt.scn",
+      "scene_title_jp": "四章",
+      "line_count": 191
+    },
+    {
+      "name": "s04_四章h03",
+      "file": "scenarios/s04_四章h03.json",
+      "source_file": "s04_四章h03.txt.scn",
+      "scene_title_jp": "四章",
+      "line_count": 342
+    }
+  ]
+}

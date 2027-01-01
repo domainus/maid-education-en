@@ -1,0 +1,13 @@
+# Stream Mode Help Tips
+
+dsload
+	Cannot load save outside stream-safe scenes.	Please change your setting in CONFIG.
+
+&savedata
+	${Current.action("getItemHelpText",this,"dsload")}
+
+dsextra
+	Not available while Stream Mode is active.	Please change your setting in CONFIG.
+
+dsconf
+	Cannot change this setting during a non-streamable scene.

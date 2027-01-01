@@ -1,0 +1,44 @@
+option
+	Open the Config menu.
+
+auto
+	Start / Stop Auto mode.
+
+skip
+	Start / Stop Skip mode.
+
+log
+	Open the Backlog.
+
+prev
+	Return to the previous choice.
+
+next
+	Jump to the next choice.
+
+vreplay
+	Replay the current voice line.
+
+qvsave
+	Bookmark the current voice line.
+
+hide
+	Temporarily hide the message window.
+
+save
+	Open the Save menu.
+
+load
+	Open the Load menu.
+
+qsave
+	Quick Save.
+
+qload
+	Quick Load.
+
+title
+	Return to the Title screen.
+
+exit
+	Exit the game.
