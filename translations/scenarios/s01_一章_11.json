@@ -4,7 +4,7 @@
   "source_bin_rel": "_hxv4_hash/0FD3480DDD67B91E/00000121_6D10075EAD9FD74C3E237B9FCB8493D0D4C22C4C814D679007CF63362B3E8D85.bin",
   "source_json_rel": "_hxv4_hash/0FD3480DDD67B91E/00000121_6D10075EAD9FD74C3E237B9FCB8493D0D4C22C4C814D679007CF63362B3E8D85.bin.json",
   "scene_title_jp": "一章",
-  "scene_title_en": "",
+  "scene_title_en": "Chapter 1",
   "line_count": 80,
   "entries": [
     {
@@ -16,7 +16,7 @@
       "speaker_en": "",
       "jp": "「ただいま」",
       "jp_plain": "「ただいま」",
-      "en": "",
+      "en": "\"I'm back.\"",
       "tags": []
     },
     {
@@ -28,7 +28,7 @@
       "speaker_en": "",
       "jp": "「おかえりなさい、先輩」",
       "jp_plain": "「おかえりなさい、先輩」",
-      "en": "",
+      "en": "\"Welcome back, Miss Rurikawa!\"",
       "tags": []
     },
     {
@@ -40,7 +40,7 @@
       "speaker_en": "",
       "jp": "一日の仕事を終えたのに、カレンははつらつと元気な声で迎えてくれた。",
       "jp_plain": "一日の仕事を終えたのに、カレンははつらつと元気な声で迎えてくれた。",
-      "en": "",
+      "en": "Even after a full day's work, Karen greeted me in a bright, spirited voice.",
       "tags": []
     },
     {
@@ -52,7 +52,7 @@
       "speaker_en": "",
       "jp": "「一人だったけど、仕事のほうはどうだった？」",
       "jp_plain": "「一人だったけど、仕事のほうはどうだった？」",
-      "en": "",
+      "en": "\"You were on your own today—how did your duties go?\"",
       "tags": []
     },
     {
@@ -64,7 +64,7 @@
       "speaker_en": "",
       "jp": "「は、はい。先輩のアドバイスのおかげで、\\nなんとか一人でも終わらすことが出来ました」",
       "jp_plain": "「は、はい。先輩のアドバイスのおかげで、なんとか一人でも終わらすことが出来ました」",
-      "en": "",
+      "en": "\"Y-Yes! Thanks to your advice, I somehow managed to get everything done all by myself!\"",
       "tags": []
     },
     {
@@ -76,7 +76,7 @@
       "speaker_en": "",
       "jp": "「あと、みんな思ってたより親切でした」",
       "jp_plain": "「あと、みんな思ってたより親切でした」",
-      "en": "",
+      "en": "\"And everyone was much kinder than I expected!\"",
       "tags": []
     },
     {
@@ -88,7 +88,7 @@
       "speaker_en": "",
       "jp": "にっこり、と笑顔になる。\\nこの笑顔は無条件に信じられる。",
       "jp_plain": "にっこり、と笑顔になる。この笑顔は無条件に信じられる。",
-      "en": "",
+      "en": "She beamed with an open smile—a smile I could trust without reservation.",
       "tags": []
     },
     {
@@ -100,7 +100,7 @@
       "speaker_en": "",
       "jp": "「そう。それなら、よかった」",
       "jp_plain": "「そう。それなら、よかった」",
-      "en": "",
+      "en": "\"I see. I'm glad to hear it.\"",
       "tags": []
     },
     {
@@ -112,7 +112,7 @@
       "speaker_en": "",
       "jp": "部屋に入るなり、ベッドに腰かけた。\\nカレンに頼られたら、邪険にできるメイドはいないだろう、と思いながら。",
       "jp_plain": "部屋に入るなり、ベッドに腰かけた。カレンに頼られたら、邪険にできるメイドはいないだろう、と思いながら。",
-      "en": "",
+      "en": "The moment I stepped inside, I sank onto the edge of my bed, thinking that no maid in the house could possibly be harsh to Karen when she asked for help.",
       "tags": []
     },
     {
@@ -124,7 +124,7 @@
       "speaker_en": "",
       "jp": "すぐに着替えて、お風呂に行くべきなのだが、\\n今日ばかりはすぐに立ち上がれなさそうだ。",
       "jp_plain": "すぐに着替えて、お風呂に行くべきなのだが、今日ばかりはすぐに立ち上がれなさそうだ。",
-      "en": "",
+      "en": "I knew I ought to change at once and head to the bath, yet tonight I could scarcely bring myself to stand back up.",
       "tags": []
     },
     {
@@ -136,7 +136,7 @@
       "speaker_en": "",
       "jp": "「ふぅ」",
       "jp_plain": "「ふぅ」",
-      "en": "",
+      "en": "\"Phew...\"",
       "tags": []
     },
     {
@@ -148,7 +148,7 @@
       "speaker_en": "",
       "jp": "「……だいぶお疲れのようですね」",
       "jp_plain": "「……だいぶお疲れのようですね」",
-      "en": "",
+      "en": "\"...You look completely exhausted.\"",
       "tags": []
     },
     {
@@ -160,7 +160,7 @@
       "speaker_en": "",
       "jp": "心配そうにカレンは近づいて、\\n私の顔を覗き込んだ。",
       "jp_plain": "心配そうにカレンは近づいて、私の顔を覗き込んだ。",
-      "en": "",
+      "en": "Karen stepped closer with a worried look and peered into my face.",
       "tags": []
     },
     {
@@ -172,7 +172,7 @@
       "speaker_en": "",
       "jp": "「ええ、ずっと気を張っていたから流石に疲れたわ」",
       "jp_plain": "「ええ、ずっと気を張っていたから流石に疲れたわ」",
-      "en": "",
+      "en": "\"Yes. I was on edge the entire time, so I'm thoroughly worn out.\"",
       "tags": []
     },
     {
@@ -184,7 +184,7 @@
       "speaker_en": "",
       "jp": "ここのお屋敷は広大で掃除するにも一苦労だが、\\n仕事自体は毎日同じなので、一日の作業効率を配慮出来る。",
       "jp_plain": "ここのお屋敷は広大で掃除するにも一苦労だが、仕事自体は毎日同じなので、一日の作業効率を配慮出来る。",
-      "en": "",
+      "en": "This manor was vast and cleaning it was hard work, yet because the routine stayed the same each day, one could plan one's pace efficiently.",
       "tags": []
     },
     {
@@ -196,7 +196,7 @@
       "speaker_en": "",
       "jp": "外は勝手が違いすぎた。慣れない景色、声、従者として気も抜けない。",
       "jp_plain": "外は勝手が違いすぎた。慣れない景色、声、従者として気も抜けない。",
-      "en": "",
+      "en": "Going out into town was an entirely different matter—unfamiliar sights, roaring crowds, and not a single second where an attendant could let her guard down.",
       "tags": []
     },
     {
@@ -208,7 +208,7 @@
       "speaker_en": "",
       "jp": "「そんなに……。\\nちなみに、お昼はどこ行ってたんですか？」",
       "jp_plain": "「そんなに……。ちなみに、お昼はどこ行ってたんですか？」",
-      "en": "",
+      "en": "\"That tiring...? By the way, where did you go this afternoon?\"",
       "tags": []
     },
     {
@@ -220,7 +220,7 @@
       "speaker_en": "",
       "jp": "「ポイマン様の視察のお手伝いで、街へ出ていたわ。\\n……人[あた]中りをしちゃったみたい」",
       "jp_plain": "「ポイマン様の視察のお手伝いで、街へ出ていたわ。……人あたりをしちゃったみたい」",
-      "en": "",
+      "en": "\"I went into town to assist with Lord Poiman's inspection tour. ...I think all the crowds gave me a bit of a headache.\"",
       "tags": []
     },
     {
@@ -232,7 +232,7 @@
       "speaker_en": "",
       "jp": "領主とはいえ、\\nあの男に会いに来る人たちがあれほどいたのは……。\\n流石に予想外だった。",
       "jp_plain": "領主とはいえ、あの男に会いに来る人たちがあれほどいたのは……。流石に予想外だった。",
-      "en": "",
+      "en": "Lord of the domain or not, seeing such throngs turn out just to meet that man... had genuinely caught me off guard.",
       "tags": []
     },
     {
@@ -244,7 +244,7 @@
       "speaker_en": "",
       "jp": "「ポイマン様と一緒なら、大変でしたよね……」",
       "jp_plain": "「ポイマン様と一緒なら、大変でしたよね……」",
-      "en": "",
+      "en": "\"Going out with Lord Poiman must have been tough...\"",
       "tags": []
     },
     {
@@ -256,7 +256,7 @@
       "speaker_en": "",
       "jp": "「不思議なの。ポイマン様は領主よ。\\n税金を取っていく側の人なのに、どうしてあんなに歓迎されるのかしら」",
       "jp_plain": "「不思議なの。ポイマン様は領主よ。税金を取っていく側の人なのに、どうしてあんなに歓迎されるのかしら」",
-      "en": "",
+      "en": "\"It's strange, though. Lord Poiman is their ruler—the one who collects their taxes. Why do they welcome him so enthusiastically?\"",
       "tags": []
     },
     {
@@ -268,7 +268,7 @@
       "speaker_en": "",
       "jp": "税金、と言った瞬間、カレンがうん、と頷いた。",
       "jp_plain": "税金、と言った瞬間、カレンがうん、と頷いた。",
-      "en": "",
+      "en": "The instant I said 'taxes,' Karen gave a little nod.",
       "tags": []
     },
     {
@@ -280,7 +280,7 @@
       "speaker_en": "",
       "jp": "「そうなんですよねー。持っていく側ですポイマン様。\\nでも、その気持ち分かります。\\n領主様が来たとなると誰だって会いたいですよ！」",
       "jp_plain": "「そうなんですよねー。持っていく側ですポイマン様。でも、その気持ち分かります。領主様が来たとなると誰だって会いたいですよ！」",
-      "en": "",
+      "en": "\"True enough, Lord Poiman is the one taking taxes! Still, I totally understand how they feel. When the lord comes to town, everybody wants to see him!\"",
       "tags": []
     },
     {
@@ -292,7 +292,7 @@
       "speaker_en": "",
       "jp": "「……どうしてそう思うの？」",
       "jp_plain": "「……どうしてそう思うの？」",
-      "en": "",
+      "en": "\"...Why do you think so?\"",
       "tags": []
     },
     {
@@ -304,7 +304,7 @@
       "speaker_en": "",
       "jp": "少し体を動かして、カレンを見つめた。",
       "jp_plain": "少し体を動かして、カレンを見つめた。",
-      "en": "",
+      "en": "Shifting slightly on the bed, I looked up at Karen.",
       "tags": []
     },
     {
@@ -316,7 +316,7 @@
       "speaker_en": "",
       "jp": "「ええっと……\\n基本的に、人が集まっていたら興味がわくというか？\\n娯楽が少ないからですね」",
       "jp_plain": "「ええっと……基本的に、人が集まっていたら興味がわくというか？娯楽が少ないからですね」",
-      "en": "",
+      "en": "\"Um, well... mostly, whenever a crowd gathers, people just get curious, right? There isn't much else for entertainment.\"",
       "tags": []
     },
     {
@@ -328,7 +328,7 @@
       "speaker_en": "",
       "jp": "野次馬心理と呆れたが、集団に興味がわくのは\\n人間の本能の一つなので、確かにわかる。",
       "jp_plain": "野次馬心理と呆れたが、集団に興味がわくのは人間の本能の一つなので、確かにわかる。",
-      "en": "",
+      "en": "I almost sighed at plain rubbernecking, yet curiosity toward a crowd was basic human instinct—that much made sense.",
       "tags": []
     },
     {
@@ -340,7 +340,7 @@
       "speaker_en": "",
       "jp": "「でも、一番は自分たちの街を支えてくれる領主様に\\n会いたいな、ってなります」",
       "jp_plain": "「でも、一番は自分たちの街を支えてくれる領主様に会いたいな、ってなります」",
-      "en": "",
+      "en": "\"More than anything, though, people just want to see the lord who looks out for their town.\"",
       "tags": []
     },
     {
@@ -352,7 +352,7 @@
       "speaker_en": "",
       "jp": "「大人なら分かるけど、子供でもそう思うものなの？\\n有名だから？」",
       "jp_plain": "「大人なら分かるけど、子供でもそう思うものなの？有名だから？」",
-      "en": "",
+      "en": "\"I can understand that for adults, but do even young children feel that way? Simply because he's famous?\"",
       "tags": []
     },
     {
@@ -364,7 +364,7 @@
       "speaker_en": "",
       "jp": "貴族の子供なら親と共に挨拶するのが当たり前だが、\\n平民の子供にまで慕われているのは、意外だった。",
       "jp_plain": "貴族の子供なら親と共に挨拶するのが当たり前だが、平民の子供にまで慕われているのは、意外だった。",
-      "en": "",
+      "en": "Noble children were naturally expected to pay respects alongside their parents, yet seeing commoners' children adore him so warmly had taken me aback.",
       "tags": []
     },
     {
@@ -376,7 +376,7 @@
       "speaker_en": "",
       "jp": "「お家にもよりますけど、自分の家族、両親が子供の頃の\\n街について話をしていたら、気になると思います」",
       "jp_plain": "「お家にもよりますけど、自分の家族、両親が子供の頃の街について話をしていたら、気になると思います」",
-      "en": "",
+      "en": "\"It depends on the family, of course, but when your parents tell stories about what the town used to be like when they were kids, it makes you curious.\"",
       "tags": []
     },
     {
@@ -388,7 +388,7 @@
       "speaker_en": "",
       "jp": "「『自分が子供の頃は、街は危険だった』\\n『スリなんて当たり前、外を歩くだけでも大変』とか」",
       "jp_plain": "「『自分が子供の頃は、街は危険だった』『スリなんて当たり前、外を歩くだけでも大変』とか」",
-      "en": "",
+      "en": "\"They say things like, 'When I was little, the streets weren't safe—pickpockets were everywhere, and just walking outside was scary.'\"",
       "tags": []
     },
     {
@@ -400,7 +400,7 @@
       "speaker_en": "",
       "jp": "「『今が平和に暮らせるのは、今の領主様のおかげだよ』\\n『だから、領主様には感謝しようね』って話すんです」",
       "jp_plain": "「『今が平和に暮らせるのは、今の領主様のおかげだよ』『だから、領主様には感謝しようね』って話すんです」",
-      "en": "",
+      "en": "\"And then they say, 'The reason we can live in peace now is all thanks to our lord, so we must always be grateful to him.'\"",
       "tags": []
     },
     {
@@ -412,7 +412,7 @@
       "speaker_en": "",
       "jp": "「そうゆう話を聞くと、領主様ってすごいんだ。って、\\n純粋に感動するんですよね」",
       "jp_plain": "「そうゆう話を聞くと、領主様ってすごいんだ。って、純粋に感動するんですよね」",
-      "en": "",
+      "en": "\"When you hear stories like that, you can't help thinking, 'Wow, our lord must be amazing!'\"",
       "tags": []
     },
     {
@@ -424,7 +424,7 @@
       "speaker_en": "",
       "jp": "「子供って自分たちの親が、一番凄いと思ってるので、\\nそれ以上にすごい人がいることに、余計に驚くんですよ」",
       "jp_plain": "「子供って自分たちの親が、一番凄いと思ってるので、それ以上にすごい人がいることに、余計に驚くんですよ」",
-      "en": "",
+      "en": "\"Kids think their own parents are the greatest people in the world, so hearing there's someone even greater than them leaves a huge impression.\"",
       "tags": []
     },
     {
@@ -436,7 +436,7 @@
       "speaker_en": "",
       "jp": "「とてもよく分かるわ」",
       "jp_plain": "「とてもよく分かるわ」",
-      "en": "",
+      "en": "\"That makes complete sense.\"",
       "tags": []
     },
     {
@@ -448,7 +448,7 @@
       "speaker_en": "",
       "jp": "確かに子供は、一番身近な大人である親から情報を得る。\\n自分の親が信頼する相手を信じるのは当然だ。",
       "jp_plain": "確かに子供は、一番身近な大人である親から情報を得る。自分の親が信頼する相手を信じるのは当然だ。",
-      "en": "",
+      "en": "Indeed, children learned about the world from the adults closest to them—their parents. It was only natural for them to trust whomever their parents trusted.",
       "tags": []
     },
     {
@@ -460,7 +460,7 @@
       "speaker_en": "",
       "jp": "私も幼い頃にポイマンと出会っていたら、\\nあの男を疑うことなく信じていたのだろう%p-1;%fＭＳ ゴシック;――%p;%fuser;。",
       "jp_plain": "私も幼い頃にポイマンと出会っていたら、あの男を疑うことなく信じていたのだろう――。",
-      "en": "",
+      "en": "Had I met Poiman as a little girl, I too would surely have believed in him without a shadow of a doubt—",
       "tags": [
         "%p-1;",
         "%fＭＳ ゴシック;",
@@ -477,7 +477,7 @@
       "speaker_en": "",
       "jp": "「だから、忙しいはずの領主様が自分の街に来たら、\\n嬉しくて、会いにいくと思います」",
       "jp_plain": "「だから、忙しいはずの領主様が自分の街に来たら、嬉しくて、会いにいくと思います」",
-      "en": "",
+      "en": "\"So when the lord—who must be terribly busy—actually visits their own street, they're thrilled and rush out to greet him.\"",
       "tags": []
     },
     {
@@ -489,7 +489,7 @@
       "speaker_en": "",
       "jp": "「『いつもありがとう』\\n『あなたのおかげで大好きな家族と元気に暮らせます』」",
       "jp_plain": "「『いつもありがとう』『あなたのおかげで大好きな家族と元気に暮らせます』」",
-      "en": "",
+      "en": "\"'Thank you for everything. Because of you, I can live happily and safely with my beloved family.'\"",
       "tags": []
     },
     {
@@ -501,7 +501,7 @@
       "speaker_en": "",
       "jp": "「私なら、そんな風にお礼の言葉を伝えたいです」",
       "jp_plain": "「私なら、そんな風にお礼の言葉を伝えたいです」",
-      "en": "",
+      "en": "\"If it were me, that's how I'd want to thank him.\"",
       "tags": []
     },
     {
@@ -513,7 +513,7 @@
       "speaker_en": "",
       "jp": "今日、耳に残るほど聞かされた無数の言葉を、\\nここでもまたカレンの声で聞く。\\nどんな顔をしたらいいの……。",
       "jp_plain": "今日、耳に残るほど聞かされた無数の言葉を、ここでもまたカレンの声で聞く。どんな顔をしたらいいの……。",
-      "en": "",
+      "en": "Countless words like those had rung in my ears all day, and now I was hearing them all over again from Karen's lips. What expression was I even supposed to wear...?",
       "tags": []
     },
     {
@@ -525,7 +525,7 @@
       "speaker_en": "",
       "jp": "「あなたって本当、良い人ね」",
       "jp_plain": "「あなたって本当、良い人ね」",
-      "en": "",
+      "en": "\"You truly are a good person, Karen.\"",
       "tags": []
     },
     {
@@ -537,7 +537,7 @@
       "speaker_en": "",
       "jp": "お世辞ではなく、純粋な感想だった。",
       "jp_plain": "お世辞ではなく、純粋な感想だった。",
-      "en": "",
+      "en": "It was not flattery—simply my honest impression.",
       "tags": []
     },
     {
@@ -549,7 +549,7 @@
       "speaker_en": "",
       "jp": "「ええっ、そんなことないですよ?!\\n良い人というか、単純なんじゃ……ないかな？」",
       "jp_plain": "「ええっ、そんなことないですよ?!良い人というか、単純なんじゃ……ないかな？」",
-      "en": "",
+      "en": "\"Wh-What?! Not at all! Rather than good, maybe I'm just... simple-minded?\"",
       "tags": []
     },
     {
@@ -561,7 +561,7 @@
       "speaker_en": "",
       "jp": "「自分に優しくしてくれる人のことを、\\nすぐ信用しちゃって。えへへ」",
       "jp_plain": "「自分に優しくしてくれる人のことを、すぐ信用しちゃって。えへへ」",
-      "en": "",
+      "en": "\"Anyone who treats me kindly, I end up trusting right away. Ehehe.\"",
       "tags": []
     },
     {
@@ -573,7 +573,7 @@
       "speaker_en": "",
       "jp": "「……上辺ばかりの親切かもしれないわよ？」",
       "jp_plain": "「……上辺ばかりの親切かもしれないわよ？」",
-      "en": "",
+      "en": "\"...What if that kindness is only skin-deep?\"",
       "tags": []
     },
     {
@@ -585,7 +585,7 @@
       "speaker_en": "",
       "jp": "貴族の世界は建前社会だ。\\nどんなに慕われようとも、自分たちの得にならないと分かると、すぐに掌を返す。",
       "jp_plain": "貴族の世界は建前社会だ。どんなに慕われようとも、自分たちの得にならないと分かると、すぐに掌を返す。",
-      "en": "",
+      "en": "Aristocratic society ran entirely on facades. No matter how fondly people courted you, the instant you ceased to serve their interests, they flipped their hands without hesitation.",
       "tags": []
     },
     {
@@ -597,7 +597,7 @@
       "speaker_en": "",
       "jp": "誰も自分の身に不利益なことは起きて欲しくない。",
       "jp_plain": "誰も自分の身に不利益なことは起きて欲しくない。",
-      "en": "",
+      "en": "Nobody wanted misfortune touching themselves.",
       "tags": []
     },
     {
@@ -609,7 +609,7 @@
       "speaker_en": "",
       "jp": "そう頭では理解していても、\\n実際に経験をすると、虚しさが募った。",
       "jp_plain": "そう頭では理解していても、実際に経験をすると、虚しさが募った。",
-      "en": "",
+      "en": "Even when my mind understood that, experiencing it firsthand left a hollow ache behind.",
       "tags": []
     },
     {
@@ -621,7 +621,7 @@
       "speaker_en": "",
       "jp": "「ああ、確かにそうゆう考えの人もいますよね」",
       "jp_plain": "「ああ、確かにそうゆう考えの人もいますよね」",
-      "en": "",
+      "en": "\"Oh, sure, there are definitely people who think like that.\"",
       "tags": []
     },
     {
@@ -633,7 +633,7 @@
       "speaker_en": "",
       "jp": "「でも、誰かに親切するのって、\\n心に余裕がないとできないと思います」",
       "jp_plain": "「でも、誰かに親切するのって、心に余裕がないとできないと思います」",
-      "en": "",
+      "en": "\"Still, I think you can't be kind to others unless you have room in your own heart.\"",
       "tags": []
     },
     {
@@ -645,7 +645,7 @@
       "speaker_en": "",
       "jp": "「私のお父さんとお母さんは優しい人たちですけど、\\nやっぱり、忙しいときは言葉や態度が厳しくなりますし」",
       "jp_plain": "「私のお父さんとお母さんは優しい人たちですけど、やっぱり、忙しいときは言葉や態度が厳しくなりますし」",
-      "en": "",
+      "en": "\"My mother and father are gentle people, but even they get sharp in their words and tone whenever they're swamped with work.\"",
       "tags": []
     },
     {
@@ -657,7 +657,7 @@
       "speaker_en": "",
       "jp": "「でも、落ち着いたら『さっきはごめんね』\\nって、すぐに謝ってくれます」",
       "jp_plain": "「でも、落ち着いたら『さっきはごめんね』って、すぐに謝ってくれます」",
-      "en": "",
+      "en": "\"Yet the moment things calm down, they immediately apologize and say, 'Sorry about earlier.'\"",
       "tags": []
     },
     {
@@ -669,7 +669,7 @@
       "speaker_en": "",
       "jp": "「もし、私に親切にしてくれた人が、\\n見せかけの優しさだとしても、\\n私は信じたい人を信じます」",
       "jp_plain": "「もし、私に親切にしてくれた人が、見せかけの優しさだとしても、私は信じたい人を信じます」",
-      "en": "",
+      "en": "\"So even if someone's kindness toward me turns out to be only a facade, I'd still rather believe in the people I want to believe in.\"",
       "tags": []
     },
     {
@@ -681,7 +681,7 @@
       "speaker_en": "",
       "jp": "「そのほうが、私にとって気分がいいです」",
       "jp_plain": "「そのほうが、私にとって気分がいいです」",
-      "en": "",
+      "en": "\"It makes me feel much happier that way.\"",
       "tags": []
     },
     {
@@ -693,7 +693,7 @@
       "speaker_en": "",
       "jp": "晴れやかな笑顔で答えるカレンに、\\n私は意表を突かれた。",
       "jp_plain": "晴れやかな笑顔で答えるカレンに、私は意表を突かれた。",
-      "en": "",
+      "en": "Karen's bright, untroubled smile caught me completely off guard.",
       "tags": []
     },
     {
@@ -705,7 +705,7 @@
       "speaker_en": "",
       "jp": "「（こんな、純粋な人がいるなんて……）」",
       "jp_plain": "「（こんな、純粋な人がいるなんて……）」",
-      "en": "",
+      "en": "(To think someone this pure actually exists...)",
       "tags": []
     },
     {
@@ -717,7 +717,7 @@
       "speaker_en": "",
       "jp": "少なくとも、私が知っている貴族にはいなかった。",
       "jp_plain": "少なくとも、私が知っている貴族にはいなかった。",
-      "en": "",
+      "en": "There had certainly been no one like her among the nobles I knew.",
       "tags": []
     },
     {
@@ -729,7 +729,7 @@
       "speaker_en": "",
       "jp": "女学院の同級生たちでさえ、私が貴族じゃなくなると、\\n憐れむことはあっても、皆、離れていってしまった。",
       "jp_plain": "女学院の同級生たちでさえ、私が貴族じゃなくなると、憐れむことはあっても、皆、離れていってしまった。",
-      "en": "",
+      "en": "Even my classmates from the girls' academy—the moment I ceased to be a noblewoman, they offered pity at best, and every last one drifted away.",
       "tags": []
     },
     {
@@ -741,7 +741,7 @@
       "speaker_en": "",
       "jp": "邸にいたメイドや従僕たちはどうだったのだろう。\\n一人一人を深く知ることなく、離れてしまったことが今は悲しい。",
       "jp_plain": "邸にいたメイドや従僕たちはどうだったのだろう。一人一人を深く知ることなく、離れてしまったことが今は悲しい。",
-      "en": "",
+      "en": "What about the maids and footmen back at our manor? It saddened me now that we had parted before I ever truly got to know each of them.",
       "tags": []
     },
     {
@@ -753,7 +753,7 @@
       "speaker_en": "",
       "jp": "「……わ、私が信じたい人には……\\n勿論、先輩も含まれています」",
       "jp_plain": "「……わ、私が信じたい人には……勿論、先輩も含まれています」",
-      "en": "",
+      "en": "\"...A-And of course, among the people I want to believe in... you're included too, Miss Rurikawa.\"",
       "tags": []
     },
     {
@@ -765,7 +765,7 @@
       "speaker_en": "",
       "jp": "「……私？」",
       "jp_plain": "「……私？」",
-      "en": "",
+      "en": "\"...Me?\"",
       "tags": []
     },
     {
@@ -777,7 +777,7 @@
       "speaker_en": "",
       "jp": "「はい！」",
       "jp_plain": "「はい！」",
-      "en": "",
+      "en": "\"Yes!\"",
       "tags": []
     },
     {
@@ -789,7 +789,7 @@
       "speaker_en": "",
       "jp": "カレンは迷うことなく返事をすると、\\n声を震わせながら、一生懸命口を動かした。",
       "jp_plain": "カレンは迷うことなく返事をすると、声を震わせながら、一生懸命口を動かした。",
-      "en": "",
+      "en": "Answering without the slightest hesitation, Karen pressed on earnestly, her voice trembling just a touch.",
       "tags": []
     },
     {
@@ -801,7 +801,7 @@
       "speaker_en": "",
       "jp": "「今日の仕事、本当は一人で出来るか心配だったんですが、\\nお出かけ前にアドバイスしてくれたので心強かったです」",
       "jp_plain": "「今日の仕事、本当は一人で出来るか心配だったんですが、お出かけ前にアドバイスしてくれたので心強かったです」",
-      "en": "",
+      "en": "\"To tell the truth, I was terrified I wouldn't manage today's work on my own, so your advice before you left meant the world to me.\"",
       "tags": []
     },
     {
@@ -813,7 +813,7 @@
       "speaker_en": "",
       "jp": "「それは、あなたの先輩としての私の仕事で、\\nあなたに早く仕事を覚えてもらいたかったから……」",
       "jp_plain": "「それは、あなたの先輩としての私の仕事で、あなたに早く仕事を覚えてもらいたかったから……」",
-      "en": "",
+      "en": "\"That was merely my duty as your senior—I simply wanted you to learn the ropes quickly...\"",
       "tags": []
     },
     {
@@ -825,7 +825,7 @@
       "speaker_en": "",
       "jp": "「そうだとしても……。\\n今日、本当にとても助かりました。\\n顔も知らない先輩に相談なんて思いつかなかったです」",
       "jp_plain": "「そうだとしても……。今日、本当にとても助かりました。顔も知らない先輩に相談なんて思いつかなかったです」",
-      "en": "",
+      "en": "\"Even so... you really saved me today. I never would have had the courage to go ask senior maids whose faces I barely knew.\"",
       "tags": []
     },
     {
@@ -837,7 +837,7 @@
       "speaker_en": "",
       "jp": "「やっぱり一人だと、まだ心細かったので……\\nみんな、よく聞いてくれた、みたいな感じでした」",
       "jp_plain": "「やっぱり一人だと、まだ心細かったので……みんな、よく聞いてくれた、みたいな感じでした」",
-      "en": "",
+      "en": "\"Being alone still made me anxious... yet everyone listened to me so kindly.\"",
       "tags": []
     },
     {
@@ -849,7 +849,7 @@
       "speaker_en": "",
       "jp": "やっぱり、この子は善意の塊だ。\\n先輩たちは、失敗した時の手助けを面倒がっただけかも知れないのに。",
       "jp_plain": "やっぱり、この子は善意の塊だ。先輩たちは、失敗した時の手助けを面倒がっただけかも知れないのに。",
-      "en": "",
+      "en": "This girl really was pure goodwill through and through. For all she knew, the senior maids had only helped to avoid cleaning up mistakes later.",
       "tags": []
     },
     {
@@ -861,7 +861,7 @@
       "speaker_en": "",
       "jp": "……きっとカレンならそうはならないだろう。\\n皆、この素直な子を素直に助けたのだろう。",
       "jp_plain": "……きっとカレンならそうはならないだろう。皆、この素直な子を素直に助けたのだろう。",
-      "en": "",
+      "en": "...No, with Karen, that surely wasn't the case. Everyone must have genuinely wanted to help such an earnest girl.",
       "tags": []
     },
     {
@@ -873,7 +873,7 @@
       "speaker_en": "",
       "jp": "「あ、あの……。\\n先輩のこと、椿先輩って呼んでいいですか？」",
       "jp_plain": "「あ、あの……。先輩のこと、椿先輩って呼んでいいですか？」",
-      "en": "",
+      "en": "\"U-Um... Would it be all right if I called you Miss Tsubaki from now on?\"",
       "tags": []
     },
     {
@@ -885,7 +885,7 @@
       "speaker_en": "",
       "jp": "カレンがベッドの上で居住まいを正し、はにかむように笑った。",
       "jp_plain": "カレンがベッドの上で居住まいを正し、はにかむように笑った。",
-      "en": "",
+      "en": "Sitting up neatly on her bed, Karen offered a shy smile.",
       "tags": []
     },
     {
@@ -897,7 +897,7 @@
       "speaker_en": "",
       "jp": "「こうして、お部屋まで一緒になれたのも\\nなにかの縁だと思いますし……\\n私、もっと椿先輩と仲良くなりたいです」",
       "jp_plain": "「こうして、お部屋まで一緒になれたのもなにかの縁だと思いますし……私、もっと椿先輩と仲良くなりたいです」",
-      "en": "",
+      "en": "\"I feel like it must be fate that we even ended up sharing a room... and I really want to grow closer to you, Miss Tsubaki.\"",
       "tags": []
     },
     {
@@ -909,7 +909,7 @@
       "speaker_en": "",
       "jp": "「……ええ、構わないわ。カレン」",
       "jp_plain": "「……ええ、構わないわ。カレン」",
-      "en": "",
+      "en": "\"...Yes, I don't mind at all, Karen.\"",
       "tags": []
     },
     {
@@ -921,7 +921,7 @@
       "speaker_en": "",
       "jp": "そう答えるのに、精一杯だった。",
       "jp_plain": "そう答えるのに、精一杯だった。",
-      "en": "",
+      "en": "That was all I could manage to get out.",
       "tags": []
     },
     {
@@ -933,7 +933,7 @@
       "speaker_en": "",
       "jp": "「ありがとうございます、椿先輩。\\n改めて、よろしくお願いいたします」",
       "jp_plain": "「ありがとうございます、椿先輩。改めて、よろしくお願いいたします」",
-      "en": "",
+      "en": "\"Thank you, Miss Tsubaki! I look forward to working with you even more from now on.\"",
       "tags": []
     },
     {
@@ -945,7 +945,7 @@
       "speaker_en": "",
       "jp": "「……こちらこそ」",
       "jp_plain": "「……こちらこそ」",
-      "en": "",
+      "en": "\"...Likewise.\"",
       "tags": []
     },
     {
@@ -957,7 +957,7 @@
       "speaker_en": "",
       "jp": "嬉しそうに私の手を掴んだカレンに、\\n私は同じように彼女の手を、そっと握り返す。",
       "jp_plain": "嬉しそうに私の手を掴んだカレンに、私は同じように彼女の手を、そっと握り返す。",
-      "en": "",
+      "en": "As Karen happily clasped my hands, I gently squeezed hers in return.",
       "tags": []
     },
     {
@@ -969,7 +969,7 @@
       "speaker_en": "",
       "jp": "この屋敷に来て初めて、心ほぐれた瞬間だった。",
       "jp_plain": "この屋敷に来て初めて、心ほぐれた瞬間だった。",
-      "en": "",
+      "en": "For the very first time since coming to this manor, my heart felt a little lighter.",
       "tags": []
     }
   ]

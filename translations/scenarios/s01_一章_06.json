@@ -4,7 +4,7 @@
   "source_bin_rel": "_hxv4_hash/0FD3480DDD67B91E/0000011c_BB89EF03BA9486BB1EB43FB67970513C014F8B0E5019E2F31396747578C27F9A.bin",
   "source_json_rel": "_hxv4_hash/0FD3480DDD67B91E/0000011c_BB89EF03BA9486BB1EB43FB67970513C014F8B0E5019E2F31396747578C27F9A.bin.json",
   "scene_title_jp": "一章",
-  "scene_title_en": "",
+  "scene_title_en": "Chapter 1",
   "line_count": 88,
   "entries": [
     {
@@ -16,7 +16,7 @@
       "speaker_en": "",
       "jp": "屋敷で過ごす初めての夜のせいか。",
       "jp_plain": "屋敷で過ごす初めての夜のせいか。",
-      "en": "",
+      "en": "Perhaps it was because this was her first night at the manor.",
       "tags": []
     },
     {
@@ -28,7 +28,7 @@
       "speaker_en": "",
       "jp": "さっきからカレンは、落ち着かない様子で\\nベッドに腰かけている。",
       "jp_plain": "さっきからカレンは、落ち着かない様子でベッドに腰かけている。",
-      "en": "",
+      "en": "For some time now, Karen had been sitting restlessly on the edge of her bed.",
       "tags": []
     },
     {
@@ -40,7 +40,7 @@
       "speaker_en": "",
       "jp": "「カレンさん」",
       "jp_plain": "「カレンさん」",
-      "en": "",
+      "en": "\"Karen.\"",
       "tags": []
     },
     {
@@ -52,7 +52,7 @@
       "speaker_en": "",
       "jp": "「ひゃい！」",
       "jp_plain": "「ひゃい！」",
-      "en": "",
+      "en": "\"Eep!\"",
       "tags": []
     },
     {
@@ -64,7 +64,7 @@
       "speaker_en": "",
       "jp": "声をかけられると、思わなかったのだろう。",
       "jp_plain": "声をかけられると、思わなかったのだろう。",
-      "en": "",
+      "en": "She must not have expected me to speak to her.",
       "tags": []
     },
     {
@@ -76,7 +76,7 @@
       "speaker_en": "",
       "jp": "カレンはビクッて音が聞こえそうなくらい、肩を上げた。",
       "jp_plain": "カレンはビクッて音が聞こえそうなくらい、肩を上げた。",
-      "en": "",
+      "en": "Karen's shoulders shot up with a jolt so sharp I could almost hear it.",
       "tags": []
     },
     {
@@ -88,7 +88,7 @@
       "speaker_en": "",
       "jp": "「明日から忙しくなるから、\\n今のうちに荷物の整理をしたほうがいいわ」",
       "jp_plain": "「明日から忙しくなるから、今のうちに荷物の整理をしたほうがいいわ」",
-      "en": "",
+      "en": "\"Tomorrow will be busy, so it would be best to unpack your things while you can.\"",
       "tags": []
     },
     {
@@ -100,7 +100,7 @@
       "speaker_en": "",
       "jp": "「そ、そうですよね。\\nええと、仕舞う場所は……」",
       "jp_plain": "「そ、そうですよね。ええと、仕舞う場所は……」",
-      "en": "",
+      "en": "\"Y-You're right. Um, where should I put them...\"",
       "tags": []
     },
     {
@@ -112,7 +112,7 @@
       "speaker_en": "",
       "jp": "なぜか、カレンは気まずそうに目を泳がす。",
       "jp_plain": "なぜか、カレンは気まずそうに目を泳がす。",
-      "en": "",
+      "en": "For some reason, Karen's eyes darted about awkwardly.",
       "tags": []
     },
     {
@@ -124,7 +124,7 @@
       "speaker_en": "",
       "jp": "仕舞う場所なんて見れば分かると思うのだけど……。\\n不思議に思い、部屋を見渡していると%p-1;%fＭＳ ゴシック;――%p;%fuser;。",
       "jp_plain": "仕舞う場所なんて見れば分かると思うのだけど……。不思議に思い、部屋を見渡していると――。",
-      "en": "",
+      "en": "I thought it would be obvious enough at a glance... Puzzled, I looked around the room—",
       "tags": [
         "%p-1;",
         "%fＭＳ ゴシック;",
@@ -141,7 +141,7 @@
       "speaker_en": "",
       "jp": "自分が失念していたことに、ようやく気付く。",
       "jp_plain": "自分が失念していたことに、ようやく気付く。",
-      "en": "",
+      "en": "Only then did I realize what I had completely overlooked.",
       "tags": []
     },
     {
@@ -153,7 +153,7 @@
       "speaker_en": "",
       "jp": "「……ごめんなさい。\\nドレッサーもワードローブも一つだけだったわね」",
       "jp_plain": "「……ごめんなさい。ドレッサーもワードローブも一つだけだったわね」",
-      "en": "",
+      "en": "\"...I'm sorry. There is only one dresser and one wardrobe in here, isn't there?\"",
       "tags": []
     },
     {
@@ -165,7 +165,7 @@
       "speaker_en": "",
       "jp": "「共用になってしまうけど、\\nどちらも左右に引き出しがあるから、分けて使いましょう」",
       "jp_plain": "「共用になってしまうけど、どちらも左右に引き出しがあるから、分けて使いましょう」",
-      "en": "",
+      "en": "\"We will have to share them, but both have drawers on the left and right, so let's divide them between us.\"",
       "tags": []
     },
     {
@@ -177,7 +177,7 @@
       "speaker_en": "",
       "jp": "「使用する場所は……。\\nお互いが使用するベッドの配置場所と同じでいいかしら？」",
       "jp_plain": "「使用する場所は……。お互いが使用するベッドの配置場所と同じでいいかしら？」",
-      "en": "",
+      "en": "\"As for which side we each use... shall we match them to the sides our beds are on?\"",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
       "speaker_en": "",
       "jp": "「大丈夫です。ありがとうございます」",
       "jp_plain": "「大丈夫です。ありがとうございます」",
-      "en": "",
+      "en": "\"That's perfectly fine. Thank you very much.\"",
       "tags": []
     },
     {
@@ -201,7 +201,7 @@
       "speaker_en": "",
       "jp": "「気にしないで。\\nむしろ、私も失念してたわ」",
       "jp_plain": "「気にしないで。むしろ、私も失念してたわ」",
-      "en": "",
+      "en": "\"Don't mention it. Honestly, it completely slipped my mind.\"",
       "tags": []
     },
     {
@@ -213,7 +213,7 @@
       "speaker_en": "",
       "jp": "「気づくのが遅れてごめんなさい。\\n言いだしにくかったわよね？」",
       "jp_plain": "「気づくのが遅れてごめんなさい。言いだしにくかったわよね？」",
-      "en": "",
+      "en": "\"I'm sorry I was so slow to notice. It must have been hard for you to bring up, wasn't it?\"",
       "tags": []
     },
     {
@@ -225,7 +225,7 @@
       "speaker_en": "",
       "jp": "「いえ！」",
       "jp_plain": "「いえ！」",
-      "en": "",
+      "en": "\"Not at all!\"",
       "tags": []
     },
     {
@@ -237,7 +237,7 @@
       "speaker_en": "",
       "jp": "首をぶんぶんと横に振って、笑顔になる。\\n人懐っこい子犬のみたいな子だ。",
       "jp_plain": "首をぶんぶんと横に振って、笑顔になる。人懐っこい子犬のみたいな子だ。",
-      "en": "",
+      "en": "Shaking her head vigorously from side to side, she broke into a bright smile. She was just like a friendly little puppy.",
       "tags": []
     },
     {
@@ -249,7 +249,7 @@
       "speaker_en": "",
       "jp": "「今後も今みたいに困ることがあったら、\\n遠慮なく言ってちょうだい」",
       "jp_plain": "「今後も今みたいに困ることがあったら、遠慮なく言ってちょうだい」",
-      "en": "",
+      "en": "\"If anything else troubles you like this from now on, please don't hesitate to tell me.\"",
       "tags": []
     },
     {
@@ -261,7 +261,7 @@
       "speaker_en": "",
       "jp": "「今みたいに、私が気づいていないこともあるから、\\n相談してくれると私も助かるわ」",
       "jp_plain": "「今みたいに、私が気づいていないこともあるから、相談してくれると私も助かるわ」",
-      "en": "",
+      "en": "\"There are things I fail to notice, just as I did just now, so it truly helps me when you speak up.\"",
       "tags": []
     },
     {
@@ -273,7 +273,7 @@
       "speaker_en": "",
       "jp": "「ありがとうございます。\\nでは、次は……遠慮なく」",
       "jp_plain": "「ありがとうございます。では、次は……遠慮なく」",
-      "en": "",
+      "en": "\"Thank you very much. Then next time... I won't hold back.\"",
       "tags": []
     },
     {
@@ -285,7 +285,7 @@
       "speaker_en": "",
       "jp": "「ええ」",
       "jp_plain": "「ええ」",
-      "en": "",
+      "en": "\"Good.\"",
       "tags": []
     },
     {
@@ -297,7 +297,7 @@
       "speaker_en": "",
       "jp": "いくら今日まで共用部屋を一人で使用してたとはいえ、\\n流石に迂闊すぎた。",
       "jp_plain": "いくら今日まで共用部屋を一人で使用してたとはいえ、流石に迂闊すぎた。",
-      "en": "",
+      "en": "Even if I had been using this shared room alone until today, that had been far too careless of me.",
       "tags": []
     },
     {
@@ -309,7 +309,7 @@
       "speaker_en": "",
       "jp": "考えてみれば、女学院の頃も私の部屋は個室だった。",
       "jp_plain": "考えてみれば、女学院の頃も私の部屋は個室だった。",
-      "en": "",
+      "en": "Come to think of it, even back at the girls' academy, I had always had a private room.",
       "tags": []
     },
     {
@@ -321,7 +321,7 @@
       "speaker_en": "",
       "jp": "誰かと共同生活することは、私にとって初めての経験だ。",
       "jp_plain": "誰かと共同生活することは、私にとって初めての経験だ。",
-      "en": "",
+      "en": "Living side by side with someone else was an entirely new experience for me.",
       "tags": []
     },
     {
@@ -333,7 +333,7 @@
       "speaker_en": "",
       "jp": "これからは、私自身も気を付けないといけない。",
       "jp_plain": "これからは、私自身も気を付けないといけない。",
-      "en": "",
+      "en": "From here on, I would have to be more mindful myself.",
       "tags": []
     },
     {
@@ -345,7 +345,7 @@
       "speaker_en": "",
       "jp": "「ええぇっ?!　うわぁあああ！」",
       "jp_plain": "「ええぇっ?!　うわぁあああ！」",
-      "en": "",
+      "en": "\"Wh-Whaaat?! Whoaaa!\"",
       "tags": []
     },
     {
@@ -357,7 +357,7 @@
       "speaker_en": "",
       "jp": "「え？」",
       "jp_plain": "「え？」",
-      "en": "",
+      "en": "\"What?\"",
       "tags": []
     },
     {
@@ -369,7 +369,7 @@
       "speaker_en": "",
       "jp": "カレンの叫び声に驚いて振り向くと、\\n鞄から荷物が溢れ出す光景に言葉を失った。",
       "jp_plain": "カレンの叫び声に驚いて振り向くと、鞄から荷物が溢れ出す光景に言葉を失った。",
-      "en": "",
+      "en": "Startled by Karen's shriek, I spun around—and was struck speechless by the sight of belongings erupting out of her bag.",
       "tags": []
     },
     {
@@ -381,7 +381,7 @@
       "speaker_en": "",
       "jp": "「（鞄が……爆発した？）」",
       "jp_plain": "「（鞄が……爆発した？）」",
-      "en": "",
+      "en": "(Did her bag... just explode?)",
       "tags": []
     },
     {
@@ -393,7 +393,7 @@
       "speaker_en": "",
       "jp": "「あああっ、すみません！\\nやだもー恥ずかしいなあ！」",
       "jp_plain": "「あああっ、すみません！やだもー恥ずかしいなあ！」",
-      "en": "",
+      "en": "\"A-Ah, I'm so sorry! Oh no, how embarrassing!\"",
       "tags": []
     },
     {
@@ -405,7 +405,7 @@
       "speaker_en": "",
       "jp": "「（どうすればその小さな鞄に、\\nこんなに詰め込めるの！？）」",
       "jp_plain": "「（どうすればその小さな鞄に、こんなに詰め込めるの！？）」",
-      "en": "",
+      "en": "(How on earth did she manage to cram that much into such a small bag?!)",
       "tags": []
     },
     {
@@ -417,7 +417,7 @@
       "speaker_en": "",
       "jp": "いくら住み込みで働くとはいえ、いや住み込みだからこそ、\\n下着や寝間着などの必要最低限のものだけで十分なはずだ。",
       "jp_plain": "いくら住み込みで働くとはいえ、いや住み込みだからこそ、下着や寝間着などの必要最低限のものだけで十分なはずだ。",
-      "en": "",
+      "en": "Even for a live-in maid—no, precisely because we lived on the premises—the bare essentials like undergarments and nightclothes should have been more than enough.",
       "tags": []
     },
     {
@@ -429,7 +429,7 @@
       "speaker_en": "",
       "jp": "この屋敷は制服一式と一部日用品が支給されるというのに。\\nこの邸の外でも自費で買えるのに。",
       "jp_plain": "この屋敷は制服一式と一部日用品が支給されるというのに。この邸の外でも自費で買えるのに。",
-      "en": "",
+      "en": "The manor provided our uniforms and basic daily necessities anyway, and anything else could be bought in town with one's own wages.",
       "tags": []
     },
     {
@@ -441,7 +441,7 @@
       "speaker_en": "",
       "jp": "飛び散る下着やタオルなどに呆気にとられてると、\\n小さな箱が足元に転がってきた。",
       "jp_plain": "飛び散る下着やタオルなどに呆気にとられてると、小さな箱が足元に転がってきた。",
-      "en": "",
+      "en": "As I stood stunned amid scattered undergarments and towels, a small box rolled right up to my feet.",
       "tags": []
     },
     {
@@ -453,7 +453,7 @@
       "speaker_en": "",
       "jp": "「（……可愛らしい箱）」",
       "jp_plain": "「（……可愛らしい箱）」",
-      "en": "",
+      "en": "(...What a charming little box.)",
       "tags": []
     },
     {
@@ -465,7 +465,7 @@
       "speaker_en": "",
       "jp": "「カレンさん、落とし物よ」",
       "jp_plain": "「カレンさん、落とし物よ」",
-      "en": "",
+      "en": "\"Karen, you dropped this.\"",
       "tags": []
     },
     {
@@ -477,7 +477,7 @@
       "speaker_en": "",
       "jp": "「え？　ああっ、すみません。\\nありがとうございます」",
       "jp_plain": "「え？　ああっ、すみません。ありがとうございます」",
-      "en": "",
+      "en": "\"Huh? Oh, I'm sorry! Thank you so much!\"",
       "tags": []
     },
     {
@@ -489,7 +489,7 @@
       "speaker_en": "",
       "jp": "差し出すと、幸せを絵に描いたような顔で胸に抱いた。",
       "jp_plain": "差し出すと、幸せを絵に描いたような顔で胸に抱いた。",
-      "en": "",
+      "en": "When I handed it to her, she clutched it to her chest with a look of pure, radiant happiness.",
       "tags": []
     },
     {
@@ -501,7 +501,7 @@
       "speaker_en": "",
       "jp": "「これ、大事なものだったんです。\\nよかった、なくさないで」",
       "jp_plain": "「これ、大事なものだったんです。よかった、なくさないで」",
-      "en": "",
+      "en": "\"This is very precious to me. Thank goodness it didn't get lost.\"",
       "tags": []
     },
     {
@@ -513,7 +513,7 @@
       "speaker_en": "",
       "jp": "「そうなの？」",
       "jp_plain": "「そうなの？」",
-      "en": "",
+      "en": "\"Oh? Is it?\"",
       "tags": []
     },
     {
@@ -525,7 +525,7 @@
       "speaker_en": "",
       "jp": "「はい。これ、裁縫箱なんですよ」",
       "jp_plain": "「はい。これ、裁縫箱なんですよ」",
-      "en": "",
+      "en": "\"Yes. It's a sewing box.\"",
       "tags": []
     },
     {
@@ -537,7 +537,7 @@
       "speaker_en": "",
       "jp": "「その小さな箱が？」",
       "jp_plain": "「その小さな箱が？」",
-      "en": "",
+      "en": "\"That tiny little box?\"",
       "tags": []
     },
     {
@@ -549,7 +549,7 @@
       "speaker_en": "",
       "jp": "女学院で刺繍をすることがあったが、\\n私の持っている裁縫箱はそれなりに大きなものだった。",
       "jp_plain": "女学院で刺繍をすることがあったが、私の持っている裁縫箱はそれなりに大きなものだった。",
-      "en": "",
+      "en": "I had done embroidery back at the girls' academy, and my own sewing box had been quite sizable.",
       "tags": []
     },
     {
@@ -561,7 +561,7 @@
       "speaker_en": "",
       "jp": "私はそれを手放した。指抜きは銀、鋏のグリップはきらきら光る真珠母貝だったけれど、他の銀器とともに売ってしまった。",
       "jp_plain": "私はそれを手放した。指抜きは銀、鋏のグリップはきらきら光る真珠母貝だったけれど、他の銀器とともに売ってしまった。",
-      "en": "",
+      "en": "I had parted with it. The thimble was silver, and the scissors had gleaming mother-of-pearl handles, yet I had sold it off along with the rest of our silverware.",
       "tags": []
     },
     {
@@ -573,7 +573,7 @@
       "speaker_en": "",
       "jp": "瑠璃川家の紋章は全て叩き潰した上で。",
       "jp_plain": "瑠璃川家の紋章は全て叩き潰した上で。",
-      "en": "",
+      "en": "Only after hammering out every last Rurikawa family crest, of course.",
       "tags": []
     },
     {
@@ -585,7 +585,7 @@
       "speaker_en": "",
       "jp": "「はい。\\n小さいけど、必要なものは全部仕舞えるんですよ。ほら」",
       "jp_plain": "「はい。小さいけど、必要なものは全部仕舞えるんですよ。ほら」",
-      "en": "",
+      "en": "\"Yes! It's small, but it holds everything I need. Look!\"",
       "tags": []
     },
     {
@@ -597,7 +597,7 @@
       "speaker_en": "",
       "jp": "カレンが蓋を開けると、箱は四方に開く。",
       "jp_plain": "カレンが蓋を開けると、箱は四方に開く。",
-      "en": "",
+      "en": "When Karen lifted the lid, the sides of the box unfolded neatly in all four directions.",
       "tags": []
     },
     {
@@ -609,7 +609,7 @@
       "speaker_en": "",
       "jp": "「よく出来ているわね」",
       "jp_plain": "「よく出来ているわね」",
-      "en": "",
+      "en": "\"How cleverly made.\"",
       "tags": []
     },
     {
@@ -621,7 +621,7 @@
       "speaker_en": "",
       "jp": "中の道具は一般的なものだろう。使い勝手がとてもよさそうで、私もこういうのが欲しいと一瞬思った。",
       "jp_plain": "中の道具は一般的なものだろう。使い勝手がとてもよさそうで、私もこういうのが欲しいと一瞬思った。",
-      "en": "",
+      "en": "The tools inside were ordinary enough, yet everything looked so practical and handy that for a moment I wished I had one myself.",
       "tags": []
     },
     {
@@ -633,7 +633,7 @@
       "speaker_en": "",
       "jp": "「そうなんですよ。これ、私の両親のお手製なんです」",
       "jp_plain": "「そうなんですよ。これ、私の両親のお手製なんです」",
-      "en": "",
+      "en": "\"Isn't it? My parents made this by hand for me.\"",
       "tags": []
     },
     {
@@ -645,7 +645,7 @@
       "speaker_en": "",
       "jp": "手作りと知り、納得する。\\n布地で作られた裁縫箱は、どこか温かみを感じた。",
       "jp_plain": "手作りと知り、納得する。布地で作られた裁縫箱は、どこか温かみを感じた。",
-      "en": "",
+      "en": "Hearing it was handmade, I understood at once. Covered in fabric, the little sewing box carried a gentle warmth.",
       "tags": []
     },
     {
@@ -657,7 +657,7 @@
       "speaker_en": "",
       "jp": "「私がポイマン様のお屋敷に働くことが決まったので、\\nお祝いのものです」",
       "jp_plain": "「私がポイマン様のお屋敷に働くことが決まったので、お祝いのものです」",
-      "en": "",
+      "en": "\"It was a congratulatory gift when I was accepted to work at Lord Poiman's manor.\"",
       "tags": []
     },
     {
@@ -669,7 +669,7 @@
       "speaker_en": "",
       "jp": "「お父さんが紙で箱の形を作って、\\nお母さんが可愛い布を使って裁縫箱を作ってくれました」",
       "jp_plain": "「お父さんが紙で箱の形を作って、お母さんが可愛い布を使って裁縫箱を作ってくれました」",
-      "en": "",
+      "en": "\"My father shaped the box out of sturdy cardboard, and my mother covered it in pretty cloth to make it into a sewing box.\"",
       "tags": []
     },
     {
@@ -681,7 +681,7 @@
       "speaker_en": "",
       "jp": "「で、二人の作る姿を見た弟が『俺もなにかする』って、\\n指ぬきをプレゼントしてくれたんです」",
       "jp_plain": "「で、二人の作る姿を見た弟が『俺もなにかする』って、指ぬきをプレゼントしてくれたんです」",
-      "en": "",
+      "en": "\"And then my little brother saw them working on it and said, 'I want to do something too,' so he gave me this thimble.\"",
       "tags": []
     },
     {
@@ -693,7 +693,7 @@
       "speaker_en": "",
       "jp": "「素敵な贈り物ね」",
       "jp_plain": "「素敵な贈り物ね」",
-      "en": "",
+      "en": "\"What a wonderful gift.\"",
       "tags": []
     },
     {
@@ -705,7 +705,7 @@
       "speaker_en": "",
       "jp": "陶器の指抜きには可愛い花の絵が染め付けられていた。",
       "jp_plain": "陶器の指抜きには可愛い花の絵が染め付けられていた。",
-      "en": "",
+      "en": "Painted onto the porcelain thimble was a delicate motif of little flowers.",
       "tags": []
     },
     {
@@ -717,7 +717,7 @@
       "speaker_en": "",
       "jp": "「はい」",
       "jp_plain": "「はい」",
-      "en": "",
+      "en": "\"Yes.\"",
       "tags": []
     },
     {
@@ -729,7 +729,7 @@
       "speaker_en": "",
       "jp": "満面の笑みでカレンは微笑んだ。",
       "jp_plain": "満面の笑みでカレンは微笑んだ。",
-      "en": "",
+      "en": "Karen beamed from ear to ear.",
       "tags": []
     },
     {
@@ -741,7 +741,7 @@
       "speaker_en": "",
       "jp": "そうかと思えば、何故か急に顔を曇らせる。",
       "jp_plain": "そうかと思えば、何故か急に顔を曇らせる。",
-      "en": "",
+      "en": "Yet the very next instant, her face inexplicably clouded over.",
       "tags": []
     },
     {
@@ -753,7 +753,7 @@
       "speaker_en": "",
       "jp": "感情がそのまま顔に出るなんて、素直な人だ。",
       "jp_plain": "感情がそのまま顔に出るなんて、素直な人だ。",
-      "en": "",
+      "en": "Every emotion showed straight on her face; what an open, guileless girl she was.",
       "tags": []
     },
     {
@@ -765,7 +765,7 @@
       "speaker_en": "",
       "jp": "「あ、でも……これ……。\\n両親の心配の表れでもあるので、少し複雑です」",
       "jp_plain": "「あ、でも……これ……。両親の心配の表れでもあるので、少し複雑です」",
-      "en": "",
+      "en": "\"Ah, though... this is also a sign of how worried my parents are, so I have mixed feelings about it.\"",
       "tags": []
     },
     {
@@ -777,7 +777,7 @@
       "speaker_en": "",
       "jp": "「そうなの？」",
       "jp_plain": "「そうなの？」",
-      "en": "",
+      "en": "\"Oh? Why is that?\"",
       "tags": []
     },
     {
@@ -789,7 +789,7 @@
       "speaker_en": "",
       "jp": "「ええ……」",
       "jp_plain": "「ええ……」",
-      "en": "",
+      "en": "\"Well...\"",
       "tags": []
     },
     {
@@ -801,7 +801,7 @@
       "speaker_en": "",
       "jp": "「お屋敷で働くうちに、素敵な光景を目にし続けて、\\n気持ちが浮ついてしまうこともあるだろうからと……」",
       "jp_plain": "「お屋敷で働くうちに、素敵な光景を目にし続けて、気持ちが浮ついてしまうこともあるだろうからと……」",
-      "en": "",
+      "en": "\"They worried that working in a grand manor and seeing lovely things every day might turn my head and make me get carried away...\"",
       "tags": []
     },
     {
@@ -813,7 +813,7 @@
       "speaker_en": "",
       "jp": "「『うちは貴族じゃありません』\\n『お給金がよくても、無駄遣いはしないこと』」",
       "jp_plain": "「『うちは貴族じゃありません』『お給金がよくても、無駄遣いはしないこと』」",
-      "en": "",
+      "en": "\"'We are not nobility,' they told me. 'Even if the pay is good, you must never be wasteful.'\"",
       "tags": []
     },
     {
@@ -825,7 +825,7 @@
       "speaker_en": "",
       "jp": "「『ちゃんと直せるものは直して、物は大事にするんだよ』って、釘を刺されました」",
       "jp_plain": "「『ちゃんと直せるものは直して、物は大事にするんだよ』って、釘を刺されました」",
-      "en": "",
+      "en": "\"'Mend whatever can be mended, and take good care of your things,' they hammered into me—like driving in a nail.\"",
       "tags": []
     },
     {
@@ -837,7 +837,7 @@
       "speaker_en": "",
       "jp": "「でも、この場合、釘じゃなくて、針ですね。\\nあはは」",
       "jp_plain": "「でも、この場合、釘じゃなくて、針ですね。あはは」",
-      "en": "",
+      "en": "\"Though I suppose in this case, it wasn't a nail—it was a needle. Ahaha.\"",
       "tags": []
     },
     {
@@ -849,7 +849,7 @@
       "speaker_en": "",
       "jp": "……上手いこと言うわね。",
       "jp_plain": "……上手いこと言うわね。",
-      "en": "",
+      "en": "...Rather clever of her.",
       "tags": []
     },
     {
@@ -861,7 +861,7 @@
       "speaker_en": "",
       "jp": "「って、失礼しました。\\n……お、面白くないですよね？」",
       "jp_plain": "「って、失礼しました。……お、面白くないですよね？」",
-      "en": "",
+      "en": "\"Oh, excuse me! ...Th-That wasn't funny at all, was it?\"",
       "tags": []
     },
     {
@@ -873,7 +873,7 @@
       "speaker_en": "",
       "jp": "感心していたのだけど、黙っていたからか。\\nカレンは怒っているように見えたようだ。",
       "jp_plain": "感心していたのだけど、黙っていたからか。カレンは怒っているように見えたようだ。",
-      "en": "",
+      "en": "I had actually been impressed, but perhaps because I stayed silent, Karen thought I was displeased.",
       "tags": []
     },
     {
@@ -885,7 +885,7 @@
       "speaker_en": "",
       "jp": "「そんなことはないわ」",
       "jp_plain": "「そんなことはないわ」",
-      "en": "",
+      "en": "\"Not at all.\"",
       "tags": []
     },
     {
@@ -897,7 +897,7 @@
       "speaker_en": "",
       "jp": "「大丈夫です。お気遣いありがとうございます。\\nす、すぐに片づけますね」",
       "jp_plain": "「大丈夫です。お気遣いありがとうございます。す、すぐに片づけますね」",
-      "en": "",
+      "en": "\"It's fine, thank you for trying to be kind. I-I'll clean all this up right away!\"",
       "tags": []
     },
     {
@@ -909,7 +909,7 @@
       "speaker_en": "",
       "jp": "カレンは慌てた様子でそそくさと、\\n他に落ちた物を拾っていく。",
       "jp_plain": "カレンは慌てた様子でそそくさと、他に落ちた物を拾っていく。",
-      "en": "",
+      "en": "Flustered, Karen scrambled briskly to gather the rest of her scattered belongings.",
       "tags": []
     },
     {
@@ -921,7 +921,7 @@
       "speaker_en": "",
       "jp": "手伝ってあげたいが、この様子だと、声をかけたら\\nまた驚かせてしまうかもしれない。",
       "jp_plain": "手伝ってあげたいが、この様子だと、声をかけたらまた驚かせてしまうかもしれない。",
-      "en": "",
+      "en": "I wanted to help, yet in her current state, calling out to her again might only startle her worse.",
       "tags": []
     },
     {
@@ -933,7 +933,7 @@
       "speaker_en": "",
       "jp": "そういえば、女学院の頃も似たような経験があった。",
       "jp_plain": "そういえば、女学院の頃も似たような経験があった。",
-      "en": "",
+      "en": "Come to think of it, I had experienced something very similar back at the girls' academy.",
       "tags": []
     },
     {
@@ -945,7 +945,7 @@
       "speaker_en": "",
       "jp": "あのときは、瑠璃川家という古くからの貴族故に、\\n恐れ多くもかしこまる感じだったが%p-1;%fＭＳ ゴシック;――%p;%fuser;。",
       "jp_plain": "あのときは、瑠璃川家という古くからの貴族故に、恐れ多くもかしこまる感じだったが――。",
-      "en": "",
+      "en": "Back then, people grew stiff out of awe for House Rurikawa's ancient noble lineage—",
       "tags": [
         "%p-1;",
         "%fＭＳ ゴシック;",
@@ -962,7 +962,7 @@
       "speaker_en": "",
       "jp": "まさか、メイドとなった私のことを、\\n緊張する人がいるなんて、想像もしなかった。",
       "jp_plain": "まさか、メイドとなった私のことを、緊張する人がいるなんて、想像もしなかった。",
-      "en": "",
+      "en": "Never had I imagined that someone would still feel nervous around me even after I had become a maid.",
       "tags": []
     },
     {
@@ -974,7 +974,7 @@
       "speaker_en": "",
       "jp": "もしかして、私って……怖い？",
       "jp_plain": "もしかして、私って……怖い？",
-      "en": "",
+      "en": "Could it be that I'm... intimidating?",
       "tags": []
     },
     {
@@ -986,7 +986,7 @@
       "speaker_en": "",
       "jp": "いや……そんな、まさか。",
       "jp_plain": "いや……そんな、まさか。",
-      "en": "",
+      "en": "No... surely not.",
       "tags": []
     },
     {
@@ -998,7 +998,7 @@
       "speaker_en": "",
       "jp": "これまで、笑顔で親切に接することを心掛けて生きてきた。",
       "jp_plain": "これまで、笑顔で親切に接することを心掛けて生きてきた。",
-      "en": "",
+      "en": "All my life, I had made a point of smiling and treating everyone with kindness.",
       "tags": []
     },
     {
@@ -1010,7 +1010,7 @@
       "speaker_en": "",
       "jp": "……けど、この屋敷に来てから、笑うどころか、\\n必要以上に会話せず、過ごしている。",
       "jp_plain": "……けど、この屋敷に来てから、笑うどころか、必要以上に会話せず、過ごしている。",
-      "en": "",
+      "en": "...Yet ever since arriving at this manor, far from smiling, I had barely spoken a word beyond what was strictly necessary.",
       "tags": []
     },
     {
@@ -1022,7 +1022,7 @@
       "speaker_en": "",
       "jp": "「（もっとお話をしないと。\\nそれに笑い方も練習した方がいいのかしら……）」",
       "jp_plain": "「（もっとお話をしないと。それに笑い方も練習した方がいいのかしら……）」",
-      "en": "",
+      "en": "(I really ought to talk more. And perhaps I should practice how to smile again...)",
       "tags": []
     },
     {
@@ -1034,7 +1034,7 @@
       "speaker_en": "",
       "jp": "もしかして、共同生活をするということは、\\n私が想像するより難しいのかもしれない。",
       "jp_plain": "もしかして、共同生活をするということは、私が想像するより難しいのかもしれない。",
-      "en": "",
+      "en": "Living together with someone else might prove harder than I had imagined.",
       "tags": []
     },
     {
@@ -1046,7 +1046,7 @@
       "speaker_en": "",
       "jp": "「（……明日は少し笑ってみようかな）」",
       "jp_plain": "「（……明日は少し笑ってみようかな）」",
-      "en": "",
+      "en": "(...Maybe I'll try smiling a little tomorrow.)",
       "tags": []
     },
     {
@@ -1058,7 +1058,7 @@
       "speaker_en": "",
       "jp": "これから一緒に同じ部屋で生活するのだ。\\n私がカレンを緊張させていたら世話はない。",
       "jp_plain": "これから一緒に同じ部屋で生活するのだ。私がカレンを緊張させていたら世話はない。",
-      "en": "",
+      "en": "We were going to share this room from now on. It would hardly do for me to keep Karen on edge.",
       "tags": []
     },
     {
@@ -1070,7 +1070,7 @@
       "speaker_en": "",
       "jp": "新しい生活に、緊張しているカレンとは別の意味で、\\n私は初めての共同生活に戸惑いを覚えるのだった。",
       "jp_plain": "新しい生活に、緊張しているカレンとは別の意味で、私は初めての共同生活に戸惑いを覚えるのだった。",
-      "en": "",
+      "en": "In a way entirely different from Karen's jitters over her new life, I found myself quietly bewildered by my very first taste of living with a roommate.",
       "tags": []
     }
   ]

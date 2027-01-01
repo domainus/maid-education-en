@@ -44,7 +44,10 @@ def main():
             # Check stray unclosed formatting tags
             if re.search(r"%[a-zA-Z][^;\s]*$", en):
                 errors.append(f"{fn.name}#{e['id']}: unclosed % tag: {en[:60]!r}")
-            # Check extremely long single text box (>240 chars may overflow 4 lines)
+            # KiriKiri PSB scripts require literal \\n (not raw 0x0A newline)
+            if "\n" in en or "\r" in en:
+                errors.append(f"{fn.name}#{e['id']}: raw newline in EN (use literal \\\\n): {en[:60]!r}")
+            # Check extremely long single text box (>260 chars may overflow 4 lines)
             if len(en) > 260:
                 warnings.append(f"{fn.name}#{e['id']}: long line ({len(en)} chars): {en[:60]!r}")
 

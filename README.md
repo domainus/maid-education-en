@@ -1,6 +1,12 @@
 # Maid Education — English Translation Patch
 
-Lightweight, holistic, single-file drag-and-drop English translation patch for **メイド教育。―没落貴族・瑠璃川椿とメイドたち―** (*Maid Education: Fallen Aristocrat Tsubaki Rurikawa and the Maids*, Kyockcho-kyoku / Purple software, v1.02).
+Lightweight (~9.4 MB), holistic, single-file drag-and-drop English translation patch for **メイド教育。―没落貴族・瑠璃川椿とメイドたち―** (*Maid Education: Fallen Aristocrat Tsubaki Rurikawa and the Maids*, Kyockcho-kyoku / Purple software, v1.02).
+
+## Coverage (v1.0)
+
+- **Main Story & All H-Scenes:** 100% translated — all **49 / 49 scenarios** (**7,588 / 7,588 lines**) across the Prologue and Chapters 1–4, with all 44 speaker names and chapter titles localized.
+- **UI Text & Engine:** Window title, version string (`1.02 [EN v1.0]`), all help/tips text, Config sample text, Standing Gallery text editor, BGM track list, native English space-delimited word wrapping (`global.LanguageWordBreaks = [ 0 ]`), English font sizing, and the full Win32 menu bar (`File`, `Display`, `Controls`, `Text`, `Help`).
+- **Baked UI Graphics (`uipsd/*.pimg`):** Reproducibly localized at build time across all 7 Japanese UI screens (**187 textures** across `dialog.pimg`, `file.pimg`, `option.pimg`, `extra.pimg`, `extra_cgview.pimg`, `extra_stand.pimg`, and `extra_voice.pimg`, including all confirmation dialogs, Save/Load plates, Config tabs, and the 29-label Keyboard Shortcuts diagram). Already-English `.pimg` screens (`title`, `message`, `bgmtitle`, `backlog`) are left untouched in `data.xp3` to keep the patch minimal.
 
 ## Install (Drag & Drop)
 
@@ -11,18 +17,19 @@ No `.exe` modifications, no DLL overrides, no `.sig` files, and works on both Wi
 
 ## How It Works
 
-- The game's `system/Initialize.tjs` natively calls `useArchiveIfExists("patch.xp3")` after mounting `data.xp3` and before loading `AppConfig.tjs`, `Config.tjs`, `default.tjs`, `custom.tjs`, and scenario `.scn` files.
-- `src/patch_packer` (`maid-patch-pack`) recovers the game's static Hxv4 parameters from your local `maid01.exe`, rebuilds edited PSB v3 scenario scripts (`.scn`), and packs only modified files into a zlib-compressed, authenticated Hxv4 `patch.xp3`.
+- The game's `system/Initialize.tjs` natively calls `useArchiveIfExists("patch.xp3")` after mounting `data.xp3` and before loading `AppConfig.tjs`, `Config.tjs`, `default.tjs`, `custom.tjs`, UI `.pimg` archives, and scenario `.scn` files.
+- `src/patch_packer` (`maid-patch-pack`) recovers the game's static Hxv4 parameters from your local `maid01.exe`, rebuilds edited PSB v3 scenario scripts (`.scn`), patches TLG5 textures inside `.pimg` containers (`dump-pimg` / `patch-pimg`), and packs only modified files (69 files total) into a zlib-compressed, authenticated Hxv4 `patch.xp3`.
 - Native English word-wrapping is enabled via `global.LanguageWordBreaks = [ 0 ]` in `custom.tjs` (supported directly by the engine's `LangRender` and `BacklogMultiLangModule`).
 
 ## Project Layout
 
-- `src/patch_packer/` — Rust CLI (`maid-patch-pack`) for PSB v3 rebuilding and Hxv4 `patch.xp3` packing
+- `src/patch_packer/` — Rust CLI (`maid-patch-pack`) for PSB v3 rebuilding, `.pimg` TLG texture patching, and Hxv4 `patch.xp3` packing
 - `scripts/extract.py` — Extracts all 49 scenarios (7,588 lines) and UI text files from unpacked `data.xp3`
-- `scripts/validate.py` — Checks translation integrity (formatting tags, leftover Japanese, line lengths) and reports progress
-- `scripts/build_patch.py` — Injects translations + UI/engine overrides and builds `dist/patch.xp3`
+- `scripts/validate.py` — Checks translation integrity (formatting tags, raw newlines, leftover Japanese, line lengths) and reports progress
+- `scripts/localize_ui_graphics.py` — Reproducibly generates localized English `.pimg` UI screens from unpacked `data.xp3` assets
+- `scripts/build_patch.py` — Injects translations + UI/engine/menu overrides + localized `.pimg` graphics and builds `dist/patch.xp3`
 - `translations/glossary.json` — Character names (all 44 speaker pairs), chapter titles, terminology, and style guide
-- `translations/scenarios/` — Per-scenario JSON translation files
+- `translations/scenarios/` — Per-scenario JSON translation files (49 files, 7,588 lines)
 - `translations/ui/en/` — Translated UI/help/config/system text files
 
 ## Building From Source
@@ -35,9 +42,9 @@ No `.exe` modifications, no DLL overrides, no `.sig` files, and works on both Wi
    ```bash
    cargo build --release --manifest-path src/patch_packer/Cargo.toml
    ```
-3. Validate and build `dist/patch.xp3`:
+3. Validate and build `dist/patch.xp3` (requires Python 3 + Pillow):
    ```bash
    python3 scripts/validate.py
    python3 scripts/build_patch.py --game-dir "/path/to/メイド教育"
    ```
-   Pass `--install` to copy `dist/patch.xp3` directly into the game directory.
+   Pass `--install` to copy `dist/patch.xp3` directly into the game directory, or `--no-ui-graphics` to build a text-only (~1.3 MB) patch.

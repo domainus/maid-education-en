@@ -1511,7 +1511,7 @@
       "speaker_en": "",
       "jp": "でも、私は%p-1;%fＭＳ ゴシック;――――\\n%p;%fuser;この邸に来て、私は初めて、目を伏せてしまった。",
       "jp_plain": "でも、私は――――この邸に来て、私は初めて、目を伏せてしまった。",
-      "en": "But I—\nFor the first time since arriving at this manor, I lowered my eyes.",
+      "en": "But I—\\nFor the first time since arriving at this manor, I lowered my eyes.",
       "tags": [
         "%p-1;",
         "%fＭＳ ゴシック;",

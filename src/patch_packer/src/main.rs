@@ -5,11 +5,16 @@ use std::collections::BTreeMap;
 use std::fs;
 use std::io::Write;
 use std::path::{Path, PathBuf};
+use xp3_brute::decoder::psb::decode_psb_with_key;
+use xp3_brute::decoder::tlg::{decode_tlg, export_decoded_tlg, TlgExportFormat, TlgExportOptions};
 use xp3_brute::encoder::psb::{rebuild_psb_from_transforms, PsbRebuildInput};
+use xp3_brute::encoder::tlg::{encode_tlg_image_file, TlgEncodeOptions};
 use xp3_brute::hxv4::{hxv4_filename_hash, hxv4_path_hash};
 use xp3_brute::krkr_exe::recover_hxv4_keys_from_exe;
 use xp3_brute::xp3::{adler32, hxv4_fake_name, Archive};
-use xp3_brute::xp3_meta::{PsbRootJsonTransformMeta, PsbSourceMeta};
+use xp3_brute::xp3_meta::{
+    PsbResourceBlobTransformMeta, PsbRootJsonTransformMeta, PsbSourceMeta,
+};
 
 fn write_hx_bytes(out: &mut Vec<u8>, bytes: &[u8]) {
     out.push(0x03);
@@ -288,15 +293,151 @@ fn cmd_pack_hxv4(args: &[String]) {
     );
 }
 
+fn cmd_dump_pimg(args: &[String]) {
+    if args.len() != 2 {
+        eprintln!("Usage: maid-patch-pack dump-pimg <input.pimg> <out_dir>");
+        std::process::exit(1);
+    }
+    let src_path = Path::new(&args[0]);
+    let out_dir = Path::new(&args[1]);
+    fs::create_dir_all(out_dir).expect("create out_dir");
+
+    let bytes = fs::read(src_path).expect("read pimg");
+    let decoded = decode_psb_with_key(&bytes, None)
+        .expect("decode psb")
+        .expect("not a psb file");
+    let mut exported = 0usize;
+    let opts = TlgExportOptions {
+        format: TlgExportFormat::Png,
+        jpeg_quality: 95,
+    };
+    for idx in 0..decoded.psb.resources.len() {
+        let Some(res_bytes) = decoded.psb.resource_bytes(&decoded.normalized, idx) else {
+            continue;
+        };
+        if let Ok(tlg) = decode_tlg(res_bytes) {
+            let out_png = out_dir.join(format!("res_{idx:03}.png"));
+            export_decoded_tlg(&tlg, &out_png, opts).expect("export png");
+            exported += 1;
+        }
+    }
+    println!(
+        "Dumped {exported}/{} TLG resources from {} -> {}",
+        decoded.psb.resources.len(),
+        src_path.display(),
+        out_dir.display()
+    );
+}
+
+fn cmd_patch_pimg(args: &[String]) {
+    if args.len() != 3 {
+        eprintln!("Usage: maid-patch-pack patch-pimg <source.pimg> <replacements_dir> <output.pimg>");
+        std::process::exit(1);
+    }
+    let source_pimg = Path::new(&args[0]);
+    let repl_dir = Path::new(&args[1]);
+    let output_pimg = Path::new(&args[2]);
+
+    let tmp_dir = output_pimg
+        .parent()
+        .unwrap_or_else(|| Path::new("."))
+        .join(format!(".pimg_tmp_{}", std::process::id()));
+    let _ = fs::remove_dir_all(&tmp_dir);
+    fs::create_dir_all(&tmp_dir).expect("create pimg tmp dir");
+
+    let src_bytes = fs::read(source_pimg).expect("read source pimg");
+    let src_hash = sha256_hex(&src_bytes);
+    let src_len = src_bytes.len();
+    fs::write(tmp_dir.join("source.pimg"), &src_bytes).expect("stage source.pimg");
+
+    let source_meta = PsbSourceMeta {
+        source_binary_path: "source.pimg".to_string(),
+        source_size: src_len,
+        source_sha256: src_hash.clone(),
+        normalized_size: src_len,
+        normalized_sha256: src_hash,
+        wrapper: "raw-psb".to_string(),
+        psb_version: 3,
+        encrypted_input: false,
+        emote_key_hex: None,
+    };
+
+    let mut blob_metas: Vec<PsbResourceBlobTransformMeta> = Vec::new();
+    let mut entries: Vec<_> = fs::read_dir(repl_dir)
+        .expect("read replacements_dir")
+        .filter_map(|e| e.ok())
+        .collect();
+    entries.sort_by_key(|e| e.file_name());
+
+    let tlg_opts = TlgEncodeOptions::default();
+    for entry in entries {
+        let p = entry.path();
+        if p.extension().and_then(|s| s.to_str()) != Some("png") {
+            continue;
+        }
+        let stem = p.file_stem().and_then(|s| s.to_str()).unwrap_or("");
+        let idx_str = stem.strip_prefix("res_").unwrap_or(stem);
+        let Ok(res_idx) = idx_str.parse::<u32>() else {
+            continue;
+        };
+        let tlg_rel = format!("res_{res_idx:03}.tlg");
+        let tlg_path = tmp_dir.join(&tlg_rel);
+        encode_tlg_image_file(&p, &tlg_path, tlg_opts).expect("encode replacement tlg");
+        let tlg_bytes = fs::read(&tlg_path).expect("read encoded tlg");
+        blob_metas.push(PsbResourceBlobTransformMeta {
+            source: source_meta.clone(),
+            output_path: tlg_rel,
+            source_binary_retained: true,
+            resource_table: "resource".to_string(),
+            resource_index: res_idx,
+            blob_size: tlg_bytes.len(),
+            blob_sha256: sha256_hex(&tlg_bytes),
+            semantic_candidate: None,
+            object_path: None,
+            full_width: None,
+            full_height: None,
+            decode_error: None,
+            palette_resource_table: None,
+            palette_resource_index: None,
+        });
+    }
+
+    let raw_refs: Vec<&PsbResourceBlobTransformMeta> = blob_metas.iter().collect();
+    let input = PsbRebuildInput {
+        source: &source_meta,
+        root_json: None,
+        textures: Vec::new(),
+        raw_blobs: raw_refs,
+        emote_key: None,
+        allow_lossy: false,
+    };
+
+    let rebuilt = rebuild_psb_from_transforms(&tmp_dir, input).expect("rebuild pimg");
+    let _ = fs::remove_dir_all(&tmp_dir);
+
+    if let Some(parent) = output_pimg.parent() {
+        fs::create_dir_all(parent).ok();
+    }
+    fs::write(output_pimg, &rebuilt).expect("write output pimg");
+    println!(
+        "Patched {} ({} textures replaced -> {} bytes)",
+        output_pimg.display(),
+        blob_metas.len(),
+        rebuilt.len()
+    );
+}
+
 fn main() {
     let args: Vec<String> = std::env::args().collect();
     if args.len() < 2 {
-        eprintln!("Usage: maid-patch-pack <rebuild-psb|pack-hxv4> ...");
+        eprintln!("Usage: maid-patch-pack <rebuild-psb|pack-hxv4|dump-pimg|patch-pimg> ...");
         std::process::exit(1);
     }
     match args[1].as_str() {
         "rebuild-psb" => cmd_rebuild_psb(&args[2..]),
         "pack-hxv4" => cmd_pack_hxv4(&args[2..]),
+        "dump-pimg" => cmd_dump_pimg(&args[2..]),
+        "patch-pimg" => cmd_patch_pimg(&args[2..]),
         other => {
             eprintln!("Unknown subcommand: {other}");
             std::process::exit(1);

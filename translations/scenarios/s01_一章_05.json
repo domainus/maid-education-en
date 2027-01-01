@@ -4,7 +4,7 @@
   "source_bin_rel": "_hxv4_hash/0FD3480DDD67B91E/0000011b_AB0668C84FC7C716F9423B0DCC73E544E04415B98BED9F58BA2274B8C6793F34.bin",
   "source_json_rel": "_hxv4_hash/0FD3480DDD67B91E/0000011b_AB0668C84FC7C716F9423B0DCC73E544E04415B98BED9F58BA2274B8C6793F34.bin.json",
   "scene_title_jp": "一章",
-  "scene_title_en": "",
+  "scene_title_en": "Chapter 1",
   "line_count": 21,
   "entries": [
     {
@@ -16,7 +16,7 @@
       "speaker_en": "",
       "jp": "「失礼します」",
       "jp_plain": "「失礼します」",
-      "en": "",
+      "en": "\"Excuse me.\"",
       "tags": []
     },
     {
@@ -28,7 +28,7 @@
       "speaker_en": "",
       "jp": "瑠璃川椿から伝えられ、\\nポイマンの部屋を訪れる。",
       "jp_plain": "瑠璃川椿から伝えられ、ポイマンの部屋を訪れる。",
-      "en": "",
+      "en": "Having passed the task on to Tsubaki Rurikawa, I entered Poiman's study.",
       "tags": []
     },
     {
@@ -40,7 +40,7 @@
       "speaker_en": "",
       "jp": "なぜ呼ばれたのか。",
       "jp_plain": "なぜ呼ばれたのか。",
-      "en": "",
+      "en": "Why had I been summoned?",
       "tags": []
     },
     {
@@ -52,7 +52,7 @@
       "speaker_en": "",
       "jp": "何の用事なのか。",
       "jp_plain": "何の用事なのか。",
-      "en": "",
+      "en": "What errand did he have for me?",
       "tags": []
     },
     {
@@ -64,7 +64,7 @@
       "speaker_en": "",
       "jp": "そんなこと……考えないでもすぐにわかる。",
       "jp_plain": "そんなこと……考えないでもすぐにわかる。",
-      "en": "",
+      "en": "I didn't even need to think to know the answer.",
       "tags": []
     },
     {
@@ -76,7 +76,7 @@
       "speaker_en": "",
       "jp": "これから始まることなんて。",
       "jp_plain": "これから始まることなんて。",
-      "en": "",
+      "en": "To know what was about to begin.",
       "tags": []
     },
     {
@@ -88,7 +88,7 @@
       "speaker_en": "",
       "jp": "それでも表情には出さず、\\n普段と変わらない涼しげな顔で努める。",
       "jp_plain": "それでも表情には出さず、普段と変わらない涼しげな顔で努める。",
-      "en": "",
+      "en": "Even so, I let none of it show on my face, keeping up my usual cool, unruffled composure.",
       "tags": []
     },
     {
@@ -100,7 +100,7 @@
       "speaker_en": "",
       "jp": "そんな私を見てポイマンは一度うなずくと、\\n椅子の背もたれに体重をかけながら口を開いた。",
       "jp_plain": "そんな私を見てポイマンは一度うなずくと、椅子の背もたれに体重をかけながら口を開いた。",
-      "en": "",
+      "en": "Seeing me like that, Poiman gave a single nod, leaned back against his chair, and spoke.",
       "tags": []
     },
     {
@@ -112,7 +112,7 @@
       "speaker_en": "",
       "jp": "「瑠璃川君の様子はどうですか？」",
       "jp_plain": "「瑠璃川君の様子はどうですか？」",
-      "en": "",
+      "en": "\"How is Miss Rurikawa faring?\"",
       "tags": []
     },
     {
@@ -124,7 +124,7 @@
       "speaker_en": "",
       "jp": "「特に問題はありません。\\n寝坊はしましたが、すでに着替えていましたので、\\n予定通り新しい子の案内をお願いしました」",
       "jp_plain": "「特に問題はありません。寝坊はしましたが、すでに着替えていましたので、予定通り新しい子の案内をお願いしました」",
-      "en": "",
+      "en": "\"No issues to report. She did oversleep, but she was already dressed, so I had her guide the new girl as planned.\"",
       "tags": []
     },
     {
@@ -136,7 +136,7 @@
       "speaker_en": "",
       "jp": "「そうですか。何か様子が変わったところは？」",
       "jp_plain": "「そうですか。何か様子が変わったところは？」",
-      "en": "",
+      "en": "\"I see. Any noticeable change in her demeanor?\"",
       "tags": []
     },
     {
@@ -148,7 +148,7 @@
       "speaker_en": "",
       "jp": "「いえ、それも特には」",
       "jp_plain": "「いえ、それも特には」",
-      "en": "",
+      "en": "\"No, nothing in particular.\"",
       "tags": []
     },
     {
@@ -160,7 +160,7 @@
       "speaker_en": "",
       "jp": "「そうですか。変わりませんか」",
       "jp_plain": "「そうですか。変わりませんか」",
-      "en": "",
+      "en": "\"Is that so? No change at all.\"",
       "tags": []
     },
     {
@@ -172,7 +172,7 @@
       "speaker_en": "",
       "jp": "「……いいですね」",
       "jp_plain": "「……いいですね」",
-      "en": "",
+      "en": "\"...Splendid.\"",
       "tags": []
     },
     {
@@ -184,7 +184,7 @@
       "speaker_en": "",
       "jp": "ポイマンが口の端をくっと釣り上げる。",
       "jp_plain": "ポイマンが口の端をくっと釣り上げる。",
-      "en": "",
+      "en": "Poiman curled one corner of his mouth sharply upward.",
       "tags": []
     },
     {
@@ -196,7 +196,7 @@
       "speaker_en": "",
       "jp": "私から視線を外して中空を見つめると、\\nどこかしみじみとした様子で話し始めた。",
       "jp_plain": "私から視線を外して中空を見つめると、どこかしみじみとした様子で話し始めた。",
-      "en": "",
+      "en": "Shifting his gaze away from me to stare into empty air, he spoke in a strangely savoring tone.",
       "tags": []
     },
     {
@@ -208,7 +208,7 @@
       "speaker_en": "",
       "jp": "「素晴らしい。\\nあれほど屈辱的な目に遭ったにも関わらず、\\n彼女は全く品性を失っていない」",
       "jp_plain": "「素晴らしい。あれほど屈辱的な目に遭ったにも関わらず、彼女は全く品性を失っていない」",
-      "en": "",
+      "en": "\"Magnificent. Even after suffering such humiliation, she hasn't lost an ounce of her grace.\"",
       "tags": []
     },
     {
@@ -220,7 +220,7 @@
       "speaker_en": "",
       "jp": "「さすがは……瑠璃川椿だ」",
       "jp_plain": "「さすがは……瑠璃川椿だ」",
-      "en": "",
+      "en": "\"Truly worthy of... Tsubaki Rurikawa.\"",
       "tags": []
     },
     {
@@ -232,7 +232,7 @@
       "speaker_en": "",
       "jp": "「それに比べて%p-1;%fＭＳ ゴシック;――%p;%fuser;」",
       "jp_plain": "「それに比べて――」",
-      "en": "",
+      "en": "\"By comparison—\"",
       "tags": [
         "%p-1;",
         "%fＭＳ ゴシック;",
@@ -249,7 +249,7 @@
       "speaker_en": "",
       "jp": "ポイマンの視線が、再び私を捉える。",
       "jp_plain": "ポイマンの視線が、再び私を捉える。",
-      "en": "",
+      "en": "Poiman's gaze locked back onto me once more.",
       "tags": []
     },
     {
@@ -261,7 +261,7 @@
       "speaker_en": "",
       "jp": "ゆっくりと椅子から立ち上がると、\\n乾いた靴音を立てながら、\\nこちらに近づいてきた。",
       "jp_plain": "ゆっくりと椅子から立ち上がると、乾いた靴音を立てながら、こちらに近づいてきた。",
-      "en": "",
+      "en": "Rising slowly from his chair, he walked toward me, the crisp tap of his shoes echoing across the floor.",
       "tags": []
     }
   ]

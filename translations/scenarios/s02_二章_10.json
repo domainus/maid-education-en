@@ -4,7 +4,7 @@
   "source_bin_rel": "_hxv4_hash/0FD3480DDD67B91E/0000012e_75F38DDC6651FA7A53163B1F99B359796CBB5FDEED6E5E2C6ADCC182EA2CE691.bin",
   "source_json_rel": "_hxv4_hash/0FD3480DDD67B91E/0000012e_75F38DDC6651FA7A53163B1F99B359796CBB5FDEED6E5E2C6ADCC182EA2CE691.bin.json",
   "scene_title_jp": "二章",
-  "scene_title_en": "",
+  "scene_title_en": "Chapter 2",
   "line_count": 98,
   "entries": [
     {
@@ -16,7 +16,7 @@
       "speaker_en": "",
       "jp": "「椿先輩。今日もお疲れ様でした！\\nいい一日でしたね！」",
       "jp_plain": "「椿先輩。今日もお疲れ様でした！いい一日でしたね！」",
-      "en": "",
+      "en": "\"Miss Tsubaki, thank you for your hard work today! What a good day it was!\"",
       "tags": []
     },
     {
@@ -28,7 +28,7 @@
       "speaker_en": "",
       "jp": "「お疲れ様。\\n今日はびっくりしちゃったわね」",
       "jp_plain": "「お疲れ様。今日はびっくりしちゃったわね」",
-      "en": "",
+      "en": "\"Good work today too. We certainly had quite a surprise.\"",
       "tags": []
     },
     {
@@ -40,7 +40,7 @@
       "speaker_en": "",
       "jp": "仕事後、部屋でカレンと過ごすことが\\nいつの間にか日常になっていた。",
       "jp_plain": "仕事後、部屋でカレンと過ごすことがいつの間にか日常になっていた。",
-      "en": "",
+      "en": "Before I knew it, spending the evening in our room with Karen after work had become part of my daily routine.",
       "tags": []
     },
     {
@@ -52,7 +52,7 @@
       "speaker_en": "",
       "jp": "彼女の一喜一憂が私の心を明るくしてくれている。\\nまして今日は、どれだけカレンが心の助けになったか知れない。",
       "jp_plain": "彼女の一喜一憂が私の心を明るくしてくれている。まして今日は、どれだけカレンが心の助けになったか知れない。",
-      "en": "",
+      "en": "Her shifting moods—every little joy and worry—brightened my heart. Especially today, there was no measuring how much Karen had saved my spirits.",
       "tags": []
     },
     {
@@ -64,7 +64,7 @@
       "speaker_en": "",
       "jp": "「庭師さんや倉庫番さん、猫ちゃんの面倒見てくれてるでしょうか。\\nまたお庭に残った子がいないか心配です」",
       "jp_plain": "「庭師さんや倉庫番さん、猫ちゃんの面倒見てくれてるでしょうか。またお庭に残った子がいないか心配です」",
-      "en": "",
+      "en": "\"I hope the gardeners and the storehouse keeper are taking good care of the kittens. I'm still worried there might be another one left out in the garden.\"",
       "tags": []
     },
     {
@@ -76,7 +76,7 @@
       "speaker_en": "",
       "jp": "「そうね。探してもいいけど、お仕事を優先にね」",
       "jp_plain": "「そうね。探してもいいけど、お仕事を優先にね」",
-      "en": "",
+      "en": "\"Indeed. You may look for them, just remember to put your duties first.\"",
       "tags": []
     },
     {
@@ -88,7 +88,7 @@
       "speaker_en": "",
       "jp": "「えへへ……気をつけます。\\n猫ちゃん、増えたら今度は誰にお願いしましょう」",
       "jp_plain": "「えへへ……気をつけます。猫ちゃん、増えたら今度は誰にお願いしましょう」",
-      "en": "",
+      "en": "\"Ehehe... I'll be careful. If we find any more kittens, who should we ask next time?\"",
       "tags": []
     },
     {
@@ -100,7 +100,7 @@
       "speaker_en": "",
       "jp": "「他の伝手も辿ってみましょうか。\\n厩舎はどうかしらね」",
       "jp_plain": "「他の伝手も辿ってみましょうか。厩舎はどうかしらね」",
-      "en": "",
+      "en": "\"Let's try our other connections. What about the stables?\"",
       "tags": []
     },
     {
@@ -112,7 +112,7 @@
       "speaker_en": "",
       "jp": "庭師は庭の設計や植物の手入れ全般に責任を持つ。\\n一方厩は名前の通り馬を取り扱う。",
       "jp_plain": "庭師は庭の設計や植物の手入れ全般に責任を持つ。一方厩は名前の通り馬を取り扱う。",
-      "en": "",
+      "en": "Gardeners were responsible for designing the grounds and caring for the plants in general. The stables, as the name implied, handled the horses.",
       "tags": []
     },
     {
@@ -124,7 +124,7 @@
       "speaker_en": "",
       "jp": "人より遥かに大きな体をした草食の生き物。\\n彼らを馴致するのに、大きな労力を要する。",
       "jp_plain": "人より遥かに大きな体をした草食の生き物。彼らを馴致するのに、大きな労力を要する。",
-      "en": "",
+      "en": "Herbivores far larger than any human—taming and training them demanded immense effort.",
       "tags": []
     },
     {
@@ -136,7 +136,7 @@
       "speaker_en": "",
       "jp": "猫が一緒に飼われることも多い。\\n馬の餌を狙うネズミを退治させるためだ。",
       "jp_plain": "猫が一緒に飼われることも多い。馬の餌を狙うネズミを退治させるためだ。",
-      "en": "",
+      "en": "Cats were often kept alongside them as well, to hunt the mice drawn to the horse feed.",
       "tags": []
     },
     {
@@ -148,7 +148,7 @@
       "speaker_en": "",
       "jp": "「お馬さんって、猫ちゃん嫌いませんか？」",
       "jp_plain": "「お馬さんって、猫ちゃん嫌いませんか？」",
-      "en": "",
+      "en": "\"Don't horses dislike cats?\"",
       "tags": []
     },
     {
@@ -160,7 +160,7 @@
       "speaker_en": "",
       "jp": "「馬は猫が好きな子も多いのよ。\\n自分がずっと大きいと知っているから、怖くないのね」",
       "jp_plain": "「馬は猫が好きな子も多いのよ。自分がずっと大きいと知っているから、怖くないのね」",
-      "en": "",
+      "en": "\"Many horses are actually quite fond of cats. They know they're much larger, so they aren't frightened of them.\"",
       "tags": []
     },
     {
@@ -172,7 +172,7 @@
       "speaker_en": "",
       "jp": "「椿先輩、すごいなあ……なんでもご存じなんですね」",
       "jp_plain": "「椿先輩、すごいなあ……なんでもご存じなんですね」",
-      "en": "",
+      "en": "\"You're amazing, Miss Tsubaki... you really know everything!\"",
       "tags": []
     },
     {
@@ -184,7 +184,7 @@
       "speaker_en": "",
       "jp": "自分が過去の思い出に浸っていることに気付いた。\\nいけない、全て昔の話だ。",
       "jp_plain": "自分が過去の思い出に浸っていることに気付いた。いけない、全て昔の話だ。",
-      "en": "",
+      "en": "I caught myself drifting back into old memories. No—that was all in the past.",
       "tags": []
     },
     {
@@ -196,7 +196,7 @@
       "speaker_en": "",
       "jp": "「それにしても、カレン、あなたって、\\nみんなと仲良くなれるのね。すごいわ」",
       "jp_plain": "「それにしても、カレン、あなたって、みんなと仲良くなれるのね。すごいわ」",
-      "en": "",
+      "en": "\"Even so, Karen, you really do get along with everyone. That's remarkable.\"",
       "tags": []
     },
     {
@@ -208,7 +208,7 @@
       "speaker_en": "",
       "jp": "「そうですか？」",
       "jp_plain": "「そうですか？」",
-      "en": "",
+      "en": "\"Do I?\"",
       "tags": []
     },
     {
@@ -220,7 +220,7 @@
       "speaker_en": "",
       "jp": "「ええ、昼休み以外の休憩時間は長くないでしょう」",
       "jp_plain": "「ええ、昼休み以外の休憩時間は長くないでしょう」",
-      "en": "",
+      "en": "\"Yes. Aside from the midday meal, our break times aren't very long.\"",
       "tags": []
     },
     {
@@ -232,7 +232,7 @@
       "speaker_en": "",
       "jp": "「朝は仕事前。夜はお風呂の時間で\\n食事も早く食べないといけないし」",
       "jp_plain": "「朝は仕事前。夜はお風呂の時間で食事も早く食べないといけないし」",
-      "en": "",
+      "en": "\"Mornings are right before work, nights are for bathing, and we have to eat our meals quickly too.\"",
       "tags": []
     },
     {
@@ -244,7 +244,7 @@
       "speaker_en": "",
       "jp": "「いつの間に……って思ったの」",
       "jp_plain": "「いつの間に……って思ったの」",
-      "en": "",
+      "en": "\"I was wondering just when you found the time...\"",
       "tags": []
     },
     {
@@ -256,7 +256,7 @@
       "speaker_en": "",
       "jp": "この屋敷は使用人の礼儀作法に厳しい。",
       "jp_plain": "この屋敷は使用人の礼儀作法に厳しい。",
-      "en": "",
+      "en": "This manor was strict about servant etiquette.",
       "tags": []
     },
     {
@@ -268,7 +268,7 @@
       "speaker_en": "",
       "jp": "特にメイドは、客人の対応を任せられることもあり、\\n働く前に厳正な審査がある。",
       "jp_plain": "特にメイドは、客人の対応を任せられることもあり、働く前に厳正な審査がある。",
-      "en": "",
+      "en": "Maids in particular were sometimes entrusted with attending to guests, so applicants underwent rigorous screening before being hired.",
       "tags": []
     },
     {
@@ -280,7 +280,7 @@
       "speaker_en": "",
       "jp": "仕事中は、私語は控えめに。",
       "jp_plain": "仕事中は、私語は控えめに。",
-      "en": "",
+      "en": "Idle chatter during work hours was to be kept to a minimum.",
       "tags": []
     },
     {
@@ -292,7 +292,7 @@
       "speaker_en": "",
       "jp": "あまりにもマナーが悪い人は、\\nすぐに辞めさせられると聞いている。",
       "jp_plain": "あまりにもマナーが悪い人は、すぐに辞めさせられると聞いている。",
-      "en": "",
+      "en": "I had heard that anyone with poor manners was dismissed on the spot.",
       "tags": []
     },
     {
@@ -304,7 +304,7 @@
       "speaker_en": "",
       "jp": "「そうですね……私は、仕事の用事で関わるとき以外でも、\\nご飯やすれ違った時にちょっとご挨拶しています」",
       "jp_plain": "「そうですね……私は、仕事の用事で関わるとき以外でも、ご飯やすれ違った時にちょっとご挨拶しています」",
-      "en": "",
+      "en": "\"Well... even outside of work errands, I make a point of saying a quick hello at meals or when passing someone in the hall.\"",
       "tags": []
     },
     {
@@ -316,7 +316,7 @@
       "speaker_en": "",
       "jp": "「それから、お話もしにいきます。\\n次にお仕事でご一緒した時に、ちょっと嬉しくなるので」",
       "jp_plain": "「それから、お話もしにいきます。次にお仕事でご一緒した時に、ちょっと嬉しくなるので」",
-      "en": "",
+      "en": "\"And sometimes I go over just to chat for a moment. It makes it a little nicer the next time we happen to work together.\"",
       "tags": []
     },
     {
@@ -328,7 +328,7 @@
       "speaker_en": "",
       "jp": "「……ねえ。訊きたいんだけど……\\n私のこと、他の人たちと話したこと、ある……」",
       "jp_plain": "「……ねえ。訊きたいんだけど……私のこと、他の人たちと話したこと、ある……」",
-      "en": "",
+      "en": "\"...Say, may I ask something? Have you ever... talked about me with the other servants?\"",
       "tags": []
     },
     {
@@ -340,7 +340,7 @@
       "speaker_en": "",
       "jp": "別に疑っている訳ではないけれど。\\n人のいいカレンが漏らしたのかも知れなくて。",
       "jp_plain": "別に疑っている訳ではないけれど。人のいいカレンが漏らしたのかも知れなくて。",
-      "en": "",
+      "en": "I didn't truly suspect her, yet kind-hearted as Karen was, it was possible she had let something slip.",
       "tags": []
     },
     {
@@ -352,7 +352,7 @@
       "speaker_en": "",
       "jp": "「ないです。私の貯金箱に賭けて、ないです」",
       "jp_plain": "「ないです。私の貯金箱に賭けて、ないです」",
-      "en": "",
+      "en": "\"Never! I swear on my piggy bank, I haven't!\"",
       "tags": []
     },
     {
@@ -364,7 +364,7 @@
       "speaker_en": "",
       "jp": "貯金箱。信頼できるような出来ないような微妙さだ。",
       "jp_plain": "貯金箱。信頼できるような出来ないような微妙さだ。",
-      "en": "",
+      "en": "A piggy bank. I wasn't quite sure whether that inspired confidence or not.",
       "tags": []
     },
     {
@@ -376,7 +376,7 @@
       "speaker_en": "",
       "jp": "「瑠璃川なんてかっこいい名前……\\nみんな気になっちゃうじゃないですか」",
       "jp_plain": "「瑠璃川なんてかっこいい名前……みんな気になっちゃうじゃないですか」",
-      "en": "",
+      "en": "\"Rurikawa is such a grand, striking name... everyone's bound to get curious about it!\"",
       "tags": []
     },
     {
@@ -388,7 +388,7 @@
       "speaker_en": "",
       "jp": "「……ふふっ」",
       "jp_plain": "「……ふふっ」",
-      "en": "",
+      "en": "\"...Hehe.\"",
       "tags": []
     },
     {
@@ -400,7 +400,7 @@
       "speaker_en": "",
       "jp": "そうだった。\\n領主が視察に行くだけでみんな盛り上がるくらいだし。",
       "jp_plain": "そうだった。領主が視察に行くだけでみんな盛り上がるくらいだし。",
-      "en": "",
+      "en": "That was true enough—everyone here got excited just hearing the lord was going out on an inspection.",
       "tags": []
     },
     {
@@ -412,7 +412,7 @@
       "speaker_en": "",
       "jp": "「今日のでわかりました。余計言えません。\\n椿先輩は偽名を使った方がいいかも知れませんね」",
       "jp_plain": "「今日のでわかりました。余計言えません。椿先輩は偽名を使った方がいいかも知れませんね」",
-      "en": "",
+      "en": "\"After today, I understand even better. I'll be doubly careful not to say a word. Maybe you should have used an alias, Miss Tsubaki.\"",
       "tags": []
     },
     {
@@ -424,7 +424,7 @@
       "speaker_en": "",
       "jp": "それは盲点だった。\\n仕事をする時は母方の姓を名乗るという手もあったのに。",
       "jp_plain": "それは盲点だった。仕事をする時は母方の姓を名乗るという手もあったのに。",
-      "en": "",
+      "en": "That had been a blind spot of mine. I could have used my mother's maiden name while working here.",
       "tags": []
     },
     {
@@ -436,7 +436,7 @@
       "speaker_en": "",
       "jp": "「でも聞かれたら嘘は吐きたくないし……\\nどうしましょう先輩」",
       "jp_plain": "「でも聞かれたら嘘は吐きたくないし……どうしましょう先輩」",
-      "en": "",
+      "en": "\"Though if someone asks, I wouldn't want to lie either... What should we do, Miss Tsubaki?\"",
       "tags": []
     },
     {
@@ -448,7 +448,7 @@
       "speaker_en": "",
       "jp": "「……いいのよ。瑠璃川と教えても。\\n私はああいうのに慣れているし、大丈夫」",
       "jp_plain": "「……いいのよ。瑠璃川と教えても。私はああいうのに慣れているし、大丈夫」",
-      "en": "",
+      "en": "\"...It's fine. You may tell people my name is Rurikawa. I'm used to reactions like that, so don't worry.\"",
       "tags": []
     },
     {
@@ -460,7 +460,7 @@
       "speaker_en": "",
       "jp": "カレンのこういうデリカシーが私は好きだ。",
       "jp_plain": "カレンのこういうデリカシーが私は好きだ。",
-      "en": "",
+      "en": "It was precisely this sort of thoughtfulness in Karen that I loved.",
       "tags": []
     },
     {
@@ -472,7 +472,7 @@
       "speaker_en": "",
       "jp": "「そろそろ寝ましょう。\\n明日もよろしくね、カレン」",
       "jp_plain": "「そろそろ寝ましょう。明日もよろしくね、カレン」",
-      "en": "",
+      "en": "\"We should get to sleep soon. Let's do our best tomorrow too, Karen.\"",
       "tags": []
     },
     {
@@ -484,7 +484,7 @@
       "speaker_en": "",
       "jp": "「はい、おやすみなさい」",
       "jp_plain": "「はい、おやすみなさい」",
-      "en": "",
+      "en": "\"Yes! Good night.\"",
       "tags": []
     },
     {
@@ -496,7 +496,7 @@
       "speaker_en": "",
       "jp": "そうだ、庭園で何かがおかしかった、それがわかった。",
       "jp_plain": "そうだ、庭園で何かがおかしかった、それがわかった。",
-      "en": "",
+      "en": "Right—that was what had felt wrong out in the garden. Now I understood.",
       "tags": []
     },
     {
@@ -508,7 +508,7 @@
       "speaker_en": "",
       "jp": "「（誰かが、私のことを話している。\\n事細かに、皆の耳に入れている）」",
       "jp_plain": "「（誰かが、私のことを話している。事細かに、皆の耳に入れている）」",
-      "en": "",
+      "en": "(Someone has been talking about me—pouring every detail into everyone's ears.)",
       "tags": []
     },
     {
@@ -520,7 +520,7 @@
       "speaker_en": "",
       "jp": "……あの庭師さんの反応。\\nカレンのように『名ばかり豪華な貧乏貴族』と思っている様子ではなかった。",
       "jp_plain": "……あの庭師さんの反応。カレンのように『名ばかり豪華な貧乏貴族』と思っている様子ではなかった。",
-      "en": "",
+      "en": "...That head gardener's reaction. He hadn't looked at me the way Karen did, as merely some \"impoverished noble with a fancy name.\"",
       "tags": []
     },
     {
@@ -532,7 +532,7 @@
       "speaker_en": "",
       "jp": "どう見ても、私の家のことをよく知っていた。\\n多くの人が、瑠璃川が雇われていることを知っていた。",
       "jp_plain": "どう見ても、私の家のことをよく知っていた。多くの人が、瑠璃川が雇われていることを知っていた。",
-      "en": "",
+      "en": "No matter how I looked at it, he knew my family well. Many people here already knew a Rurikawa was employed at the manor.",
       "tags": []
     },
     {
@@ -544,7 +544,7 @@
       "speaker_en": "",
       "jp": "私が貴族なことは、調べるべきところを調べればわかる。",
       "jp_plain": "私が貴族なことは、調べるべきところを調べればわかる。",
-      "en": "",
+      "en": "Anyone who looked in the right place could discover I was of noble birth.",
       "tags": []
     },
     {
@@ -556,7 +556,7 @@
       "speaker_en": "",
       "jp": "たとえば貴族年鑑。父の名はそこに載っている。父だけでなく、多くはない同姓の親戚たちも。",
       "jp_plain": "たとえば貴族年鑑。父の名はそこに載っている。父だけでなく、多くはない同姓の親戚たちも。",
-      "en": "",
+      "en": "The peerage directory, for instance. My father's name was listed there—and not only my father's, but our few relatives bearing the same surname.",
       "tags": []
     },
     {
@@ -568,7 +568,7 @@
       "speaker_en": "",
       "jp": "変わった姓を見て、年鑑を確認した人間がいるのだろう。\\n執事長なら間違いなくできる。",
       "jp_plain": "変わった姓を見て、年鑑を確認した人間がいるのだろう。執事長なら間違いなくできる。",
-      "en": "",
+      "en": "Noticing an unusual surname, someone must have checked the directory. The head butler could certainly do so.",
       "tags": []
     },
     {
@@ -580,7 +580,7 @@
       "speaker_en": "",
       "jp": "けれど。そんな大事なことを、元とはいえ貴族の名誉にかかわることを、一家を預かる執事が漏らすだろうか。",
       "jp_plain": "けれど。そんな大事なことを、元とはいえ貴族の名誉にかかわることを、一家を預かる執事が漏らすだろうか。",
-      "en": "",
+      "en": "Yet would a head butler entrusted with running a noble household ever gossip about something so delicate—something touching the honor of a peer, fallen though we were?",
       "tags": []
     },
     {
@@ -592,7 +592,7 @@
       "speaker_en": "",
       "jp": "人の出入りから漏れた線もある。\\n貴族の客人が訪れることはあるが、\\n私が客人の応対をすることはまずない。",
       "jp_plain": "人の出入りから漏れた線もある。貴族の客人が訪れることはあるが、私が客人の応対をすることはまずない。",
-      "en": "",
+      "en": "There was also the possibility it had leaked through visitors coming and going. Noble guests did call upon the house, yet I almost never attended them.",
       "tags": []
     },
     {
@@ -604,7 +604,7 @@
       "speaker_en": "",
       "jp": "偶然お会いしたバルト卿は、私のことを、家の没落もご存じでいらしたけれど。\\nレイナ以外の誰にも会っていないと思う。",
       "jp_plain": "偶然お会いしたバルト卿は、私のことを、家の没落もご存じでいらしたけれど。レイナ以外の誰にも会っていないと思う。",
-      "en": "",
+      "en": "Lord Bart, whom I had encountered by chance, knew both me and my family's ruin—yet I didn't think he had spoken to anyone besides Reina.",
       "tags": []
     },
     {
@@ -616,7 +616,7 @@
       "speaker_en": "",
       "jp": "ライゼン卿もそうだった。すぐに帰っていかれて、それきりだからこの邸の使用人と会う機会はなかった。",
       "jp_plain": "ライゼン卿もそうだった。すぐに帰っていかれて、それきりだからこの邸の使用人と会う機会はなかった。",
-      "en": "",
+      "en": "The same went for Lord Reizen. He had left shortly afterward and had no occasion to converse with the manor's staff.",
       "tags": []
     },
     {
@@ -628,7 +628,7 @@
       "speaker_en": "",
       "jp": "それなら、誰がどこで、私が貴族だと気づくの？\\n気付いて、誰が漏らしたの？",
       "jp_plain": "それなら、誰がどこで、私が貴族だと気づくの？気付いて、誰が漏らしたの？",
-      "en": "",
+      "en": "Then who had noticed I was a noble, and where? And once they noticed, who had spread it?",
       "tags": []
     },
     {
@@ -640,7 +640,7 @@
       "speaker_en": "",
       "jp": "ふと、気づいた違和感に、急に居心地が悪くなる。",
       "jp_plain": "ふと、気づいた違和感に、急に居心地が悪くなる。",
-      "en": "",
+      "en": "The sudden awareness of that anomaly filled me with an abrupt unease.",
       "tags": []
     },
     {
@@ -652,7 +652,7 @@
       "speaker_en": "",
       "jp": "……いけない。明日も早いわ。",
       "jp_plain": "……いけない。明日も早いわ。",
-      "en": "",
+      "en": "...No. Tomorrow starts early.",
       "tags": []
     },
     {
@@ -664,7 +664,7 @@
       "speaker_en": "",
       "jp": "「（気のせいよ……\\n名のせいで、警戒されただけだわ……）」",
       "jp_plain": "「（気のせいよ……名のせいで、警戒されただけだわ……）」",
-      "en": "",
+      "en": "(I'm just imagining things... They were merely wary because of my surname...)",
       "tags": []
     },
     {
@@ -676,7 +676,7 @@
       "speaker_en": "",
       "jp": "目をつぶり、無理やり眠ろうとするが%p-1;%fＭＳ ゴシック;――",
       "jp_plain": "目をつぶり、無理やり眠ろうとするが――",
-      "en": "",
+      "en": "I shut my eyes and tried to force myself to sleep—",
       "tags": [
         "%p-1;",
         "%fＭＳ ゴシック;"
@@ -691,7 +691,7 @@
       "speaker_en": "",
       "jp": "気づいてしまった違和感を消すことは出来なかった。",
       "jp_plain": "気づいてしまった違和感を消すことは出来なかった。",
-      "en": "",
+      "en": "Yet I could not erase the unease once I had noticed it.",
       "tags": []
     },
     {
@@ -703,7 +703,7 @@
       "speaker_en": "",
       "jp": "%p-1;%fＭＳ ゴシック;――%p;%fuser;深夜。",
       "jp_plain": "――深夜。",
-      "en": "",
+      "en": "—Late at night.",
       "tags": [
         "%p-1;",
         "%fＭＳ ゴシック;",
@@ -720,7 +720,7 @@
       "speaker_en": "",
       "jp": "あれから寝付くことができず、\\n水を飲みに部屋を出た。",
       "jp_plain": "あれから寝付くことができず、水を飲みに部屋を出た。",
-      "en": "",
+      "en": "Unable to fall asleep since then, I left my room to fetch a drink of water.",
       "tags": []
     },
     {
@@ -732,7 +732,7 @@
       "speaker_en": "",
       "jp": "月明かりだけが細い窓から差し込み、\\n長い廊下を淡く照らす。",
       "jp_plain": "月明かりだけが細い窓から差し込み、長い廊下を淡く照らす。",
-      "en": "",
+      "en": "Only moonlight slanted through the narrow windows, washing the long corridor in pale silver.",
       "tags": []
     },
     {
@@ -744,7 +744,7 @@
       "speaker_en": "",
       "jp": "壁に掛けられた燭台の炎は消されていて、\\n光源は月光のみ。",
       "jp_plain": "壁に掛けられた燭台の炎は消されていて、光源は月光のみ。",
-      "en": "",
+      "en": "The wall sconces had been extinguished, leaving the moon as the sole source of light.",
       "tags": []
     },
     {
@@ -756,7 +756,7 @@
       "speaker_en": "",
       "jp": "静寂の中で響くのは、私一人の足音……",
       "jp_plain": "静寂の中で響くのは、私一人の足音……",
-      "en": "",
+      "en": "What echoed through the stillness were not my footsteps alone...",
       "tags": []
     },
     {
@@ -768,7 +768,7 @@
       "speaker_en": "",
       "jp": "ではなく、一定の間隔で重なる足音。",
       "jp_plain": "ではなく、一定の間隔で重なる足音。",
-      "en": "",
+      "en": "No—a second set of footsteps overlapped mine at steady intervals.",
       "tags": []
     },
     {
@@ -780,7 +780,7 @@
       "speaker_en": "",
       "jp": "その規則的な音が、\\n逆に不自然なほど緊張を煽っていた。",
       "jp_plain": "その規則的な音が、逆に不自然なほど緊張を煽っていた。",
-      "en": "",
+      "en": "That measured rhythm only stoked an unnatural tension inside me.",
       "tags": []
     },
     {
@@ -792,7 +792,7 @@
       "speaker_en": "",
       "jp": "「あら、おかしいわね？\\nこんな時間に出歩いているなんて」",
       "jp_plain": "「あら、おかしいわね？こんな時間に出歩いているなんて」",
-      "en": "",
+      "en": "\"My, how unusual. Out wandering at this hour?\"",
       "tags": []
     },
     {
@@ -804,7 +804,7 @@
       "speaker_en": "",
       "jp": "声は小さく、\\nけれど廊下全体に染み渡るように響く。",
       "jp_plain": "声は小さく、けれど廊下全体に染み渡るように響く。",
-      "en": "",
+      "en": "Her voice was quiet, yet it seeped down the entire length of the corridor.",
       "tags": []
     },
     {
@@ -816,7 +816,7 @@
       "speaker_en": "",
       "jp": "問いかけというより、\\n見透かしているような響き。",
       "jp_plain": "問いかけというより、見透かしているような響き。",
-      "en": "",
+      "en": "Less a question than the tone of someone seeing straight through me.",
       "tags": []
     },
     {
@@ -828,7 +828,7 @@
       "speaker_en": "",
       "jp": "気付けばレイナが私の前に立っていた。",
       "jp_plain": "気付けばレイナが私の前に立っていた。",
-      "en": "",
+      "en": "Before I realized it, Reina was standing directly in front of me.",
       "tags": []
     },
     {
@@ -840,7 +840,7 @@
       "speaker_en": "",
       "jp": "「喉が渇きまして。\\n部屋の水差しが空だったんです」",
       "jp_plain": "「喉が渇きまして。部屋の水差しが空だったんです」",
-      "en": "",
+      "en": "\"I was thirsty. The water pitcher in our room was empty.\"",
       "tags": []
     },
     {
@@ -852,7 +852,7 @@
       "speaker_en": "",
       "jp": "淡々と答えながらも、\\nなぜか胸の奥に冷たいものが差し込む。",
       "jp_plain": "淡々と答えながらも、なぜか胸の奥に冷たいものが差し込む。",
-      "en": "",
+      "en": "Even as I answered calmly, something cold slid deep into my chest.",
       "tags": []
     },
     {
@@ -864,7 +864,7 @@
       "speaker_en": "",
       "jp": "理由を口にすればするほど、\\n言い訳のように響いてしまうのを感じた。",
       "jp_plain": "理由を口にすればするほど、言い訳のように響いてしまうのを感じた。",
-      "en": "",
+      "en": "The more I stated my reason, the more it sounded like an excuse.",
       "tags": []
     },
     {
@@ -876,7 +876,7 @@
       "speaker_en": "",
       "jp": "「……理由なんて、どんなものでも構わないわ」",
       "jp_plain": "「……理由なんて、どんなものでも構わないわ」",
-      "en": "",
+      "en": "\"...Whatever your reason may be, it matters little to me.\"",
       "tags": []
     },
     {
@@ -888,7 +888,7 @@
       "speaker_en": "",
       "jp": "言葉は穏やかだが、\\nその奥に含まれるものは、棘のように鋭い。",
       "jp_plain": "言葉は穏やかだが、その奥に含まれるものは、棘のように鋭い。",
-      "en": "",
+      "en": "Her words were mild, yet what lay beneath them was sharp as a thorn.",
       "tags": []
     },
     {
@@ -900,7 +900,7 @@
       "speaker_en": "",
       "jp": "「夜遅いから気をつけて。\\n階段を踏み外さないように」",
       "jp_plain": "「夜遅いから気をつけて。階段を踏み外さないように」",
-      "en": "",
+      "en": "\"It's late at night, so do take care. Mind you don't miss your footing on the stairs.\"",
       "tags": []
     },
     {
@@ -912,7 +912,7 @@
       "speaker_en": "",
       "jp": "声の調子はあくまで柔らかかった。",
       "jp_plain": "声の調子はあくまで柔らかかった。",
-      "en": "",
+      "en": "Her tone remained thoroughly gentle.",
       "tags": []
     },
     {
@@ -924,7 +924,7 @@
       "speaker_en": "",
       "jp": "だが、その柔らかさが余計に不穏さを増していた。",
       "jp_plain": "だが、その柔らかさが余計に不穏さを増していた。",
-      "en": "",
+      "en": "Yet that very gentleness only deepened the menace.",
       "tags": []
     },
     {
@@ -936,7 +936,7 @@
       "speaker_en": "",
       "jp": "まるで落ちていく姿を\\n容易に想像しているかのように淡々と告げられる。",
       "jp_plain": "まるで落ちていく姿を容易に想像しているかのように淡々と告げられる。",
-      "en": "",
+      "en": "She spoke with an eerie detachment, as though effortlessly picturing me tumbling down.",
       "tags": []
     },
     {
@@ -948,7 +948,7 @@
       "speaker_en": "",
       "jp": "「……踏み外すほど、不注意ではないつもりです」",
       "jp_plain": "「……踏み外すほど、不注意ではないつもりです」",
-      "en": "",
+      "en": "\"...I do not believe I am careless enough to lose my footing.\"",
       "tags": []
     },
     {
@@ -960,7 +960,7 @@
       "speaker_en": "",
       "jp": "自分を保つために選んだ言葉は、\\nどこか硬く、ぎこちなく聞こえた。",
       "jp_plain": "自分を保つために選んだ言葉は、どこか硬く、ぎこちなく聞こえた。",
-      "en": "",
+      "en": "The words I chose to hold myself together came out stiff and awkward.",
       "tags": []
     },
     {
@@ -972,7 +972,7 @@
       "speaker_en": "",
       "jp": "「そうかしら？\\n足元なんて、一瞬で揺らぐものよ」",
       "jp_plain": "「そうかしら？足元なんて、一瞬で揺らぐものよ」",
-      "en": "",
+      "en": "\"Oh, really? One's footing can give way in a single instant.\"",
       "tags": []
     },
     {
@@ -984,7 +984,7 @@
       "speaker_en": "",
       "jp": "「長い廊下をどれほど真っ直ぐ歩けても、\\n階段の一段を間違えれば……ね」",
       "jp_plain": "「長い廊下をどれほど真っ直ぐ歩けても、階段の一段を間違えれば……ね」",
-      "en": "",
+      "en": "\"No matter how straight you walk down a long corridor, misjudge just one step on the stairs, and... well.\"",
       "tags": []
     },
     {
@@ -996,7 +996,7 @@
       "speaker_en": "",
       "jp": "「……つまり、一瞬の油断が命取りになると？」",
       "jp_plain": "「……つまり、一瞬の油断が命取りになると？」",
-      "en": "",
+      "en": "\"...Are you saying a single moment's lapse could prove fatal?\"",
       "tags": []
     },
     {
@@ -1008,7 +1008,7 @@
       "speaker_en": "",
       "jp": "私を突き落としでもするつもりなのか。\\nぴん、と張り詰めたような緊張が背筋を走る。",
       "jp_plain": "私を突き落としでもするつもりなのか。ぴん、と張り詰めたような緊張が背筋を走る。",
-      "en": "",
+      "en": "Was she actually planning to push me down? A taut wire of alarm snapped down my spine.",
       "tags": []
     },
     {
@@ -1020,7 +1020,7 @@
       "speaker_en": "",
       "jp": "「（突き落とすつもりは……ないわよね）」",
       "jp_plain": "「（突き落とすつもりは……ないわよね）」",
-      "en": "",
+      "en": "(She wouldn't actually push me... would she?)",
       "tags": []
     },
     {
@@ -1032,7 +1032,7 @@
       "speaker_en": "",
       "jp": "二人の距離は遠い。\\nレイナの唇は微笑みの形を描いたまま強張っている。",
       "jp_plain": "二人の距離は遠い。レイナの唇は微笑みの形を描いたまま強張っている。",
-      "en": "",
+      "en": "Distance still separated us. Reina's lips held the shape of a smile, stiff and unyielding.",
       "tags": []
     },
     {
@@ -1044,7 +1044,7 @@
       "speaker_en": "",
       "jp": "月光に照らされた横顔は、\\nこの世のものと思えないほど美しいのに……",
       "jp_plain": "月光に照らされた横顔は、この世のものと思えないほど美しいのに……",
-      "en": "",
+      "en": "Her moonlit profile was unearthly in its beauty, and yet...",
       "tags": []
     },
     {
@@ -1056,7 +1056,7 @@
       "speaker_en": "",
       "jp": "「……忠告、ありがとうございます」",
       "jp_plain": "「……忠告、ありがとうございます」",
-      "en": "",
+      "en": "\"...Thank you for the warning.\"",
       "tags": []
     },
     {
@@ -1068,7 +1068,7 @@
       "speaker_en": "",
       "jp": "口から出たのは、\\nそれ以上でもそれ以下でもない答え。",
       "jp_plain": "口から出たのは、それ以上でもそれ以下でもない答え。",
-      "en": "",
+      "en": "The answer that left my lips was nothing more and nothing less.",
       "tags": []
     },
     {
@@ -1080,7 +1080,7 @@
       "speaker_en": "",
       "jp": "だが、胸の奥に広がるのは、\\n自分でも知らない微かな震え。",
       "jp_plain": "だが、胸の奥に広がるのは、自分でも知らない微かな震え。",
-      "en": "",
+      "en": "Yet spreading inside my chest was a faint tremor I hadn't even known I possessed.",
       "tags": []
     },
     {
@@ -1092,7 +1092,7 @@
       "speaker_en": "",
       "jp": "「感謝できるうちは、まだ余裕がある証拠ね」",
       "jp_plain": "「感謝できるうちは、まだ余裕がある証拠ね」",
-      "en": "",
+      "en": "\"Being able to offer thanks is proof you still have composure to spare.\"",
       "tags": []
     },
     {
@@ -1104,7 +1104,7 @@
       "speaker_en": "",
       "jp": "「そんなもの、仮面ごと剥がれてしまうかもしれないけれど。その時が楽しみだわ」",
       "jp_plain": "「そんなもの、仮面ごと剥がれてしまうかもしれないけれど。その時が楽しみだわ」",
-      "en": "",
+      "en": "\"Though that composure may well be stripped away along with your mask. I look forward to seeing that moment.\"",
       "tags": []
     },
     {
@@ -1116,7 +1116,7 @@
       "speaker_en": "",
       "jp": "短い笑みの奥に潜む影は、\\n消えた炎の残り香のように漂っていた。",
       "jp_plain": "短い笑みの奥に潜む影は、消えた炎の残り香のように漂っていた。",
-      "en": "",
+      "en": "The shadow lurking behind her brief smile lingered like the scent of smoke from an extinguished flame.",
       "tags": []
     },
     {
@@ -1128,7 +1128,7 @@
       "speaker_en": "",
       "jp": "この人は、一体何を言っているのか。\\n突き落としでもするつもり？",
       "jp_plain": "この人は、一体何を言っているのか。突き落としでもするつもり？",
-      "en": "",
+      "en": "What on earth was this woman talking about? Did she really mean to shove me down the stairs?",
       "tags": []
     },
     {
@@ -1140,7 +1140,7 @@
       "speaker_en": "",
       "jp": "図り知ることもできないが、僅かに察する。\\nこの人は私を……",
       "jp_plain": "図り知ることもできないが、僅かに察する。この人は私を……",
-      "en": "",
+      "en": "I could not fathom her fully, yet I sensed one faint truth—this woman viewed me as...",
       "tags": []
     },
     {
@@ -1152,7 +1152,7 @@
       "speaker_en": "",
       "jp": "「（……私は、何かしたのかしら？）」",
       "jp_plain": "「（……私は、何かしたのかしら？）」",
-      "en": "",
+      "en": "(...Did I do something to her?)",
       "tags": []
     },
     {
@@ -1164,7 +1164,7 @@
       "speaker_en": "",
       "jp": "「足元が暗いわ。階段を降りるときは、\\nしっかりと手すりにつかまってね」",
       "jp_plain": "「足元が暗いわ。階段を降りるときは、しっかりと手すりにつかまってね」",
-      "en": "",
+      "en": "\"It's dark around your feet. Be sure to grip the banister firmly on your way down.\"",
       "tags": []
     },
     {
@@ -1176,7 +1176,7 @@
       "speaker_en": "",
       "jp": "その光の中で交わされた短い会話は、\\nただの忠告でありながら。",
       "jp_plain": "その光の中で交わされた短い会話は、ただの忠告でありながら。",
-      "en": "",
+      "en": "Though the brief exchange beneath the moonlight amounted to nothing more than a piece of advice,",
       "tags": []
     },
     {
@@ -1188,7 +1188,7 @@
       "speaker_en": "",
       "jp": "どこか不吉な予感を帯びて夜に沈んでいった。",
       "jp_plain": "どこか不吉な予感を帯びて夜に沈んでいった。",
-      "en": "",
+      "en": "It sank into the night carrying an unmistakably ominous foreboding.",
       "tags": []
     }
   ]

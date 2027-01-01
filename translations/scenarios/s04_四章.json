@@ -4,7 +4,7 @@
   "source_bin_rel": "_hxv4_hash/0FD3480DDD67B91E/0000013b_ABE25D7ECB844C5EECD038B08CEAEA565F7A6ED3A9C75B4CE1AA3B67681B6329.bin",
   "source_json_rel": "_hxv4_hash/0FD3480DDD67B91E/0000013b_ABE25D7ECB844C5EECD038B08CEAEA565F7A6ED3A9C75B4CE1AA3B67681B6329.bin.json",
   "scene_title_jp": "四章",
-  "scene_title_en": "",
+  "scene_title_en": "Chapter 4",
   "line_count": 256,
   "entries": [
     {
@@ -16,7 +16,7 @@
       "speaker_en": "",
       "jp": "%p-1;%fＭＳ ゴシック;――%p;%fuser;翌日。",
       "jp_plain": "――翌日。",
-      "en": "",
+      "en": "—The next day.",
       "tags": [
         "%p-1;",
         "%fＭＳ ゴシック;",
@@ -33,7 +33,7 @@
       "speaker_en": "",
       "jp": "どんなにショックなことがあっても、\\n朝がくれば、いつもの毎日が始まる。",
       "jp_plain": "どんなにショックなことがあっても、朝がくれば、いつもの毎日が始まる。",
-      "en": "",
+      "en": "No matter how great a shock one endures, once morning arrives, the same daily routine begins anew.",
       "tags": []
     },
     {
@@ -45,7 +45,7 @@
       "speaker_en": "",
       "jp": "メイド服に着替え、今日の仕事を確認し、\\nカレンと一緒に行動をする。",
       "jp_plain": "メイド服に着替え、今日の仕事を確認し、カレンと一緒に行動をする。",
-      "en": "",
+      "en": "Changing into my maid's uniform, checking the day's assignments, and going about my rounds alongside Karen.",
       "tags": []
     },
     {
@@ -57,7 +57,7 @@
       "speaker_en": "",
       "jp": "それが、今の%p-1;%fＭＳ ゴシック;――\\n%p;%fuser;メイドとなった私の生活だ。",
       "jp_plain": "それが、今の――メイドとなった私の生活だ。",
-      "en": "",
+      "en": "That was my life now—\\nmy life as a maid.",
       "tags": [
         "%p-1;",
         "%fＭＳ ゴシック;",
@@ -74,7 +74,7 @@
       "speaker_en": "",
       "jp": "「皆さんに伝達事項があります。\\n来週、ご主人様のご招待でお客様がおいでになります。\\n狩猟の後、数日間ご逗留なさるとのことです」",
       "jp_plain": "「皆さんに伝達事項があります。来週、ご主人様のご招待でお客様がおいでになります。狩猟の後、数日間ご逗留なさるとのことです」",
-      "en": "",
+      "en": "\"I have an announcement for everyone. Next week, guests invited by Master will be arriving. Following a hunting party, they will be staying at the estate for several days.\"",
       "tags": []
     },
     {
@@ -86,7 +86,7 @@
       "speaker_en": "",
       "jp": "ええ、と誰からともなく不満の声が漏れ出した。\\n私は訳がわからず、ただ黙っていた。",
       "jp_plain": "ええ、と誰からともなく不満の声が漏れ出した。私は訳がわからず、ただ黙っていた。",
-      "en": "",
+      "en": "Murmurs of dismay rose from somewhere among the staff. Having no idea what the fuss was about, I simply stayed quiet.",
       "tags": []
     },
     {
@@ -98,7 +98,7 @@
       "speaker_en": "",
       "jp": "「え？　みんなどうしたんでしょう」",
       "jp_plain": "「え？　みんなどうしたんでしょう」",
-      "en": "",
+      "en": "\"Huh? What's the matter with everyone?\"",
       "tags": []
     },
     {
@@ -110,7 +110,7 @@
       "speaker_en": "",
       "jp": "同じくわからないらしいカレンと顔を見合わせた。",
       "jp_plain": "同じくわからないらしいカレンと顔を見合わせた。",
-      "en": "",
+      "en": "I exchanged glances with Karen, who looked equally bewildered.",
       "tags": []
     },
     {
@@ -122,7 +122,7 @@
       "speaker_en": "",
       "jp": "「嘘。一体何人増えるの？\\nジャガイモの皮どれだけ剥くの？」",
       "jp_plain": "「嘘。一体何人増えるの？ジャガイモの皮どれだけ剥くの？」",
-      "en": "",
+      "en": "\"No way. Just how many extra mouths is that? How many potatoes am I going to have to peel?\"",
       "tags": []
     },
     {
@@ -134,7 +134,7 @@
       "speaker_en": "",
       "jp": "誰かがぶつぶつ文句を言っている。",
       "jp_plain": "誰かがぶつぶつ文句を言っている。",
-      "en": "",
+      "en": "Someone muttered complaints under her breath.",
       "tags": []
     },
     {
@@ -146,7 +146,7 @@
       "speaker_en": "",
       "jp": "「お客様の従者も来るんでしょ？\\n仕事が増えるったらないわ」",
       "jp_plain": "「お客様の従者も来るんでしょ？仕事が増えるったらないわ」",
-      "en": "",
+      "en": "\"The guests will be bringing their own attendants too, won't they? There'll be no end to the extra work.\"",
       "tags": []
     },
     {
@@ -158,7 +158,7 @@
       "speaker_en": "",
       "jp": "「久しぶりすぎて緊張する……」",
       "jp_plain": "「久しぶりすぎて緊張する……」",
-      "en": "",
+      "en": "\"It's been so long, I'm getting nervous...\"",
       "tags": []
     },
     {
@@ -170,7 +170,7 @@
       "speaker_en": "",
       "jp": "来客ってそんなに大変なの？\\n以前はお母様の差配を見るばかりだったから、メイドとしての苦労がぴんとこない。",
       "jp_plain": "来客ってそんなに大変なの？以前はお母様の差配を見るばかりだったから、メイドとしての苦労がぴんとこない。",
-      "en": "",
+      "en": "Was receiving houseguests really such an ordeal? Back home, I had only ever watched Mother oversee the arrangements, so the true toil of a maid hadn't quite sunk in.",
       "tags": []
     },
     {
@@ -182,7 +182,7 @@
       "speaker_en": "",
       "jp": "「今、口を開いたのは誰ですか。\\nこれは、ご主人様が決定されたことです」",
       "jp_plain": "「今、口を開いたのは誰ですか。これは、ご主人様が決定されたことです」",
-      "en": "",
+      "en": "\"Who spoke just now? This was decided by Master himself.\"",
       "tags": []
     },
     {
@@ -194,7 +194,7 @@
       "speaker_en": "",
       "jp": "レイナの冷徹な眼差しが皆を舐め、皆が口を閉ざした。",
       "jp_plain": "レイナの冷徹な眼差しが皆を舐め、皆が口を閉ざした。",
-      "en": "",
+      "en": "Reina's icy gaze swept across the room, and every last mouth snapped shut.",
       "tags": []
     },
     {
@@ -206,7 +206,7 @@
       "speaker_en": "",
       "jp": "「通常の業務にお客様の応接が重なる人も出るでしょう。\\n重々留意して作業に当たるように。\\n協力して頑張りましょう」",
       "jp_plain": "「通常の業務にお客様の応接が重なる人も出るでしょう。重々留意して作業に当たるように。協力して頑張りましょう」",
-      "en": "",
+      "en": "\"Some of you will have guest reception duties added on top of your regular work. Bear that firmly in mind as you carry out your tasks. Let us work together and do our utmost.\"",
       "tags": []
     },
     {
@@ -218,7 +218,7 @@
       "speaker_en": "",
       "jp": "「はい」",
       "jp_plain": "「はい」",
-      "en": "",
+      "en": "\"Yes, ma'am!\"",
       "tags": []
     },
     {
@@ -230,7 +230,7 @@
       "speaker_en": "",
       "jp": "「いい返事です。\\n……瑠璃川さん、聞こえていましたか」",
       "jp_plain": "「いい返事です。……瑠璃川さん、聞こえていましたか」",
-      "en": "",
+      "en": "\"Good answer. ...Miss Rurikawa, were you listening?\"",
       "tags": []
     },
     {
@@ -242,7 +242,7 @@
       "speaker_en": "",
       "jp": "あの頃、私の仕事は子供部屋から出ないことだった。\\n大人の社交をものもわからない子供が邪魔しない。\\nそれは大人の女性の仕事だから。",
       "jp_plain": "あの頃、私の仕事は子供部屋から出ないことだった。大人の社交をものもわからない子供が邪魔しない。それは大人の女性の仕事だから。",
-      "en": "",
+      "en": "Back in those days, my sole duty had been to stay inside the nursery—a naive child must never intrude upon adult society. That was the domain of grown ladies.",
       "tags": []
     },
     {
@@ -254,7 +254,7 @@
       "speaker_en": "",
       "jp": "「椿先輩～」",
       "jp_plain": "「椿先輩～」",
-      "en": "",
+      "en": "\"Miss Tsubakiii...\"",
       "tags": []
     },
     {
@@ -266,7 +266,7 @@
       "speaker_en": "",
       "jp": "ディナーの時間は、ばあややメイド達と。\\n時々おめかしして皆様の前に出ることが許されると、\\n私はハープやピアノを弾いて差し上げたっけ%p-1;%fＭＳ ゴシック;――",
       "jp_plain": "ディナーの時間は、ばあややメイド達と。時々おめかしして皆様の前に出ることが許されると、私はハープやピアノを弾いて差し上げたっけ――",
-      "en": "",
+      "en": "I took my dinners with my nursemaid and the housemaids. Whenever I was occasionally dressed up and permitted to appear before the company, I would play the harp or the piano for them—",
       "tags": [
         "%p-1;",
         "%fＭＳ ゴシック;"
@@ -281,7 +281,7 @@
       "speaker_en": "",
       "jp": "「椿先輩！」",
       "jp_plain": "「椿先輩！」",
-      "en": "",
+      "en": "\"Miss Tsubaki!\"",
       "tags": []
     },
     {
@@ -293,7 +293,7 @@
       "speaker_en": "",
       "jp": "過去の幻は突然消えた。\\nいつの間にか、目の前でカレンが手を振っていた。",
       "jp_plain": "過去の幻は突然消えた。いつの間にか、目の前でカレンが手を振っていた。",
-      "en": "",
+      "en": "The mirage of the past vanished in an instant. Before I knew it, Karen was waving a hand right in front of my eyes.",
       "tags": []
     },
     {
@@ -305,7 +305,7 @@
       "speaker_en": "",
       "jp": "「な、なに、カレン」",
       "jp_plain": "「な、なに、カレン」",
-      "en": "",
+      "en": "\"Wh-What is it, Karen?\"",
       "tags": []
     },
     {
@@ -317,7 +317,7 @@
       "speaker_en": "",
       "jp": "「椿先輩、呼ばれてましたよ」",
       "jp_plain": "「椿先輩、呼ばれてましたよ」",
-      "en": "",
+      "en": "\"Miss Tsubaki, you were being called.\"",
       "tags": []
     },
     {
@@ -329,7 +329,7 @@
       "speaker_en": "",
       "jp": "皆の注目を感じる。私は背筋を伸ばして表情を改めた。",
       "jp_plain": "皆の注目を感じる。私は背筋を伸ばして表情を改めた。",
-      "en": "",
+      "en": "Feeling every eye in the room turn my way, I straightened my spine and composed my face.",
       "tags": []
     },
     {
@@ -341,7 +341,7 @@
       "speaker_en": "",
       "jp": "「珍しいですね。\\n私が何の話をしていたか、聞いていましたか。\\n質問はありますか？」",
       "jp_plain": "「珍しいですね。私が何の話をしていたか、聞いていましたか。質問はありますか？」",
-      "en": "",
+      "en": "\"How unusual of you. Were you listening to what I was saying? Do you have any questions?\"",
       "tags": []
     },
     {
@@ -353,7 +353,7 @@
       "speaker_en": "",
       "jp": "「……明後日、お客様が逗留なさること。\\nレイナさん、質問ですが、お客様は何名ですか。\\n特に注意が必要なお客様はいらっしゃいますか」",
       "jp_plain": "「……明後日、お客様が逗留なさること。レイナさん、質問ですが、お客様は何名ですか。特に注意が必要なお客様はいらっしゃいますか」",
-      "en": "",
+      "en": "\"...That guests will be staying with us shortly. Miss Reina, if I may ask—how many guests are expected, and are there any among them who require special attention?\"",
       "tags": []
     },
     {
@@ -365,7 +365,7 @@
       "speaker_en": "",
       "jp": "「ご高齢の方や、受け付けない食べ物や飲み物のあるお客様がいらっしゃる場合、全員と情報を共有した方が安全かと思いまして」",
       "jp_plain": "「ご高齢の方や、受け付けない食べ物や飲み物のあるお客様がいらっしゃる場合、全員と情報を共有した方が安全かと思いまして」",
-      "en": "",
+      "en": "\"If any are elderly, or have foods or beverages they cannot take, I thought it would be safer if that information were shared with all of us.\"",
       "tags": []
     },
     {
@@ -377,7 +377,7 @@
       "speaker_en": "",
       "jp": "カレンが驚きに目をまんまるく見開く。\\n聞こえていなかった訳ではないのだ、他に思うことがありすぎて。",
       "jp_plain": "カレンが驚きに目をまんまるく見開く。聞こえていなかった訳ではないのだ、他に思うことがありすぎて。",
-      "en": "",
+      "en": "Karen's eyes went round with astonishment. It wasn't that I hadn't been listening—I had simply had far too much else on my mind.",
       "tags": []
     },
     {
@@ -389,7 +389,7 @@
       "speaker_en": "",
       "jp": "「今回初めて屋外での接客をするメイドがいます。私もそうです。\\n屋外でのお給仕など、練習させていただけませんか」",
       "jp_plain": "「今回初めて屋外での接客をするメイドがいます。私もそうです。屋外でのお給仕など、練習させていただけませんか」",
-      "en": "",
+      "en": "\"Some of the maids will be serving outdoors for the first time, myself included. Might we be permitted to rehearse outdoor service in advance?\"",
       "tags": []
     },
     {
@@ -401,7 +401,7 @@
       "speaker_en": "",
       "jp": "過去の記憶が知らぬ間に蘇っていて。\\n……それが今の質問を思いつかせたのだけれど。",
       "jp_plain": "過去の記憶が知らぬ間に蘇っていて。……それが今の質問を思いつかせたのだけれど。",
-      "en": "",
+      "en": "Old memories had risen unbidden... and prompted those very questions.",
       "tags": []
     },
     {
@@ -413,7 +413,7 @@
       "speaker_en": "",
       "jp": "こういう仕事は、貴族の家においては主婦の差配として気配りをするもの。大奥様や奥様がいれば、その方がするのだけれど。",
       "jp_plain": "こういう仕事は、貴族の家においては主婦の差配として気配りをするもの。大奥様や奥様がいれば、その方がするのだけれど。",
-      "en": "",
+      "en": "In a noble household, such forethought belonged to the lady of the house—the dowager or mistress, if one were present.",
       "tags": []
     },
     {
@@ -425,7 +425,7 @@
       "speaker_en": "",
       "jp": "「聞いていたのなら結構。\\n今のところ３名様の予定よ。増減の可能性あり。\\n注意については……執事長に確認を取ります」",
       "jp_plain": "「聞いていたのなら結構。今のところ３名様の予定よ。増減の可能性あり。注意については……執事長に確認を取ります」",
-      "en": "",
+      "en": "\"If you were listening, then very well. At present, three guests are expected, subject to change. As for special considerations... I shall confirm with the head butler.\"",
       "tags": []
     },
     {
@@ -437,7 +437,7 @@
       "speaker_en": "",
       "jp": "「屋外でのお給仕については今のみんなで問題ないと思いますが、念のため練習の時間を設けましょう」",
       "jp_plain": "「屋外でのお給仕については今のみんなで問題ないと思いますが、念のため練習の時間を設けましょう」",
-      "en": "",
+      "en": "\"I believe our current staff can handle outdoor service without issue, though to be safe, we shall set aside time to practice.\"",
       "tags": []
     },
     {
@@ -449,7 +449,7 @@
       "speaker_en": "",
       "jp": "カレンがそっと胸前に手を挙げた。",
       "jp_plain": "カレンがそっと胸前に手を挙げた。",
-      "en": "",
+      "en": "Karen timidly raised a hand in front of her chest.",
       "tags": []
     },
     {
@@ -461,7 +461,7 @@
       "speaker_en": "",
       "jp": "「レイナさん、椿先輩、少し調子が悪いかもです。\\n私がお仕事をしますので、休んでいただいちゃいけないでしょうか」",
       "jp_plain": "「レイナさん、椿先輩、少し調子が悪いかもです。私がお仕事をしますので、休んでいただいちゃいけないでしょうか」",
-      "en": "",
+      "en": "\"Miss Reina, Miss Tsubaki might be feeling a little unwell. I can take over her duties, so could she please be allowed to rest?\"",
       "tags": []
     },
     {
@@ -473,7 +473,7 @@
       "speaker_en": "",
       "jp": "「私は平気よ。本当に。\\n一人抜けると負担が増えるでしょう。\\nカレンに押し付けられません」",
       "jp_plain": "「私は平気よ。本当に。一人抜けると負担が増えるでしょう。カレンに押し付けられません」",
-      "en": "",
+      "en": "\"I am quite fine, truly. If even one person drops out, the burden on everyone else increases. I cannot push my work onto you, Karen.\"",
       "tags": []
     },
     {
@@ -485,7 +485,7 @@
       "speaker_en": "",
       "jp": "事実、私はなんともないのだし。",
       "jp_plain": "事実、私はなんともないのだし。",
-      "en": "",
+      "en": "Besides, there truly was nothing wrong with my health.",
       "tags": []
     },
     {
@@ -497,7 +497,7 @@
       "speaker_en": "",
       "jp": "「そう当人も言っている。だからこのまま仕事をしてもらいます。瑠璃川さん、それでいいわね」",
       "jp_plain": "「そう当人も言っている。だからこのまま仕事をしてもらいます。瑠璃川さん、それでいいわね」",
-      "en": "",
+      "en": "\"She says so herself. Therefore, she will remain on duty. Is that acceptable, Miss Rurikawa?\"",
       "tags": []
     },
     {
@@ -509,7 +509,7 @@
       "speaker_en": "",
       "jp": "「はい」",
       "jp_plain": "「はい」",
-      "en": "",
+      "en": "\"Yes, ma'am.\"",
       "tags": []
     },
     {
@@ -521,7 +521,7 @@
       "speaker_en": "",
       "jp": "返事をした。すると何故か、レイナが微かに目を細めた。",
       "jp_plain": "返事をした。すると何故か、レイナが微かに目を細めた。",
-      "en": "",
+      "en": "At my reply, Reina's eyes narrowed ever so slightly for some reason.",
       "tags": []
     },
     {
@@ -533,7 +533,7 @@
       "speaker_en": "",
       "jp": "「……元貴族の矜持や見識は素晴らしいわね。\\n私が気付かない視点もある。\\nこれからは私も見習わなくてはね」",
       "jp_plain": "「……元貴族の矜持や見識は素晴らしいわね。私が気付かない視点もある。これからは私も見習わなくてはね」",
-      "en": "",
+      "en": "\"...The pride and discernment of a former noblewoman are truly admirable. You catch details that even I overlook. I shall have to learn from your example from now on.\"",
       "tags": []
     },
     {
@@ -545,7 +545,7 @@
       "speaker_en": "",
       "jp": "「（あ……）」",
       "jp_plain": "「（あ……）」",
-      "en": "",
+      "en": "(Ah...)",
       "tags": []
     },
     {
@@ -557,7 +557,7 @@
       "speaker_en": "",
       "jp": "今、わかった。\\n私の出自を明かしたのが、誰だったのか。\\nわかってしまった。",
       "jp_plain": "今、わかった。私の出自を明かしたのが、誰だったのか。わかってしまった。",
-      "en": "",
+      "en": "In that instant, I knew. I realized exactly who had revealed my background to the others.",
       "tags": []
     },
     {
@@ -569,7 +569,7 @@
       "speaker_en": "",
       "jp": "「お褒めにあずかり光栄です」",
       "jp_plain": "「お褒めにあずかり光栄です」",
-      "en": "",
+      "en": "\"I am honored by your praise.\"",
       "tags": []
     },
     {
@@ -581,7 +581,7 @@
       "speaker_en": "",
       "jp": "こちらも、控えめだが反射的に返した。\\nいつものことすぎて。\\n反応するのも腹が立ったから。",
       "jp_plain": "こちらも、控えめだが反射的に返した。いつものことすぎて。反応するのも腹が立ったから。",
-      "en": "",
+      "en": "I returned a modest, reflexive answer—it was such second nature by now, and even reacting to her jab felt beneath me.",
       "tags": []
     },
     {
@@ -593,7 +593,7 @@
       "speaker_en": "",
       "jp": "「へー、レイナさんて……そういうこと言うんだ」",
       "jp_plain": "「へー、レイナさんて……そういうこと言うんだ」",
-      "en": "",
+      "en": "\"Huh... I didn't know Miss Reina talked like that...\"",
       "tags": []
     },
     {
@@ -605,7 +605,7 @@
       "speaker_en": "",
       "jp": "誰かがぼそりと囁いたが、最後まで出る前に途切れた。\\n私も、いつものやりとりをしてしまったことに気付いた。",
       "jp_plain": "誰かがぼそりと囁いたが、最後まで出る前に途切れた。私も、いつものやりとりをしてしまったことに気付いた。",
-      "en": "",
+      "en": "Someone murmured softly, cutting off before finishing the sentence. Only then did I realize I had slipped right back into my old noble manner of speaking.",
       "tags": []
     },
     {
@@ -617,7 +617,7 @@
       "speaker_en": "",
       "jp": "失言だった。口をつぐまなくては。\\n……それに。",
       "jp_plain": "失言だった。口をつぐまなくては。……それに。",
-      "en": "",
+      "en": "A slip of the tongue. I needed to watch my mouth. ...And besides.",
       "tags": []
     },
     {
@@ -629,7 +629,7 @@
       "speaker_en": "",
       "jp": "「（出すぎてしまった……\\n貴族風を吹かせたと思われるのはよくないわ）」",
       "jp_plain": "「（出すぎてしまった……貴族風を吹かせたと思われるのはよくないわ）」",
-      "en": "",
+      "en": "(I spoke out of turn... It won't do to have them think I'm putting on aristocratic airs.)",
       "tags": []
     },
     {
@@ -641,7 +641,7 @@
       "speaker_en": "",
       "jp": "「では解散。今日から慌ただしくなります。\\nみんな気を抜かず、励むように」",
       "jp_plain": "「では解散。今日から慌ただしくなります。みんな気を抜かず、励むように」",
-      "en": "",
+      "en": "\"Dismissed, then. Things will grow hectic starting today. Stay sharp and apply yourselves.\"",
       "tags": []
     },
     {
@@ -653,7 +653,7 @@
       "speaker_en": "",
       "jp": "手が叩かれ、勤務開始の時間になった。",
       "jp_plain": "手が叩かれ、勤務開始の時間になった。",
-      "en": "",
+      "en": "She clapped her hands, signaling the start of our shift.",
       "tags": []
     },
     {
@@ -665,7 +665,7 @@
       "speaker_en": "",
       "jp": "「椿先輩がいいなら、信用しますけど。\\n具合悪くなったら言ってくださいね？」",
       "jp_plain": "「椿先輩がいいなら、信用しますけど。具合悪くなったら言ってくださいね？」",
-      "en": "",
+      "en": "\"If you say you're fine, Miss Tsubaki, I'll take your word for it. Just promise you'll tell me if you start feeling unwell, okay?\"",
       "tags": []
     },
     {
@@ -677,7 +677,7 @@
       "speaker_en": "",
       "jp": "見るからに、カレンの顔は納得してないようだ。",
       "jp_plain": "見るからに、カレンの顔は納得してないようだ。",
-      "en": "",
+      "en": "Clearly, Karen still didn't look entirely convinced.",
       "tags": []
     },
     {
@@ -689,7 +689,7 @@
       "speaker_en": "",
       "jp": "自分の持ち場に向かうメイドたちの瞳も一瞬私に向けられ、すぐに気まずく離れていく。",
       "jp_plain": "自分の持ち場に向かうメイドたちの瞳も一瞬私に向けられ、すぐに気まずく離れていく。",
-      "en": "",
+      "en": "As the other maids headed off to their stations, their eyes flicked toward me for a fraction of a second before darting awkwardly away.",
       "tags": []
     },
     {
@@ -701,7 +701,7 @@
       "speaker_en": "",
       "jp": "（瑠璃川さんたら気の毒に。\\n私たちだってわかってるけど、\\nみんなの前で言わないよね普通）",
       "jp_plain": "（瑠璃川さんたら気の毒に。私たちだってわかってるけど、みんなの前で言わないよね普通）",
-      "en": "",
+      "en": "(Poor Miss Rurikawa. We all already know, of course, but you don't normally blurt it out in front of everyone.)",
       "tags": []
     },
     {
@@ -713,7 +713,7 @@
       "speaker_en": "",
       "jp": "（%p-1;%fＭＳ ゴシック;――%p;%fuser;瑠璃川なんて立派な名前、きっと大変）",
       "jp_plain": "（――瑠璃川なんて立派な名前、きっと大変）",
-      "en": "",
+      "en": "(—Having a grand family name like Rurikawa must be rough.)",
       "tags": [
         "%p-1;",
         "%fＭＳ ゴシック;",
@@ -730,7 +730,7 @@
       "speaker_en": "",
       "jp": "かすかな哀れみ、あるいは嘲笑のようなものが首筋に突き刺さり、私の気力を少しずつ削いでいく。",
       "jp_plain": "かすかな哀れみ、あるいは嘲笑のようなものが首筋に突き刺さり、私の気力を少しずつ削いでいく。",
-      "en": "",
+      "en": "A faint sting of pity—or perhaps mockery—pricked at the nape of my neck, quietly chipping away at my spirit.",
       "tags": []
     },
     {
@@ -742,7 +742,7 @@
       "speaker_en": "",
       "jp": "「（……でもこの程度、いつものよりまし）」",
       "jp_plain": "「（……でもこの程度、いつものよりまし）」",
-      "en": "",
+      "en": "(...Still, this much is nothing compared to what I usually endure.)",
       "tags": []
     },
     {
@@ -754,7 +754,7 @@
       "speaker_en": "",
       "jp": "傲然と胸を張っていられたのは、きっと日頃のポイマンの所業のせいだろう。あれに較べれば全然。",
       "jp_plain": "傲然と胸を張っていられたのは、きっと日頃のポイマンの所業のせいだろう。あれに較べれば全然。",
-      "en": "",
+      "en": "If I could still hold my head high, it was surely thanks to Poiman's daily torments. Compared to that, this was nothing at all.",
       "tags": []
     },
     {
@@ -766,7 +766,7 @@
       "speaker_en": "",
       "jp": "……自分の持ち場に移動する時、誰かに袖を掴まれた。",
       "jp_plain": "……自分の持ち場に移動する時、誰かに袖を掴まれた。",
-      "en": "",
+      "en": "...As I walked toward my station, someone caught me by the sleeve.",
       "tags": []
     },
     {
@@ -778,7 +778,7 @@
       "speaker_en": "",
       "jp": "「あのっ、瑠璃川さんっ」",
       "jp_plain": "「あのっ、瑠璃川さんっ」",
-      "en": "",
+      "en": "\"Um, Miss Rurikawa!\"",
       "tags": []
     },
     {
@@ -790,7 +790,7 @@
       "speaker_en": "",
       "jp": "振り返ると、私を恋敵とみなしているらしいあの子がいた。",
       "jp_plain": "振り返ると、私を恋敵とみなしているらしいあの子がいた。",
-      "en": "",
+      "en": "Turning around, I saw the girl who apparently viewed me as her rival in love.",
       "tags": []
     },
     {
@@ -802,7 +802,7 @@
       "speaker_en": "",
       "jp": "「ねえ、無理ならいいんだけど、夜寝る前とか。\\nたまに私たちの部屋に遊びに来ない……？」",
       "jp_plain": "「ねえ、無理ならいいんだけど、夜寝る前とか。たまに私たちの部屋に遊びに来ない……？」",
-      "en": "",
+      "en": "\"Say, if it's not too much trouble, maybe in the evening before bed... would you come visit our room sometime...?\"",
       "tags": []
     },
     {
@@ -814,7 +814,7 @@
       "speaker_en": "",
       "jp": "もじもじと、ひそめた声で不思議なことを言った。",
       "jp_plain": "もじもじと、ひそめた声で不思議なことを言った。",
-      "en": "",
+      "en": "Fidgeting shyly, she made an unexpected invitation in a hushed voice.",
       "tags": []
     },
     {
@@ -826,7 +826,7 @@
       "speaker_en": "",
       "jp": "「いろんな話、聞かせて欲しいし、教わりたい。\\nさっきみたいな気遣いのコツとか」",
       "jp_plain": "「いろんな話、聞かせて欲しいし、教わりたい。さっきみたいな気遣いのコツとか」",
-      "en": "",
+      "en": "\"I'd love to hear all sorts of stories and learn from you—like those thoughtful little pointers you brought up just now.\"",
       "tags": []
     },
     {
@@ -838,7 +838,7 @@
       "speaker_en": "",
       "jp": "「もちろんカレンも一緒に。\\nみんなもきっとあなたに興味あると思う」",
       "jp_plain": "「もちろんカレンも一緒に。みんなもきっとあなたに興味あると思う」",
-      "en": "",
+      "en": "\"With Karen too, of course. I'm sure the other girls are curious about you as well.\"",
       "tags": []
     },
     {
@@ -850,7 +850,7 @@
       "speaker_en": "",
       "jp": "「私を混ぜてくれるの？　いいの？」",
       "jp_plain": "「私を混ぜてくれるの？　いいの？」",
-      "en": "",
+      "en": "\"You want to include me? Are you sure?\"",
       "tags": []
     },
     {
@@ -862,7 +862,7 @@
       "speaker_en": "",
       "jp": "私のこと、嫌いなんじゃなかったかしら……\\nこれも一種の哀れみ、気遣いかと思ったら、彼女は強く頭を縦に振った。",
       "jp_plain": "私のこと、嫌いなんじゃなかったかしら……これも一種の哀れみ、気遣いかと思ったら、彼女は強く頭を縦に振った。",
-      "en": "",
+      "en": "I had thought she disliked me... Wondering if this too were some form of pity or charity, I watched her nod vigorously.",
       "tags": []
     },
     {
@@ -874,7 +874,7 @@
       "speaker_en": "",
       "jp": "「さっきの瑠璃川さん、ちょっとかっこよかった。\\n私もそうなりたい気がしちゃった」",
       "jp_plain": "「さっきの瑠璃川さん、ちょっとかっこよかった。私もそうなりたい気がしちゃった」",
-      "en": "",
+      "en": "\"You looked kind of cool back there, Miss Rurikawa. It made me think I want to be like that too.\"",
       "tags": []
     },
     {
@@ -886,7 +886,7 @@
       "speaker_en": "",
       "jp": "「変に嫌うより、真似した方がいいかなって……\\nもっと素敵になって、ポイマン様のお役に立ちたい」",
       "jp_plain": "「変に嫌うより、真似した方がいいかなって……もっと素敵になって、ポイマン様のお役に立ちたい」",
-      "en": "",
+      "en": "\"I figured instead of resenting you, I'd be better off learning from you... I want to become more refined so I can be of real use to Lord Poiman.\"",
       "tags": []
     },
     {
@@ -898,7 +898,7 @@
       "speaker_en": "",
       "jp": "その眼差しは、一瞬、レイナの去った方に向いていた。",
       "jp_plain": "その眼差しは、一瞬、レイナの去った方に向いていた。",
-      "en": "",
+      "en": "For a fleeting second, her eyes drifted in the direction Reina had departed.",
       "tags": []
     },
     {
@@ -910,7 +910,7 @@
       "speaker_en": "",
       "jp": "ね、辛い時にも見栄を張る、そんな貴族の矜持、正しかったでしょう。\\nレイナ、あなたにはきっとわからない。",
       "jp_plain": "ね、辛い時にも見栄を張る、そんな貴族の矜持、正しかったでしょう。レイナ、あなたにはきっとわからない。",
-      "en": "",
+      "en": "See? Keeping up appearances even when it hurts—aristocratic pride wasn't wrong after all. You would never understand that, Reina.",
       "tags": []
     },
     {
@@ -922,7 +922,7 @@
       "speaker_en": "",
       "jp": "「なら、お招きにあずかりましょう」",
       "jp_plain": "「なら、お招きにあずかりましょう」",
-      "en": "",
+      "en": "\"In that case, I would be delighted to accept your invitation.\"",
       "tags": []
     },
     {
@@ -934,7 +934,7 @@
       "speaker_en": "",
       "jp": "ここでの暮らしに馴染んでいく私がいる。\\nメイドでありながら、別の心を抱えたまま……。",
       "jp_plain": "ここでの暮らしに馴染んでいく私がいる。メイドでありながら、別の心を抱えたまま……。",
-      "en": "",
+      "en": "Part of me was growing accustomed to life here—living as a maid while still keeping a separate heart within...",
       "tags": []
     },
     {
@@ -946,7 +946,7 @@
       "speaker_en": "",
       "jp": "いつものように掃除をしていく。\\n次々にシーツを剥がし、取り換え、家具の埃を丁寧に払う。",
       "jp_plain": "いつものように掃除をしていく。次々にシーツを剥がし、取り換え、家具の埃を丁寧に払う。",
-      "en": "",
+      "en": "I went about the cleaning just as usual: stripping the sheets one after another, replacing them, and carefully dusting the furniture.",
       "tags": []
     },
     {
@@ -958,7 +958,7 @@
       "speaker_en": "",
       "jp": "「無理しないでくださいね。\\nなにかあったら、なんでも私に相談してください」",
       "jp_plain": "「無理しないでくださいね。なにかあったら、なんでも私に相談してください」",
-      "en": "",
+      "en": "\"Please don't push yourself too hard. If anything happens, you can talk to me about anything at all.\"",
       "tags": []
     },
     {
@@ -970,7 +970,7 @@
       "speaker_en": "",
       "jp": "カレンはレイナの目がなくなってから、真剣な顔で私に言ってくれた。",
       "jp_plain": "カレンはレイナの目がなくなってから、真剣な顔で私に言ってくれた。",
-      "en": "",
+      "en": "Once we were out of Reina's sight, Karen spoke to me with an earnest expression.",
       "tags": []
     },
     {
@@ -982,7 +982,7 @@
       "speaker_en": "",
       "jp": "「同じメイド仲間じゃないですか。\\n困ったときは助け合っていきましょう」",
       "jp_plain": "「同じメイド仲間じゃないですか。困ったときは助け合っていきましょう」",
-      "en": "",
+      "en": "\"We're fellow maids, aren't we? We should help each other out when things get tough.\"",
       "tags": []
     },
     {
@@ -994,7 +994,7 @@
       "speaker_en": "",
       "jp": "カレンが心配しているのは、体調のことだけじゃない。",
       "jp_plain": "カレンが心配しているのは、体調のことだけじゃない。",
-      "en": "",
+      "en": "It wasn't just my health Karen was worried about.",
       "tags": []
     },
     {
@@ -1006,7 +1006,7 @@
       "speaker_en": "",
       "jp": "昨日の、ポイマンとの一件を目の当たりし、\\nなにか察したのだろう。",
       "jp_plain": "昨日の、ポイマンとの一件を目の当たりし、なにか察したのだろう。",
-      "en": "",
+      "en": "Having witnessed that incident with Poiman yesterday, she must have sensed something.",
       "tags": []
     },
     {
@@ -1018,7 +1018,7 @@
       "speaker_en": "",
       "jp": "カレンが気遣ってくれることは、素直にありがたかった。",
       "jp_plain": "カレンが気遣ってくれることは、素直にありがたかった。",
-      "en": "",
+      "en": "I was genuinely grateful for Karen's kindness.",
       "tags": []
     },
     {
@@ -1030,7 +1030,7 @@
       "speaker_en": "",
       "jp": "「……ありがとう。それじゃあ」",
       "jp_plain": "「……ありがとう。それじゃあ」",
-      "en": "",
+      "en": "\"...Thank you. Well then—\"",
       "tags": []
     },
     {
@@ -1042,7 +1042,7 @@
       "speaker_en": "",
       "jp": "口を開こうとした瞬間、昨夜のレイナの顔が遮った。",
       "jp_plain": "口を開こうとした瞬間、昨夜のレイナの顔が遮った。",
-      "en": "",
+      "en": "The very instant I tried to speak, the memory of Reina's face from last night cut across my mind.",
       "tags": []
     },
     {
@@ -1054,7 +1054,7 @@
       "speaker_en": "",
       "jp": "「%p-1;%fＭＳ ゴシック;――%p;%fuser;ここの掃除を早く終わらせましょ」",
       "jp_plain": "「――ここの掃除を早く終わらせましょ」",
-      "en": "",
+      "en": "\"—Let us finish cleaning up in here quickly.\"",
       "tags": [
         "%p-1;",
         "%fＭＳ ゴシック;",
@@ -1071,7 +1071,7 @@
       "speaker_en": "",
       "jp": "「……はい」",
       "jp_plain": "「……はい」",
-      "en": "",
+      "en": "\"...All right.\"",
       "tags": []
     },
     {
@@ -1083,7 +1083,7 @@
       "speaker_en": "",
       "jp": "それ以上、カレンは追及することはなかった。",
       "jp_plain": "それ以上、カレンは追及することはなかった。",
-      "en": "",
+      "en": "Karen didn't press any further.",
       "tags": []
     },
     {
@@ -1095,7 +1095,7 @@
       "speaker_en": "",
       "jp": "カレンは純粋に私を心配してくれてる。",
       "jp_plain": "カレンは純粋に私を心配してくれてる。",
-      "en": "",
+      "en": "Karen was worried about me out of pure, genuine goodwill.",
       "tags": []
     },
     {
@@ -1107,7 +1107,7 @@
       "speaker_en": "",
       "jp": "それは分かっているのに、どうして私は%p-1;%fＭＳ ゴシック;――%p;%fuser;。",
       "jp_plain": "それは分かっているのに、どうして私は――。",
-      "en": "",
+      "en": "I knew that—so why couldn't I—",
       "tags": [
         "%p-1;",
         "%fＭＳ ゴシック;",
@@ -1124,7 +1124,7 @@
       "speaker_en": "",
       "jp": "レイナに悪意を向けられたことで、\\nカレンの厚意を素直に受け取ることが出来ない。",
       "jp_plain": "レイナに悪意を向けられたことで、カレンの厚意を素直に受け取ることが出来ない。",
-      "en": "",
+      "en": "Stung by Reina's malice, I couldn't even bring myself to accept Karen's kindness openly.",
       "tags": []
     },
     {
@@ -1136,7 +1136,7 @@
       "speaker_en": "",
       "jp": "「（しっかりしないと）」",
       "jp_plain": "「（しっかりしないと）」",
-      "en": "",
+      "en": "(Pull yourself together.)",
       "tags": []
     },
     {
@@ -1148,7 +1148,7 @@
       "speaker_en": "",
       "jp": "レイナに切った啖呵ではないけれど、\\n落ち込んでいる姿を誰かに見せてはいけない。",
       "jp_plain": "レイナに切った啖呵ではないけれど、落ち込んでいる姿を誰かに見せてはいけない。",
-      "en": "",
+      "en": "Not out of defiance toward Reina, but because I must never show anyone a downcast face.",
       "tags": []
     },
     {
@@ -1160,7 +1160,7 @@
       "speaker_en": "",
       "jp": "それが貴族の矜持と私は思うから。",
       "jp_plain": "それが貴族の矜持と私は思うから。",
-      "en": "",
+      "en": "Because to me, that was what noble pride meant.",
       "tags": []
     },
     {
@@ -1172,7 +1172,7 @@
       "speaker_en": "",
       "jp": "例え、それが裏表がないカレンだとしても。\\nそうでなければ、この屋敷で生きていけない。",
       "jp_plain": "例え、それが裏表がないカレンだとしても。そうでなければ、この屋敷で生きていけない。",
-      "en": "",
+      "en": "Even in front of someone as guileless as Karen. Otherwise, I would never survive in this manor.",
       "tags": []
     },
     {
@@ -1184,7 +1184,7 @@
       "speaker_en": "",
       "jp": "「うーん、美人ですねこのニン……ニンフ？さん」",
       "jp_plain": "「うーん、美人ですねこのニン……ニンフ？さん」",
-      "en": "",
+      "en": "\"Mmm, she really is gorgeous, this Nym... Nymph lady.\"",
       "tags": []
     },
     {
@@ -1196,7 +1196,7 @@
       "speaker_en": "",
       "jp": "「ニンフェアと読むのよ。水の妖精のことね」",
       "jp_plain": "「ニンフェアと読むのよ。水の妖精のことね」",
-      "en": "",
+      "en": "\"It is pronounced 'Nymphaea.' It means a water spirit.\"",
       "tags": []
     },
     {
@@ -1208,7 +1208,7 @@
       "speaker_en": "",
       "jp": "「妖精さんですか。素敵。\\n……ん？　あ、あれ？」",
       "jp_plain": "「妖精さんですか。素敵。……ん？　あ、あれ？」",
-      "en": "",
+      "en": "\"A water spirit? How lovely. ...Hmm? W-Wait a second?\"",
       "tags": []
     },
     {
@@ -1220,7 +1220,7 @@
       "speaker_en": "",
       "jp": "「どうしたの、カレン？」",
       "jp_plain": "「どうしたの、カレン？」",
-      "en": "",
+      "en": "\"What is it, Karen?\"",
       "tags": []
     },
     {
@@ -1232,7 +1232,7 @@
       "speaker_en": "",
       "jp": "「いえ、この絵の女性……ニンフェアさん、\\nなんだか椿先輩に似ていますね」",
       "jp_plain": "「いえ、この絵の女性……ニンフェアさん、なんだか椿先輩に似ていますね」",
-      "en": "",
+      "en": "\"Well, the woman in this painting... Lady Nymphaea... she looks awfully like you, Miss Tsubaki.\"",
       "tags": []
     },
     {
@@ -1244,7 +1244,7 @@
       "speaker_en": "",
       "jp": "「そうかしら？」",
       "jp_plain": "「そうかしら？」",
-      "en": "",
+      "en": "\"Do you really think so?\"",
       "tags": []
     },
     {
@@ -1256,7 +1256,7 @@
       "speaker_en": "",
       "jp": "壁に飾られた、女性の肖像画。",
       "jp_plain": "壁に飾られた、女性の肖像画。",
-      "en": "",
+      "en": "Hanging upon the wall was the portrait of a woman.",
       "tags": []
     },
     {
@@ -1268,7 +1268,7 @@
       "speaker_en": "",
       "jp": "長い黒髪で白いドレスを着た美しい貴婦人が\\nたおやかに微笑んでいる。",
       "jp_plain": "長い黒髪で白いドレスを着た美しい貴婦人がたおやかに微笑んでいる。",
-      "en": "",
+      "en": "A lovely noblewoman with long black hair and a white gown smiled gracefully down from the canvas.",
       "tags": []
     },
     {
@@ -1280,7 +1280,7 @@
       "speaker_en": "",
       "jp": "この肖像の簡単な手入れをした記憶がある。\\nあの時はレイナも一緒で、同じことを言われた。",
       "jp_plain": "この肖像の簡単な手入れをした記憶がある。あの時はレイナも一緒で、同じことを言われた。",
-      "en": "",
+      "en": "I remembered tending to this portrait once before. Reina had been with me that time, and she had said the exact same thing.",
       "tags": []
     },
     {
@@ -1292,7 +1292,7 @@
       "speaker_en": "",
       "jp": "「カレンが言うほど似ていない、と思うけれど……」",
       "jp_plain": "「カレンが言うほど似ていない、と思うけれど……」",
-      "en": "",
+      "en": "\"I hardly think she resembles me as much as you say...\"",
       "tags": []
     },
     {
@@ -1304,7 +1304,7 @@
       "speaker_en": "",
       "jp": "返事をしたというより、素直な感想だった。",
       "jp_plain": "返事をしたというより、素直な感想だった。",
-      "en": "",
+      "en": "Less a polite deflection than my honest impression.",
       "tags": []
     },
     {
@@ -1316,7 +1316,7 @@
       "speaker_en": "",
       "jp": "「似てます。絶対似てます。\\n誰が見ても似てるって言いますよきっと」",
       "jp_plain": "「似てます。絶対似てます。誰が見ても似てるって言いますよきっと」",
-      "en": "",
+      "en": "\"She does! She definitely does! Anyone who looks at her would say the exact same thing!\"",
       "tags": []
     },
     {
@@ -1328,7 +1328,7 @@
       "speaker_en": "",
       "jp": "「レイナさんも……そういえば……」",
       "jp_plain": "「レイナさんも……そういえば……」",
-      "en": "",
+      "en": "\"Come to think of it... Miss Reina did...\"",
       "tags": []
     },
     {
@@ -1340,7 +1340,7 @@
       "speaker_en": "",
       "jp": "「でしょでしょ。\\nもしかして、先輩の親戚の方ですか？」",
       "jp_plain": "「でしょでしょ。もしかして、先輩の親戚の方ですか？」",
-      "en": "",
+      "en": "\"See? See? Could she maybe be a relative of yours, Miss Tsubaki?\"",
       "tags": []
     },
     {
@@ -1352,7 +1352,7 @@
       "speaker_en": "",
       "jp": "「いいえ。あいにく、心当たりはないわ」",
       "jp_plain": "「いいえ。あいにく、心当たりはないわ」",
-      "en": "",
+      "en": "\"No. Regrettably, I have no idea who she is.\"",
       "tags": []
     },
     {
@@ -1364,7 +1364,7 @@
       "speaker_en": "",
       "jp": "本当のことだから、正直に答えた。\\nジェーンさんは、先代の元フィアンセだと言っていたし。",
       "jp_plain": "本当のことだから、正直に答えた。ジェーンさんは、先代の元フィアンセだと言っていたし。",
-      "en": "",
+      "en": "It was the truth, so I answered honestly. Besides, Jane had told me she was the late lord's former fiancée.",
       "tags": []
     },
     {
@@ -1376,7 +1376,7 @@
       "speaker_en": "",
       "jp": "「そうですか。\\nあ、でも、そうですよね」",
       "jp_plain": "「そうですか。あ、でも、そうですよね」",
-      "en": "",
+      "en": "\"Oh, I see. Well, that makes sense, I suppose.\"",
       "tags": []
     },
     {
@@ -1388,7 +1388,7 @@
       "speaker_en": "",
       "jp": "「この女性のドレス、最近のドレスじゃないですし、\\nいつ頃のなんでしょうね」",
       "jp_plain": "「この女性のドレス、最近のドレスじゃないですし、いつ頃のなんでしょうね」",
-      "en": "",
+      "en": "\"Her dress doesn't look modern at all—I wonder what era it's from?\"",
       "tags": []
     },
     {
@@ -1400,7 +1400,7 @@
       "speaker_en": "",
       "jp": "「お母様の世代のものかしら……ううん、もっと古そう」",
       "jp_plain": "「お母様の世代のものかしら……ううん、もっと古そう」",
-      "en": "",
+      "en": "\"My mother's generation, perhaps... No, it looks even older than that.\"",
       "tags": []
     },
     {
@@ -1412,7 +1412,7 @@
       "speaker_en": "",
       "jp": "お母様の若い頃のドレスを見たことがある。その頃の膨らんだ袖やパニエとは形が違った。",
       "jp_plain": "お母様の若い頃のドレスを見たことがある。その頃の膨らんだ袖やパニエとは形が違った。",
-      "en": "",
+      "en": "I had seen gowns from Mother's youth; the silhouette was quite different from the puffed sleeves and panniers of her day.",
       "tags": []
     },
     {
@@ -1424,7 +1424,7 @@
       "speaker_en": "",
       "jp": "……おかしい。大旦那様という方のフィアンセなら、もう少し新しいデザインでもいいのでは。",
       "jp_plain": "……おかしい。大旦那様という方のフィアンセなら、もう少し新しいデザインでもいいのでは。",
-      "en": "",
+      "en": "...How odd. If she had been the previous master's fiancée, wouldn't the style be somewhat more recent?",
       "tags": []
     },
     {
@@ -1436,7 +1436,7 @@
       "speaker_en": "",
       "jp": "「おばあ様の世代が若い頃に着ていてもおかしくないわ」",
       "jp_plain": "「おばあ様の世代が若い頃に着ていてもおかしくないわ」",
-      "en": "",
+      "en": "\"It wouldn't look out of place if my grandmother had worn it in her youth.\"",
       "tags": []
     },
     {
@@ -1448,7 +1448,7 @@
       "speaker_en": "",
       "jp": "ドレスのデザインに較べて、肖像画から古さを感じない。\\nニスのくすみ具合から見るに、比較的最近のものだ。",
       "jp_plain": "ドレスのデザインに較べて、肖像画から古さを感じない。ニスのくすみ具合から見るに、比較的最近のものだ。",
-      "en": "",
+      "en": "Yet compared to the vintage cut of the dress, the painting itself did not look old. Judging by the faint sheen of the varnish, it had been painted relatively recently.",
       "tags": []
     },
     {
@@ -1460,7 +1460,7 @@
       "speaker_en": "",
       "jp": "古いデザインを、もっと後に生まれた人に着せて、\\n最近描いた……ように思える。\\n不自然な違和感が、胸の中で膨らんでいく。",
       "jp_plain": "古いデザインを、もっと後に生まれた人に着せて、最近描いた……ように思える。不自然な違和感が、胸の中で膨らんでいく。",
-      "en": "",
+      "en": "It looked as though someone born much later had been dressed in an older gown and painted recently... An eerie unease began to swell in my chest.",
       "tags": []
     },
     {
@@ -1472,7 +1472,7 @@
       "speaker_en": "",
       "jp": "「椿先輩？」",
       "jp_plain": "「椿先輩？」",
-      "en": "",
+      "en": "\"Miss Tsubaki?\"",
       "tags": []
     },
     {
@@ -1484,7 +1484,7 @@
       "speaker_en": "",
       "jp": "「……ねぇ、カレン。\\nそろそろ手を動かさないと、掃除、終わらないわよ？」",
       "jp_plain": "「……ねぇ、カレン。そろそろ手を動かさないと、掃除、終わらないわよ？」",
-      "en": "",
+      "en": "\"...Come now, Karen. If we don't get our hands moving, we'll never finish the cleaning.\"",
       "tags": []
     },
     {
@@ -1496,7 +1496,7 @@
       "speaker_en": "",
       "jp": "「は、はい！　そうでした！！　すぐに始めます」",
       "jp_plain": "「は、はい！　そうでした！！　すぐに始めます」",
-      "en": "",
+      "en": "\"Y-Yes! You're right!! I'll get right back to it!\"",
       "tags": []
     },
     {
@@ -1508,7 +1508,7 @@
       "speaker_en": "",
       "jp": "叱られると思ったのか、\\nカレンはすぐさま、掃除を再開する。",
       "jp_plain": "叱られると思ったのか、カレンはすぐさま、掃除を再開する。",
-      "en": "",
+      "en": "Thinking she was about to be scolded, Karen hurriedly resumed her chores.",
       "tags": []
     },
     {
@@ -1520,7 +1520,7 @@
       "speaker_en": "",
       "jp": "カレンに続くように、私も手を動かす。",
       "jp_plain": "カレンに続くように、私も手を動かす。",
-      "en": "",
+      "en": "Following her lead, I set my own hands back to work.",
       "tags": []
     },
     {
@@ -1532,7 +1532,7 @@
       "speaker_en": "",
       "jp": "%p-1;%fＭＳ ゴシック;――%p;%fuser;が、それでも違和感は消えるどころか、\\nこの絵に意識が向いてしまう。",
       "jp_plain": "――が、それでも違和感は消えるどころか、この絵に意識が向いてしまう。",
-      "en": "",
+      "en": "—Yet far from fading, that nagging unease kept pulling my attention back to the painting.",
       "tags": [
         "%p-1;",
         "%fＭＳ ゴシック;",
@@ -1549,7 +1549,7 @@
       "speaker_en": "",
       "jp": "これまで何度もこの寝室に入った。",
       "jp_plain": "これまで何度もこの寝室に入った。",
-      "en": "",
+      "en": "I had entered this bedchamber countless times before.",
       "tags": []
     },
     {
@@ -1561,7 +1561,7 @@
       "speaker_en": "",
       "jp": "けれど、この部屋に入るということは、\\n私にとって、メイドとして教育されるということだ。",
       "jp_plain": "けれど、この部屋に入るということは、私にとって、メイドとして教育されるということだ。",
-      "en": "",
+      "en": "Yet to me, stepping inside this room had always meant one thing: being 'educated' as a maid.",
       "tags": []
     },
     {
@@ -1573,7 +1573,7 @@
       "speaker_en": "",
       "jp": "拒否権など最初からない。\\nただ、事が終えるまで耐え、屈辱的な時間をやり過ごす。",
       "jp_plain": "拒否権など最初からない。ただ、事が終えるまで耐え、屈辱的な時間をやり過ごす。",
-      "en": "",
+      "en": "I had no right to refuse—only to endure until it was over and wait out the humiliation.",
       "tags": []
     },
     {
@@ -1585,7 +1585,7 @@
       "speaker_en": "",
       "jp": "私にとってこの部屋は、耐えがたい苦痛の場所だ。\\nだからこそ、部屋の掃除をするときは全ての感情を殺し作業に徹していた。",
       "jp_plain": "私にとってこの部屋は、耐えがたい苦痛の場所だ。だからこそ、部屋の掃除をするときは全ての感情を殺し作業に徹していた。",
-      "en": "",
+      "en": "To me, this chamber was a place of unbearable torment. That was precisely why, whenever I cleaned it, I shut off every emotion and lost myself in the work.",
       "tags": []
     },
     {
@@ -1597,7 +1597,7 @@
       "speaker_en": "",
       "jp": "丁重には扱いつつも、事務的に仕事を進め、\\n部屋を後にする。",
       "jp_plain": "丁重には扱いつつも、事務的に仕事を進め、部屋を後にする。",
-      "en": "",
+      "en": "Treating everything with proper care, I moved through the chores mechanically and left as soon as I could.",
       "tags": []
     },
     {
@@ -1609,7 +1609,7 @@
       "speaker_en": "",
       "jp": "そのせいで、今に至るまで、\\nこの絵を見ても、なにも気づくことはなかった。",
       "jp_plain": "そのせいで、今に至るまで、この絵を見ても、なにも気づくことはなかった。",
-      "en": "",
+      "en": "Because of that, until this very moment, I had never truly noticed anything when looking at this painting.",
       "tags": []
     },
     {
@@ -1621,7 +1621,7 @@
       "speaker_en": "",
       "jp": "なにより、ポイマンの嗜好であれ家系であれ、記憶も理解もしたくなくて、心から排除していたのだ。",
       "jp_plain": "なにより、ポイマンの嗜好であれ家系であれ、記憶も理解もしたくなくて、心から排除していたのだ。",
-      "en": "",
+      "en": "Above all, whether it concerned Poiman's tastes or his lineage, I had wanted neither to remember nor understand it, shutting it completely out of my mind.",
       "tags": []
     },
     {
@@ -1633,7 +1633,7 @@
       "speaker_en": "",
       "jp": "「（だけど、この絵だけは、無視することが出来ない。\\n時々、見られているような気分さえして……）」",
       "jp_plain": "「（だけど、この絵だけは、無視することが出来ない。時々、見られているような気分さえして……）」",
-      "en": "",
+      "en": "(Yet this one painting, I simply cannot ignore. At times, I even feel as though it's watching me...)",
       "tags": []
     },
     {
@@ -1645,7 +1645,7 @@
       "speaker_en": "",
       "jp": "『あの絵画の掃除は慎重に大事に扱いなさい』",
       "jp_plain": "『あの絵画の掃除は慎重に大事に扱いなさい』",
-      "en": "",
+      "en": "\"Take special care and handle that painting delicately when you clean it.\"",
       "tags": []
     },
     {
@@ -1657,7 +1657,7 @@
       "speaker_en": "",
       "jp": "そういえば、この屋敷に来た頃、\\nレイナに仕事の説明で、あの絵の扱い方の注意を受けた。",
       "jp_plain": "そういえば、この屋敷に来た頃、レイナに仕事の説明で、あの絵の扱い方の注意を受けた。",
-      "en": "",
+      "en": "Come to think of it, when I first arrived at this manor and Reina walked me through my duties, she had specifically cautioned me about how to care for that portrait.",
       "tags": []
     },
     {
@@ -1669,7 +1669,7 @@
       "speaker_en": "",
       "jp": "まだ新しい絵画なら、骨董扱いするような価値はない。",
       "jp_plain": "まだ新しい絵画なら、骨董扱いするような価値はない。",
-      "en": "",
+      "en": "If the canvas was still relatively new, it wouldn't hold antique value.",
       "tags": []
     },
     {
@@ -1681,7 +1681,7 @@
       "speaker_en": "",
       "jp": "確かにこの人は私に似ているけど、\\n瓜二つというわけではない。\\n名人の手になる精細さのおかげでそれがわかる。",
       "jp_plain": "確かにこの人は私に似ているけど、瓜二つというわけではない。名人の手になる精細さのおかげでそれがわかる。",
-      "en": "",
+      "en": "Admittedly, this woman resembled me, though she was not my exact double. The exquisite precision of a master painter's brushwork made that clear.",
       "tags": []
     },
     {
@@ -1693,7 +1693,7 @@
       "speaker_en": "",
       "jp": "「（違う、私じゃない。細かく違う。\\n目元も鼻筋も同じじゃない。\\nけれど似ている……私に……）」",
       "jp_plain": "「（違う、私じゃない。細かく違う。目元も鼻筋も同じじゃない。けれど似ている……私に……）」",
-      "en": "",
+      "en": "(No, it isn't me. The details are different—neither the shape of the eyes nor the bridge of the nose is quite the same. And yet she resembles... me...)",
       "tags": []
     },
     {
@@ -1705,7 +1705,7 @@
       "speaker_en": "",
       "jp": "視線をカレンに向けた。ふわふわ髪に彩られた可愛い顔と『ニンフェア』を見比べた。",
       "jp_plain": "視線をカレンに向けた。ふわふわ髪に彩られた可愛い顔と『ニンフェア』を見比べた。",
-      "en": "",
+      "en": "I glanced over at Karen, comparing her pretty face framed by fluffy curls to 'Nymphaea.'",
       "tags": []
     },
     {
@@ -1717,7 +1717,7 @@
       "speaker_en": "",
       "jp": "ふわふわの髪。つぶらな瞳。小さな愛らしい鼻。\\nどこも『ニンフェア』には似ていなかった。",
       "jp_plain": "ふわふわの髪。つぶらな瞳。小さな愛らしい鼻。どこも『ニンフェア』には似ていなかった。",
-      "en": "",
+      "en": "Fluffy hair. Round, bright eyes. A tiny, charming nose. Nothing about her resembled 'Nymphaea' at all.",
       "tags": []
     },
     {
@@ -1729,7 +1729,7 @@
       "speaker_en": "",
       "jp": "「（美人はみんな似ているなんて嘘。\\nこれは、アンナにもレイナにもカレンにも似ていない。\\nこの邸では……私にしか似ていない）」",
       "jp_plain": "「（美人はみんな似ているなんて嘘。これは、アンナにもレイナにもカレンにも似ていない。この邸では……私にしか似ていない）」",
-      "en": "",
+      "en": "(That saying about all beauties looking alike is a lie. She looks nothing like Anna, Reina, or Karen. In this entire manor... she resembles only me.)",
       "tags": []
     },
     {
@@ -1741,7 +1741,7 @@
       "speaker_en": "",
       "jp": "%p-1;%fＭＳ ゴシック;――%p;%fuser;私は女学院に通っていて知らなかったが、\\n瑠璃川の家計は以前から逼迫していた。",
       "jp_plain": "――私は女学院に通っていて知らなかったが、瑠璃川の家計は以前から逼迫していた。",
-      "en": "",
+      "en": "—While I was away at the girls' academy, I hadn't known, yet House Rurikawa's finances had long been strained to the breaking point.",
       "tags": [
         "%p-1;",
         "%fＭＳ ゴシック;",
@@ -1758,7 +1758,7 @@
       "speaker_en": "",
       "jp": "肖像画を描く余裕はなかったし、あったとしても、\\nこんな一流画家には頼めない。",
       "jp_plain": "肖像画を描く余裕はなかったし、あったとしても、こんな一流画家には頼めない。",
-      "en": "",
+      "en": "There had been no money to spare for portraits—and even if there had been, never for an artist of this caliber.",
       "tags": []
     },
     {
@@ -1770,7 +1770,7 @@
       "speaker_en": "",
       "jp": "本当にこの人は誰なの？",
       "jp_plain": "本当にこの人は誰なの？",
-      "en": "",
+      "en": "Who on earth was this woman?",
       "tags": []
     },
     {
@@ -1782,7 +1782,7 @@
       "speaker_en": "",
       "jp": "額縁の埃を払っていると、\\n絵の隅に書かれた数字、絵画が描かれた年が目に入った。",
       "jp_plain": "額縁の埃を払っていると、絵の隅に書かれた数字、絵画が描かれた年が目に入った。",
-      "en": "",
+      "en": "As I dusted the frame, numbers tucked in the corner of the canvas—the year it was painted—caught my eye.",
       "tags": []
     },
     {
@@ -1794,7 +1794,7 @@
       "speaker_en": "",
       "jp": "１０年ほど前。\\nそんな時期に、とうの昔に亡くなったフィアンセが描かれる訳がない。",
       "jp_plain": "１０年ほど前。そんな時期に、とうの昔に亡くなったフィアンセが描かれる訳がない。",
-      "en": "",
+      "en": "Roughly ten years ago. There was no way a fiancée who had died long ago would be painted at that date.",
       "tags": []
     },
     {
@@ -1806,7 +1806,7 @@
       "speaker_en": "",
       "jp": "ジェーンさんの意味の分からない嘘を認識した途端%p-1;%fＭＳ ゴシック;――\\n%p;%fuser;その女性が誰かと、はっきりと理解した。",
       "jp_plain": "ジェーンさんの意味の分からない嘘を認識した途端――その女性が誰かと、はっきりと理解した。",
-      "en": "",
+      "en": "The instant I recognized Jane's inexplicable lie—\\nI understood with piercing clarity who the woman was.",
       "tags": [
         "%p-1;",
         "%fＭＳ ゴシック;",
@@ -1823,7 +1823,7 @@
       "speaker_en": "",
       "jp": "「（……おばあ……様）」",
       "jp_plain": "「（……おばあ……様）」",
-      "en": "",
+      "en": "(...Grand... mother.)",
       "tags": []
     },
     {
@@ -1835,7 +1835,7 @@
       "speaker_en": "",
       "jp": "声をあげそうになるが、必死で手で押さえる。",
       "jp_plain": "声をあげそうになるが、必死で手で押さえる。",
-      "en": "",
+      "en": "A gasp nearly escaped my throat; I clapped a hand over my mouth to stifle it.",
       "tags": []
     },
     {
@@ -1847,7 +1847,7 @@
       "speaker_en": "",
       "jp": "絵画が書かれた年は、おばあ様が亡くなったのと同じ年だ。\\n私がまだ幼い頃。",
       "jp_plain": "絵画が書かれた年は、おばあ様が亡くなったのと同じ年だ。私がまだ幼い頃。",
-      "en": "",
+      "en": "The year painted in that corner was the exact year Grandmother had passed away—when I was still a small child.",
       "tags": []
     },
     {
@@ -1859,7 +1859,7 @@
       "speaker_en": "",
       "jp": "「（……ニンフェア。水の精、もう一つの意味は水蓮）」",
       "jp_plain": "「（……ニンフェア。水の精、もう一つの意味は水蓮）」",
-      "en": "",
+      "en": "(...Nymphaea. A water spirit—and its other meaning is water lily.)",
       "tags": []
     },
     {
@@ -1871,7 +1871,7 @@
       "speaker_en": "",
       "jp": "私の名は椿。\\n百合、菊、牡丹、桜、蘭、菫、梅、桃……\\n瑠璃川には花の名がついた女が多くいた。",
       "jp_plain": "私の名は椿。百合、菊、牡丹、桜、蘭、菫、梅、桃……瑠璃川には花の名がついた女が多くいた。",
-      "en": "",
+      "en": "My own name was Tsubaki—camellia. Lily, chrysanthemum, peony, cherry blossom, orchid, violet, plum, peach... So many women of House Rurikawa bore the names of flowers.",
       "tags": []
     },
     {
@@ -1883,7 +1883,7 @@
       "speaker_en": "",
       "jp": "「（おばあ様の名は……水蓮）」",
       "jp_plain": "「（おばあ様の名は……水蓮）」",
-      "en": "",
+      "en": "(Grandmother's name was... Suiren—Water Lily.)",
       "tags": []
     },
     {
@@ -1895,7 +1895,7 @@
       "speaker_en": "",
       "jp": "この絵は、おばあ様だった。\\n私が幼い頃亡くなった、その瞬間まで美しかった人。",
       "jp_plain": "この絵は、おばあ様だった。私が幼い頃亡くなった、その瞬間まで美しかった人。",
-      "en": "",
+      "en": "This painting was Grandmother—the woman who had remained breathtakingly beautiful right up to the moment she died when I was young.",
       "tags": []
     },
     {
@@ -1907,7 +1907,7 @@
       "speaker_en": "",
       "jp": "「（おばあ様やお父様が画家に描かせた絵なら分かる。\\nそれは、瑠璃川家が所有していたものだから）」",
       "jp_plain": "「（おばあ様やお父様が画家に描かせた絵なら分かる。それは、瑠璃川家が所有していたものだから）」",
-      "en": "",
+      "en": "(If Grandmother or Father had commissioned a painter, that would make sense—it would have belonged to House Rurikawa.)",
       "tags": []
     },
     {
@@ -1919,7 +1919,7 @@
       "speaker_en": "",
       "jp": "「（だけど、この絵は。\\nどうして？　何故ここにあるの？）」",
       "jp_plain": "「（だけど、この絵は。どうして？　何故ここにあるの？）」",
-      "en": "",
+      "en": "(Then this painting... Why? Why on earth is it hanging here?)",
       "tags": []
     },
     {
@@ -1931,7 +1931,7 @@
       "speaker_en": "",
       "jp": "ずっと、不思議だった。\\nどうして、ポイマンが私の家を潰したのか。",
       "jp_plain": "ずっと、不思議だった。どうして、ポイマンが私の家を潰したのか。",
-      "en": "",
+      "en": "I had always wondered why Poiman had gone out of his way to destroy my house.",
       "tags": []
     },
     {
@@ -1943,7 +1943,7 @@
       "speaker_en": "",
       "jp": "よくある貴族の政治闘争。利権。継承権問題。\\nごく些細なことから始まる恨み。\\n私の家が目障りだったというのでも、理解できた。",
       "jp_plain": "よくある貴族の政治闘争。利権。継承権問題。ごく些細なことから始まる恨み。私の家が目障りだったというのでも、理解できた。",
-      "en": "",
+      "en": "Ordinary aristocratic power struggles. Vested interests. Inheritance disputes. Grudges born of the pettiest slights. Even if our house had merely been an eyesore to him, I could have understood that.",
       "tags": []
     },
     {
@@ -1955,7 +1955,7 @@
       "speaker_en": "",
       "jp": "「（お父様は、再び一族を繁栄させることより、\\n領民と私たち家族を守ることをなにより優先していた）」",
       "jp_plain": "「（お父様は、再び一族を繁栄させることより、領民と私たち家族を守ることをなにより優先していた）」",
-      "en": "",
+      "en": "(Father always put protecting our people and our family above restoring the clan's former glory.)",
       "tags": []
     },
     {
@@ -1967,7 +1967,7 @@
       "speaker_en": "",
       "jp": "小さくすり減っていくばかりだった瑠璃川の財。\\nそれでもお父さまは領民に尽くした。\\n力が及ばずとも、少しでも幸せにと。",
       "jp_plain": "小さくすり減っていくばかりだった瑠璃川の財。それでもお父さまは領民に尽くした。力が及ばずとも、少しでも幸せにと。",
-      "en": "",
+      "en": "Even as House Rurikawa's fortune dwindled steadily away, Father devoted himself to his subjects, striving to bring them whatever modest happiness he could.",
       "tags": []
     },
     {
@@ -1979,7 +1979,7 @@
       "speaker_en": "",
       "jp": "「（そんなお父様の願いを、ポイマンは踏みにじり、\\n逃げることすら出来ないほど追い詰めた）」",
       "jp_plain": "「（そんなお父様の願いを、ポイマンは踏みにじり、逃げることすら出来ないほど追い詰めた）」",
-      "en": "",
+      "en": "(And Poiman trampled all over Father's wishes, cornering us until there was nowhere left to run.)",
       "tags": []
     },
     {
@@ -1991,7 +1991,7 @@
       "speaker_en": "",
       "jp": "「（奪える利権も財もろくにない我が家を。\\n潰す価値もないのに……\\nずっと、そう思っていたけど、もしかして……）",
       "jp_plain": "「（奪える利権も財もろくにない我が家を。潰す価値もないのに……ずっと、そう思っていたけど、もしかして……）",
-      "en": "",
+      "en": "(Our family had scarcely any wealth or concessions left worth seizing. We weren't even worth ruining... That's what I always thought, yet could it be...)",
       "tags": []
     },
     {
@@ -2003,7 +2003,7 @@
       "speaker_en": "",
       "jp": "私の身体に施された『教育』が私の肌を粟立たせる。\\n私をこんな風にしたのは……理由があったの？",
       "jp_plain": "私の身体に施された『教育』が私の肌を粟立たせる。私をこんな風にしたのは……理由があったの？",
-      "en": "",
+      "en": "The memory of the 'education' carved into my flesh sent goosebumps prickling over my skin. Was there a hidden reason he had reduced me to this?",
       "tags": []
     },
     {
@@ -2015,7 +2015,7 @@
       "speaker_en": "",
       "jp": "それは、恨み？　憎しみ？\\nそれとも別の何かがあるの？",
       "jp_plain": "それは、恨み？　憎しみ？それとも別の何かがあるの？",
-      "en": "",
+      "en": "Was it a grudge? Hatred? Or something else entirely?",
       "tags": []
     },
     {
@@ -2027,7 +2027,7 @@
       "speaker_en": "",
       "jp": "混乱する。頭の中がまとまらない。",
       "jp_plain": "混乱する。頭の中がまとまらない。",
-      "en": "",
+      "en": "My mind spun in confusion; I couldn't piece my thoughts together.",
       "tags": []
     },
     {
@@ -2039,7 +2039,7 @@
       "speaker_en": "",
       "jp": "「（私の両親、違う。私の家に……ポイマンに、\\nおばあ様、一体何があったの……？）」",
       "jp_plain": "「（私の両親、違う。私の家に……ポイマンに、おばあ様、一体何があったの……？）」",
-      "en": "",
+      "en": "(My parents—no, my family... Poiman... Grandmother, what on earth happened between you...?)",
       "tags": []
     },
     {
@@ -2051,7 +2051,7 @@
       "speaker_en": "",
       "jp": "豪華な額縁の中で、ニンフェアと名づけられた人は\\n何も語らず、ただ溶けるような微笑を浮かべていた。",
       "jp_plain": "豪華な額縁の中で、ニンフェアと名づけられた人は何も語らず、ただ溶けるような微笑を浮かべていた。",
-      "en": "",
+      "en": "Inside her gilded frame, the woman titled Nymphaea said nothing, offering only a soft, melting smile.",
       "tags": []
     },
     {
@@ -2063,7 +2063,7 @@
       "speaker_en": "",
       "jp": "「（教えて……おばあ様……）」",
       "jp_plain": "「（教えて……おばあ様……）」",
-      "en": "",
+      "en": "(Tell me... Grandmother...)",
       "tags": []
     },
     {
@@ -2075,7 +2075,7 @@
       "speaker_en": "",
       "jp": "ポイマンの私に執着する意味。\\nレイナが私に見せた悪意と哀しみ。",
       "jp_plain": "ポイマンの私に執着する意味。レイナが私に見せた悪意と哀しみ。",
-      "en": "",
+      "en": "The meaning behind Poiman's obsession with me. The malice and sorrow Reina had shown me.",
       "tags": []
     },
     {
@@ -2087,7 +2087,7 @@
       "speaker_en": "",
       "jp": "ジェーンさんさえ、訳のわからない嘘を。\\n大旦那様の元フィアンセなんかじゃなかった。",
       "jp_plain": "ジェーンさんさえ、訳のわからない嘘を。大旦那様の元フィアンセなんかじゃなかった。",
-      "en": "",
+      "en": "Even Jane had told me a baffling lie. She had never been the late lord's former fiancée.",
       "tags": []
     },
     {
@@ -2099,7 +2099,7 @@
       "speaker_en": "",
       "jp": "何なの。私の周りに纏わりつく執着がある。\\n糸みたいに私をがんじがらめにして、息もできない。",
       "jp_plain": "何なの。私の周りに纏わりつく執着がある。糸みたいに私をがんじがらめにして、息もできない。",
-      "en": "",
+      "en": "What was going on? Some dark obsession clung tightly all around me, binding me fast like spider silk until I could scarcely breathe.",
       "tags": []
     },
     {
@@ -2111,7 +2111,7 @@
       "speaker_en": "",
       "jp": "身に覚えのない、瑠璃川家に対する深い因縁%p-1;%fＭＳ ゴシック;――\\n%p;%fuser;動悸がする。心臓から押し出された青い血が、\\n震える身体へと流れ出して、冷たい汗を作る……",
       "jp_plain": "身に覚えのない、瑠璃川家に対する深い因縁――動悸がする。心臓から押し出された青い血が、震える身体へと流れ出して、冷たい汗を作る……",
-      "en": "",
+      "en": "A deep, tangled fate binding House Rurikawa that I knew nothing about—\\nMy heart began to pound. The noble blood pumped from my chest seemed to turn ice-cold as it rushed through my trembling limbs, breaking out in a cold sweat...",
       "tags": [
         "%p-1;",
         "%fＭＳ ゴシック;",
@@ -2128,7 +2128,7 @@
       "speaker_en": "",
       "jp": "「椿先輩～、こっちは終わりまし……」",
       "jp_plain": "「椿先輩～、こっちは終わりまし……」",
-      "en": "",
+      "en": "\"Miss Tsubakiii, I've finished over here—\"",
       "tags": []
     },
     {
@@ -2140,7 +2140,7 @@
       "speaker_en": "",
       "jp": "どうしよう……眩暈がする……",
       "jp_plain": "どうしよう……眩暈がする……",
-      "en": "",
+      "en": "What was I to do... I felt dizzy...",
       "tags": []
     },
     {
@@ -2152,7 +2152,7 @@
       "speaker_en": "",
       "jp": "「椿先輩！？」",
       "jp_plain": "「椿先輩！？」",
-      "en": "",
+      "en": "\"Miss Tsubaki?!\"",
       "tags": []
     },
     {
@@ -2164,7 +2164,7 @@
       "speaker_en": "",
       "jp": "カレンの悲鳴みたいな大声で、正気に戻る。",
       "jp_plain": "カレンの悲鳴みたいな大声で、正気に戻る。",
-      "en": "",
+      "en": "Karen's shrill cry snapped me back to my senses.",
       "tags": []
     },
     {
@@ -2176,7 +2176,7 @@
       "speaker_en": "",
       "jp": "「なんて顔してるんですか？」",
       "jp_plain": "「なんて顔してるんですか？」",
-      "en": "",
+      "en": "\"Look how pale you are! What's wrong?\"",
       "tags": []
     },
     {
@@ -2188,7 +2188,7 @@
       "speaker_en": "",
       "jp": "「っ……、なんでもないわ」",
       "jp_plain": "「っ……、なんでもないわ」",
-      "en": "",
+      "en": "\"Ngh... it's nothing.\"",
       "tags": []
     },
     {
@@ -2200,7 +2200,7 @@
       "speaker_en": "",
       "jp": "「そんな青ざめた顔して、\\nなんでもないなんて、ありえません！」",
       "jp_plain": "「そんな青ざめた顔して、なんでもないなんて、ありえません！」",
-      "en": "",
+      "en": "\"You're white as a sheet—there's no way it's nothing!\"",
       "tags": []
     },
     {
@@ -2212,7 +2212,7 @@
       "speaker_en": "",
       "jp": "カレンはきょろきょろと部屋を見渡す。",
       "jp_plain": "カレンはきょろきょろと部屋を見渡す。",
-      "en": "",
+      "en": "Karen glanced briskly around the room.",
       "tags": []
     },
     {
@@ -2224,7 +2224,7 @@
       "speaker_en": "",
       "jp": "「うん、部屋は綺麗だし、大丈夫。\\n今日はもう部屋に戻りましょう」",
       "jp_plain": "「うん、部屋は綺麗だし、大丈夫。今日はもう部屋に戻りましょう」",
-      "en": "",
+      "en": "\"Look, the room is spotless already, we're fine. Let's head back to our room for now.\"",
       "tags": []
     },
     {
@@ -2236,7 +2236,7 @@
       "speaker_en": "",
       "jp": "「そうね……。そうするわ」",
       "jp_plain": "「そうね……。そうするわ」",
-      "en": "",
+      "en": "\"Yes... I suppose we should.\"",
       "tags": []
     },
     {
@@ -2248,7 +2248,7 @@
       "speaker_en": "",
       "jp": "カレンに腕を取られ導かれるまま、\\n私はポイマンの寝室を後にした。",
       "jp_plain": "カレンに腕を取られ導かれるまま、私はポイマンの寝室を後にした。",
-      "en": "",
+      "en": "With Karen taking my arm to guide me, I stepped out of Poiman's bedchamber.",
       "tags": []
     },
     {
@@ -2260,7 +2260,7 @@
       "speaker_en": "",
       "jp": "すぐにでも、この部屋から離れたかった。",
       "jp_plain": "すぐにでも、この部屋から離れたかった。",
-      "en": "",
+      "en": "I wanted to get away from that room as fast as I possibly could.",
       "tags": []
     },
     {
@@ -2272,7 +2272,7 @@
       "speaker_en": "",
       "jp": "「やぁ、二人共。仕事は順調かな？」",
       "jp_plain": "「やぁ、二人共。仕事は順調かな？」",
-      "en": "",
+      "en": "\"Ah, there you both are. Is the work coming along smoothly?\"",
       "tags": []
     },
     {
@@ -2284,7 +2284,7 @@
       "speaker_en": "",
       "jp": "「っ……」",
       "jp_plain": "「っ……」",
-      "en": "",
+      "en": "\"Ngh...\"",
       "tags": []
     },
     {
@@ -2296,7 +2296,7 @@
       "speaker_en": "",
       "jp": "まるで私が出て来るのを知っていたかのように、\\nいつの間にかポイマンが待ち構えていた。",
       "jp_plain": "まるで私が出て来るのを知っていたかのように、いつの間にかポイマンが待ち構えていた。",
-      "en": "",
+      "en": "As though he had known the exact moment I would step out, Poiman was already standing right there waiting.",
       "tags": []
     },
     {
@@ -2308,7 +2308,7 @@
       "speaker_en": "",
       "jp": "「その様子だと仕事は終わったようだね。\\nなら、瑠璃川君、私の用事を頼まれてくれないかな？」",
       "jp_plain": "「その様子だと仕事は終わったようだね。なら、瑠璃川君、私の用事を頼まれてくれないかな？」",
-      "en": "",
+      "en": "\"From the look of things, you've just finished. In that case, Miss Rurikawa, might I trouble you with an errand for me?\"",
       "tags": []
     },
     {
@@ -2320,7 +2320,7 @@
       "speaker_en": "",
       "jp": "逃がす気なんてない。\\n私に詰め寄る物柔らかな笑顔で、きっとお父様の誇りも打ち砕いたに違いない。",
       "jp_plain": "逃がす気なんてない。私に詰め寄る物柔らかな笑顔で、きっとお父様の誇りも打ち砕いたに違いない。",
-      "en": "",
+      "en": "He had no intention of letting me escape. That gentle, unruffled smile closing in on me must have been the very smile that shattered Father's pride.",
       "tags": []
     },
     {
@@ -2332,7 +2332,7 @@
       "speaker_en": "",
       "jp": "「……はい、かしこまりました」",
       "jp_plain": "「……はい、かしこまりました」",
-      "en": "",
+      "en": "\"...Yes, certainly, my lord.\"",
       "tags": []
     },
     {
@@ -2344,7 +2344,7 @@
       "speaker_en": "",
       "jp": "「あの、ポイマン様」",
       "jp_plain": "「あの、ポイマン様」",
-      "en": "",
+      "en": "\"Um, Lord Poiman—\"",
       "tags": []
     },
     {
@@ -2356,7 +2356,7 @@
       "speaker_en": "",
       "jp": "「どうしたんだね、カレン君？」",
       "jp_plain": "「どうしたんだね、カレン君？」",
-      "en": "",
+      "en": "\"What is it, Miss Karen?\"",
       "tags": []
     },
     {
@@ -2368,7 +2368,7 @@
       "speaker_en": "",
       "jp": "「すみません、椿先輩は今%p-1;%fＭＳ ゴシック;――%p;%fuser;」",
       "jp_plain": "「すみません、椿先輩は今――」",
-      "en": "",
+      "en": "\"Excuse me, my lord, Miss Tsubaki is currently—\"",
       "tags": [
         "%p-1;",
         "%fＭＳ ゴシック;",
@@ -2385,7 +2385,7 @@
       "speaker_en": "",
       "jp": "緊張に冷え切った指先でドアを掴んだ。",
       "jp_plain": "緊張に冷え切った指先でドアを掴んだ。",
-      "en": "",
+      "en": "My fingers, frozen stiff with tension, gripped the edge of the door.",
       "tags": []
     },
     {
@@ -2397,7 +2397,7 @@
       "speaker_en": "",
       "jp": "「ポイマン様、急ぎの用じゃないのですか？\\n早く参りましょう」",
       "jp_plain": "「ポイマン様、急ぎの用じゃないのですか？早く参りましょう」",
-      "en": "",
+      "en": "\"Lord Poiman, was your errand not urgent? Let us make haste.\"",
       "tags": []
     },
     {
@@ -2409,7 +2409,7 @@
       "speaker_en": "",
       "jp": "「ああ、その通りだ。\\n流石、瑠璃川君。察しがよくて助かるよ」",
       "jp_plain": "「ああ、その通りだ。流石、瑠璃川君。察しがよくて助かるよ」",
-      "en": "",
+      "en": "\"Ah, quite right. Trust you to be so perceptive, Miss Rurikawa. That's a great help.\"",
       "tags": []
     },
     {
@@ -2421,7 +2421,7 @@
       "speaker_en": "",
       "jp": "「カレン、先に部屋に戻っていて」",
       "jp_plain": "「カレン、先に部屋に戻っていて」",
-      "en": "",
+      "en": "\"Karen, go back to our room ahead of me.\"",
       "tags": []
     },
     {
@@ -2433,7 +2433,7 @@
       "speaker_en": "",
       "jp": "私はカレンに向き直り、レイナの言う『仮面』とやらで平常を装った。",
       "jp_plain": "私はカレンに向き直り、レイナの言う『仮面』とやらで平常を装った。",
-      "en": "",
+      "en": "Turning to Karen, I slipped on that 'mask' Reina spoke of, feigning perfect calm.",
       "tags": []
     },
     {
@@ -2445,7 +2445,7 @@
       "speaker_en": "",
       "jp": "「つ、椿先輩」",
       "jp_plain": "「つ、椿先輩」",
-      "en": "",
+      "en": "\"M-Miss Tsubaki...\"",
       "tags": []
     },
     {
@@ -2457,7 +2457,7 @@
       "speaker_en": "",
       "jp": "心配するカレンの声を振り切るように、\\n私はポイマンと共に部屋へと入った。",
       "jp_plain": "心配するカレンの声を振り切るように、私はポイマンと共に部屋へと入った。",
-      "en": "",
+      "en": "Brushing past Karen's worried voice, I stepped back into the room alongside Poiman.",
       "tags": []
     },
     {
@@ -2469,7 +2469,7 @@
       "speaker_en": "",
       "jp": "私が逃げれる場所なんてない。",
       "jp_plain": "私が逃げれる場所なんてない。",
-      "en": "",
+      "en": "There was nowhere left for me to run.",
       "tags": []
     },
     {
@@ -2481,7 +2481,7 @@
       "speaker_en": "",
       "jp": "それなら、私は%p-1;%fＭＳ ゴシック;――\\n%p;%fuser;お父様たちと同じように、誰かを守る道を選ぶ。",
       "jp_plain": "それなら、私は――お父様たちと同じように、誰かを守る道を選ぶ。",
-      "en": "",
+      "en": "If so, then I—\\njust like Father before me, I would choose the path of protecting someone else.",
       "tags": [
         "%p-1;",
         "%fＭＳ ゴシック;",
@@ -2498,7 +2498,7 @@
       "speaker_en": "",
       "jp": "部屋に入ると、\\nポイマンは私をベッドの前に立たせた。",
       "jp_plain": "部屋に入ると、ポイマンは私をベッドの前に立たせた。",
-      "en": "",
+      "en": "Once inside the chamber, Poiman had me stand before the bed.",
       "tags": []
     },
     {
@@ -2510,7 +2510,7 @@
       "speaker_en": "",
       "jp": "また、始まる。",
       "jp_plain": "また、始まる。",
-      "en": "",
+      "en": "It was beginning again.",
       "tags": []
     },
     {
@@ -2522,7 +2522,7 @@
       "speaker_en": "",
       "jp": "これから私に何が起きるかなんて%p-1;%fＭＳ ゴシック;――%p;%fuser;。\\n容易に想像が出来る。",
       "jp_plain": "これから私に何が起きるかなんて――。容易に想像が出来る。",
-      "en": "",
+      "en": "What was about to happen to me—\\nI could imagine it all too easily.",
       "tags": [
         "%p-1;",
         "%fＭＳ ゴシック;",
@@ -2539,7 +2539,7 @@
       "speaker_en": "",
       "jp": "「昨夜ぶりだね、瑠璃川君。どうだい調子は？」",
       "jp_plain": "「昨夜ぶりだね、瑠璃川君。どうだい調子は？」",
-      "en": "",
+      "en": "\"It's been since last night, Miss Rurikawa. How are you feeling today?\"",
       "tags": []
     },
     {
@@ -2551,7 +2551,7 @@
       "speaker_en": "",
       "jp": "顔色が悪い、なんて聞きもしない、気付かないのか。\\n気付いても主としての欲求を通す方が優先なのか。",
       "jp_plain": "顔色が悪い、なんて聞きもしない、気付かないのか。気付いても主としての欲求を通す方が優先なのか。",
-      "en": "",
+      "en": "He didn't even ask why I looked pale—did he not notice? Or did enforcing his masterly desires simply take precedence even if he did?",
       "tags": []
     },
     {
@@ -2563,7 +2563,7 @@
       "speaker_en": "",
       "jp": "「……普段どおりです」",
       "jp_plain": "「……普段どおりです」",
-      "en": "",
+      "en": "\"...Quite the same as usual, my lord.\"",
       "tags": []
     },
     {
@@ -2575,7 +2575,7 @@
       "speaker_en": "",
       "jp": "「結構。ではたくし上げなさい」",
       "jp_plain": "「結構。ではたくし上げなさい」",
-      "en": "",
+      "en": "\"Splendid. Then lift your skirt.\"",
       "tags": []
     },
     {
@@ -2587,7 +2587,7 @@
       "speaker_en": "",
       "jp": "「っ……はい」",
       "jp_plain": "「っ……はい」",
-      "en": "",
+      "en": "\"Ngh... yes, my lord.\"",
       "tags": []
     },
     {
@@ -2599,7 +2599,7 @@
       "speaker_en": "",
       "jp": "想像通りの展開。",
       "jp_plain": "想像通りの展開。",
-      "en": "",
+      "en": "Exactly as expected.",
       "tags": []
     },
     {
@@ -2611,7 +2611,7 @@
       "speaker_en": "",
       "jp": "いつもと同じように、\\n私は言われるがまま、スカートに手をかけた。",
       "jp_plain": "いつもと同じように、私は言われるがまま、スカートに手をかけた。",
-      "en": "",
+      "en": "Just as always, I obediently reached down and took hold of my skirt.",
       "tags": []
     },
     {
@@ -2623,7 +2623,7 @@
       "speaker_en": "",
       "jp": "「（嘘……）」",
       "jp_plain": "「（嘘……）」",
-      "en": "",
+      "en": "(No way...)",
       "tags": []
     },
     {
@@ -2635,7 +2635,7 @@
       "speaker_en": "",
       "jp": "スカートをたくしあげようとした途端、\\n私の下着の中が潤っていることに気づく。",
       "jp_plain": "スカートをたくしあげようとした途端、私の下着の中が潤っていることに気づく。",
-      "en": "",
+      "en": "The instant I began to gather up the fabric, I felt the unmistakable dampness inside my panties.",
       "tags": []
     },
     {
@@ -2647,7 +2647,7 @@
       "speaker_en": "",
       "jp": "それだけでない。",
       "jp_plain": "それだけでない。",
-      "en": "",
+      "en": "And not only that.",
       "tags": []
     },
     {
@@ -2659,7 +2659,7 @@
       "speaker_en": "",
       "jp": "私の秘所は、これから起きることを\\n期待するかのように熱がたまっていた。",
       "jp_plain": "私の秘所は、これから起きることを期待するかのように熱がたまっていた。",
-      "en": "",
+      "en": "My secret place was already pooled with heat, as if eagerly anticipating what was about to happen.",
       "tags": []
     },
     {
@@ -2671,7 +2671,7 @@
       "speaker_en": "",
       "jp": "「（なによ、これ……）」",
       "jp_plain": "「（なによ、これ……）」",
-      "en": "",
+      "en": "(What is this...?)",
       "tags": []
     },
     {
@@ -2683,7 +2683,7 @@
       "speaker_en": "",
       "jp": "「（これじゃ私が、ポイマンにされることを\\n望んでいるみたいじゃない）」",
       "jp_plain": "「（これじゃ私が、ポイマンにされることを望んでいるみたいじゃない）」",
-      "en": "",
+      "en": "(Like this, it's as if I actually want Poiman to do these things to me!)",
       "tags": []
     },
     {
@@ -2695,7 +2695,7 @@
       "speaker_en": "",
       "jp": "「おや？　どうかしました？」",
       "jp_plain": "「おや？　どうかしました？」",
-      "en": "",
+      "en": "\"Oh? Is something the matter?\"",
       "tags": []
     },
     {
@@ -2707,7 +2707,7 @@
       "speaker_en": "",
       "jp": "ポイマンの視線が私の下半身にまとわりつく。",
       "jp_plain": "ポイマンの視線が私の下半身にまとわりつく。",
-      "en": "",
+      "en": "Poiman's gaze clung shamelessly to my lower half.",
       "tags": []
     },
     {
@@ -2719,7 +2719,7 @@
       "speaker_en": "",
       "jp": "「……いえ……別に……っ」",
       "jp_plain": "「……いえ……別に……っ」",
-      "en": "",
+      "en": "\"...No... nothing at all...!\"",
       "tags": []
     },
     {
@@ -2731,7 +2731,7 @@
       "speaker_en": "",
       "jp": "平常心を装い、すぐさま、\\nスカートをたくし上げようとするが、手は動かない。",
       "jp_plain": "平常心を装い、すぐさま、スカートをたくし上げようとするが、手は動かない。",
-      "en": "",
+      "en": "Feigning composure, I tried to lift my skirt at once, yet my hands refused to budge.",
       "tags": []
     },
     {
@@ -2743,7 +2743,7 @@
       "speaker_en": "",
       "jp": "落ち着いて。これは私のせいじゃない。",
       "jp_plain": "落ち着いて。これは私のせいじゃない。",
-      "en": "",
+      "en": "Calm down. This wasn't my fault.",
       "tags": []
     },
     {
@@ -2755,7 +2755,7 @@
       "speaker_en": "",
       "jp": "昨日から立て続けて、\\n教育されるせいで、体がおかしくなっているだけだ。",
       "jp_plain": "昨日から立て続けて、教育されるせいで、体がおかしくなっているだけだ。",
-      "en": "",
+      "en": "It was only because he had subjected me to his 'education' day after day since yesterday—my body had simply gone haywire.",
       "tags": []
     },
     {
@@ -2767,7 +2767,7 @@
       "speaker_en": "",
       "jp": "だけど、こんな風に下着を濡らすなんて、\\nまるで私が教育されることを望んでいるみたいじゃない。",
       "jp_plain": "だけど、こんな風に下着を濡らすなんて、まるで私が教育されることを望んでいるみたいじゃない。",
-      "en": "",
+      "en": "Even so, soaking my underwear like this made it look as though I were longing to be 'educated.'",
       "tags": []
     },
     {
@@ -2779,7 +2779,7 @@
       "speaker_en": "",
       "jp": "「（違う）」",
       "jp_plain": "「（違う）」",
-      "en": "",
+      "en": "(No.)",
       "tags": []
     },
     {
@@ -2791,7 +2791,7 @@
       "speaker_en": "",
       "jp": "「（違う違う違う違う違う）」",
       "jp_plain": "「（違う違う違う違う違う）」",
-      "en": "",
+      "en": "(No, no, no, no, NO!)",
       "tags": []
     },
     {
@@ -2803,7 +2803,7 @@
       "speaker_en": "",
       "jp": "私は、瑠璃川椿は、",
       "jp_plain": "私は、瑠璃川椿は、",
-      "en": "",
+      "en": "I—Tsubaki Rurikawa—",
       "tags": []
     },
     {
@@ -2815,7 +2815,7 @@
       "speaker_en": "",
       "jp": "こんな卑劣な[男,3]ポイマンの\\nメイド教育なんかに、屈するはずない！",
       "jp_plain": "こんな卑劣な男のメイド教育なんかに、屈するはずない！",
-      "en": "",
+      "en": "would never yield to the maid education of a despicable man like Poiman!",
       "tags": []
     },
     {
@@ -2827,7 +2827,7 @@
       "speaker_en": "",
       "jp": "「ほらっ、早くなさい」",
       "jp_plain": "「ほらっ、早くなさい」",
-      "en": "",
+      "en": "\"Come now, hurry along.\"",
       "tags": []
     },
     {
@@ -2839,7 +2839,7 @@
       "speaker_en": "",
       "jp": "手を止めた私を咎めるように、ポイマンの手が\\n私の下着を撫でた。",
       "jp_plain": "手を止めた私を咎めるように、ポイマンの手が私の下着を撫でた。",
-      "en": "",
+      "en": "As if chiding me for freezing, Poiman's hand reached out and stroked right across my panties.",
       "tags": []
     },
     {
@@ -2851,7 +2851,7 @@
       "speaker_en": "",
       "jp": "「……っっ」",
       "jp_plain": "「……っっ」",
-      "en": "",
+      "en": "\"...Ngh!\"",
       "tags": []
     },
     {
@@ -2863,7 +2863,7 @@
       "speaker_en": "",
       "jp": "硬い指が下着越しに秘所を撫でると、\\n甘い衝動が腰全体に広がっていく。\\n下着越しから、秘肉はポイマンの指を咥えようとする。",
       "jp_plain": "硬い指が下着越しに秘所を撫でると、甘い衝動が腰全体に広がっていく。下着越しから、秘肉はポイマンの指を咥えようとする。",
-      "en": "",
+      "en": "The moment his firm fingers rubbed over my secret folds through the cloth, a sweet tremor spread throughout my hips—my flesh almost trying to pull his fingers in through the fabric.",
       "tags": []
     },
     {
@@ -2875,7 +2875,7 @@
       "speaker_en": "",
       "jp": "「（や、止めてっ……）」",
       "jp_plain": "「（や、止めてっ……）」",
-      "en": "",
+      "en": "(N-No, stop...!)",
       "tags": []
     },
     {
@@ -2887,7 +2887,7 @@
       "speaker_en": "",
       "jp": "熱い雫が溢れて、下着の中がぬるついていく。\\n太腿の内側にじっとりした湿気を感じる。",
       "jp_plain": "熱い雫が溢れて、下着の中がぬるついていく。太腿の内側にじっとりした湿気を感じる。",
-      "en": "",
+      "en": "Hot moisture welled up, turning the inside of my panties slick and slippery. I felt clammy dampness spreading along my inner thighs.",
       "tags": []
     },
     {
@@ -2899,7 +2899,7 @@
       "speaker_en": "",
       "jp": "私の確固たる決意が、容易に打ち砕かれた瞬間だった。\\n深く深く、私は絶望する。",
       "jp_plain": "私の確固たる決意が、容易に打ち砕かれた瞬間だった。深く深く、私は絶望する。",
-      "en": "",
+      "en": "In a single instant, my iron resolve shattered effortlessly to pieces. Deep, bottomless despair swallowed me whole.",
       "tags": []
     },
     {
@@ -2911,7 +2911,7 @@
       "speaker_en": "",
       "jp": "「んん、ぐっ……」",
       "jp_plain": "「んん、ぐっ……」",
-      "en": "",
+      "en": "\"Mmm, guh...\"",
       "tags": []
     },
     {
@@ -2923,7 +2923,7 @@
       "speaker_en": "",
       "jp": "ぞくぞく、と身体が震える。\\n僅かな指の動きなのに、息が勝手に詰まっていく。",
       "jp_plain": "ぞくぞく、と身体が震える。僅かな指の動きなのに、息が勝手に詰まっていく。",
-      "en": "",
+      "en": "Shivers rippled up my spine. From the slightest twitch of his fingers, my breath hitched all on its own.",
       "tags": []
     },
     {
@@ -2935,7 +2935,7 @@
       "speaker_en": "",
       "jp": "歯を食いしばり、声を上げるのを耐えた。",
       "jp_plain": "歯を食いしばり、声を上げるのを耐えた。",
-      "en": "",
+      "en": "Clenching my teeth tight, I fought back every sound.",
       "tags": []
     },
     {
@@ -2947,7 +2947,7 @@
       "speaker_en": "",
       "jp": "今、口を開いたら、拒絶の言葉以外の声が\\n溢れるかと思うと怖くて仕方なかった。",
       "jp_plain": "今、口を開いたら、拒絶の言葉以外の声が溢れるかと思うと怖くて仕方なかった。",
-      "en": "",
+      "en": "I was terrified that if I opened my mouth now, something other than words of refusal would spill out.",
       "tags": []
     },
     {
@@ -2959,7 +2959,7 @@
       "speaker_en": "",
       "jp": "股間を撫でる手の動きに翻弄されるまま、\\n私の足は自分の体を支えきれず、ベッドへと倒れこんだ。",
       "jp_plain": "股間を撫でる手の動きに翻弄されるまま、私の足は自分の体を支えきれず、ベッドへと倒れこんだ。",
-      "en": "",
+      "en": "Helplessly toyed with by the hand caressing between my legs, my knees buckled beneath me and I collapsed backward onto the bed.",
       "tags": []
     },
     {
@@ -2971,7 +2971,7 @@
       "speaker_en": "",
       "jp": "「……っっ……」",
       "jp_plain": "「……っっ……」",
-      "en": "",
+      "en": "\"...Ngh...!\"",
       "tags": []
     },
     {
@@ -2983,7 +2983,7 @@
       "speaker_en": "",
       "jp": "「（なんでっ……あんな奴の指に）」",
       "jp_plain": "「（なんでっ……あんな奴の指に）」",
-      "en": "",
+      "en": "(Why... from the mere touch of a man like him...?!)",
       "tags": []
     },
     {
@@ -2995,7 +2995,7 @@
       "speaker_en": "",
       "jp": "この男の行為、既に少し弾んだ息、\\nそういうものから受けるのは純粋な嫌悪。",
       "jp_plain": "この男の行為、既に少し弾んだ息、そういうものから受けるのは純粋な嫌悪。",
-      "en": "",
+      "en": "His deeds, his already faintly quickened breathing—everything about him stirred nothing but pure loathing inside me.",
       "tags": []
     },
     {
@@ -3007,7 +3007,7 @@
       "speaker_en": "",
       "jp": "その事実がより私の羞恥を深める。\\nそして嫌悪も。",
       "jp_plain": "その事実がより私の羞恥を深める。そして嫌悪も。",
-      "en": "",
+      "en": "And that very fact deepened my humiliation—and my loathing—all the more.",
       "tags": []
     },
     {
@@ -3019,7 +3019,7 @@
       "speaker_en": "",
       "jp": "気持と相反する自分の身体が、\\n私は恥ずかしくてたまらなかった。",
       "jp_plain": "気持と相反する自分の身体が、私は恥ずかしくてたまらなかった。",
-      "en": "",
+      "en": "I was unbearably ashamed of my own body for betraying my heart.",
       "tags": []
     },
     {
@@ -3031,7 +3031,7 @@
       "speaker_en": "",
       "jp": "「おやおや」",
       "jp_plain": "「おやおや」",
-      "en": "",
+      "en": "\"Well, well.\"",
       "tags": []
     },
     {
@@ -3043,7 +3043,7 @@
       "speaker_en": "",
       "jp": "追い打ちをかけるように、ポイマンはあくまで物柔らかに揶揄するように私を嘲笑する。",
       "jp_plain": "追い打ちをかけるように、ポイマンはあくまで物柔らかに揶揄するように私を嘲笑する。",
-      "en": "",
+      "en": "Driving the knife deeper, Poiman mocked me in that ever-gentle, teasing tone.",
       "tags": []
     },
     {
@@ -3055,7 +3055,7 @@
       "speaker_en": "",
       "jp": "私が汚した指先を見つめ、ますます口の端を吊り上げた。",
       "jp_plain": "私が汚した指先を見つめ、ますます口の端を吊り上げた。",
-      "en": "",
+      "en": "Gazing down at the fingertips I had stained wet, the corner of his mouth curved higher still.",
       "tags": []
     },
     {
@@ -3067,7 +3067,7 @@
       "speaker_en": "",
       "jp": "「普段どおり、調子はよさそうですね……！」",
       "jp_plain": "「普段どおり、調子はよさそうですね……！」",
-      "en": "",
+      "en": "\"You really do seem in fine form, quite the same as usual...!\"",
       "tags": []
     },
     {
@@ -3079,7 +3079,7 @@
       "speaker_en": "",
       "jp": "「（……っっ、うるさい……！）」",
       "jp_plain": "「（……っっ、うるさい……！）」",
-      "en": "",
+      "en": "(...Ngh, shut up...!)",
       "tags": []
     },
     {
@@ -3091,7 +3091,7 @@
       "speaker_en": "",
       "jp": "わざと指を舐めて見せるポイマンに対して、\\n心の中で叫ぶ。",
       "jp_plain": "わざと指を舐めて見せるポイマンに対して、心の中で叫ぶ。",
-      "en": "",
+      "en": "I screamed silently at Poiman as he deliberately licked his fingers clean before my eyes.",
       "tags": []
     },
     {
@@ -3103,7 +3103,7 @@
       "speaker_en": "",
       "jp": "そんな私に覆い被さってくると、\\n軽く肩を押してベッドに寝転がらせた。",
       "jp_plain": "そんな私に覆い被さってくると、軽く肩を押してベッドに寝転がらせた。",
-      "en": "",
+      "en": "Looming over me, he pressed lightly against my shoulders to lay me flat across the mattress.",
       "tags": []
     },
     {
@@ -3115,7 +3115,7 @@
       "speaker_en": "",
       "jp": "そして始まる。\\nまた始まってしまう。",
       "jp_plain": "そして始まる。また始まってしまう。",
-      "en": "",
+      "en": "And so it began. It was beginning all over again.",
       "tags": []
     },
     {
@@ -3127,7 +3127,7 @@
       "speaker_en": "",
       "jp": "ポイマンによる“教育”が。",
       "jp_plain": "ポイマンによる“教育”が。",
-      "en": "",
+      "en": "Poiman's \"education.\"",
       "tags": []
     },
     {
@@ -3139,7 +3139,7 @@
       "speaker_en": "",
       "jp": "あの肖像画の貴婦人が見ている前で……。\\nきっとあの人が味わったことのない屈辱が。",
       "jp_plain": "あの肖像画の貴婦人が見ている前で……。きっとあの人が味わったことのない屈辱が。",
-      "en": "",
+      "en": "Right beneath the gaze of the noblewoman in that portrait... a humiliation she had surely never known.",
       "tags": []
     }
   ]

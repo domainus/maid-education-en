@@ -4,7 +4,7 @@
   "source_bin_rel": "_hxv4_hash/0FD3480DDD67B91E/00000127_AF02E3F5C3480661DF32840098D1B5EE90F5D17B1F30088EC19881F1184B2268.bin",
   "source_json_rel": "_hxv4_hash/0FD3480DDD67B91E/00000127_AF02E3F5C3480661DF32840098D1B5EE90F5D17B1F30088EC19881F1184B2268.bin.json",
   "scene_title_jp": "二章",
-  "scene_title_en": "",
+  "scene_title_en": "Chapter 2",
   "line_count": 72,
   "entries": [
     {
@@ -16,7 +16,7 @@
       "speaker_en": "",
       "jp": "「椿先輩……！　今日も頑張りましょうね」",
       "jp_plain": "「椿先輩……！　今日も頑張りましょうね」",
-      "en": "",
+      "en": "\"Miss Tsubaki...! Let's do our best today too!\"",
       "tags": []
     },
     {
@@ -28,7 +28,7 @@
       "speaker_en": "",
       "jp": "「そうね、頑張りましょう」",
       "jp_plain": "「そうね、頑張りましょう」",
-      "en": "",
+      "en": "\"Yes, let's.\"",
       "tags": []
     },
     {
@@ -40,7 +40,7 @@
       "speaker_en": "",
       "jp": "%p-1;%fＭＳ ゴシック;――%p;%fuser;朝。",
       "jp_plain": "――朝。",
-      "en": "",
+      "en": "—Morning.",
       "tags": [
         "%p-1;",
         "%fＭＳ ゴシック;",
@@ -57,7 +57,7 @@
       "speaker_en": "",
       "jp": "屋敷の廊下は、\\nいつもと同じ点呼の声に満ちていた。",
       "jp_plain": "屋敷の廊下は、いつもと同じ点呼の声に満ちていた。",
-      "en": "",
+      "en": "The manor's corridors rang with the usual roll-call voices.",
       "tags": []
     },
     {
@@ -69,7 +69,7 @@
       "speaker_en": "",
       "jp": "執事長の厳かな声が響き、\\n名前を呼ばれた者たちが一礼して持ち場へ散っていく。",
       "jp_plain": "執事長の厳かな声が響き、名前を呼ばれた者たちが一礼して持ち場へ散っていく。",
-      "en": "",
+      "en": "The head butler's solemn voice echoed down the hall, and each servant whose name was called bowed once before dispersing to their post.",
       "tags": []
     },
     {
@@ -81,7 +81,7 @@
       "speaker_en": "",
       "jp": "床に差し込む陽光は細く、\\n廊下の奥に立つ私の影を引き延ばす。",
       "jp_plain": "床に差し込む陽光は細く、廊下の奥に立つ私の影を引き延ばす。",
-      "en": "",
+      "en": "Narrow shafts of sunlight slanted across the floor, stretching my shadow deep down the corridor.",
       "tags": []
     },
     {
@@ -93,7 +93,7 @@
       "speaker_en": "",
       "jp": "今日の私の担当は、\\nカレンと共にエントランスの磨き上げ。",
       "jp_plain": "今日の私の担当は、カレンと共にエントランスの磨き上げ。",
-      "en": "",
+      "en": "My assignment today was to polish the entrance hall alongside Karen.",
       "tags": []
     },
     {
@@ -105,7 +105,7 @@
       "speaker_en": "",
       "jp": "大貴族であるポイマン卿。",
       "jp_plain": "大貴族であるポイマン卿。",
-      "en": "",
+      "en": "Lord Poiman was a nobleman of high standing.",
       "tags": []
     },
     {
@@ -117,7 +117,7 @@
       "speaker_en": "",
       "jp": "一度ご挨拶に……という方も多く、\\n日々様々な方が訪れる。",
       "jp_plain": "一度ご挨拶に……という方も多く、日々様々な方が訪れる。",
-      "en": "",
+      "en": "Many sought the honor of paying him a visit, and guests of all sorts called upon the estate day after day.",
       "tags": []
     },
     {
@@ -129,7 +129,7 @@
       "speaker_en": "",
       "jp": "それ故に、いつ来客があってもいいように、\\n玄関回りはひときわ入念に仕上げねばならなかった。",
       "jp_plain": "それ故に、いつ来客があってもいいように、玄関回りはひときわ入念に仕上げねばならなかった。",
-      "en": "",
+      "en": "Accordingly, the foyer had to be finished with particular care so that it was ready to receive visitors at any moment.",
       "tags": []
     },
     {
@@ -141,7 +141,7 @@
       "speaker_en": "",
       "jp": "大理石の床は広く、\\n果てしない湖面のように続いている。",
       "jp_plain": "大理石の床は広く、果てしない湖面のように続いている。",
-      "en": "",
+      "en": "The marble floor stretched wide before us, vast as an endless lake.",
       "tags": []
     },
     {
@@ -153,7 +153,7 @@
       "speaker_en": "",
       "jp": "その白銀の石肌は、朝日を受けると淡く輝き、\\n光の筋が天井の梁にまで跳ね返っていく。",
       "jp_plain": "その白銀の石肌は、朝日を受けると淡く輝き、光の筋が天井の梁にまで跳ね返っていく。",
-      "en": "",
+      "en": "Its pale silver stone gleamed softly in the morning sun, sending ribbons of reflected light dancing all the way up to the ceiling beams.",
       "tags": []
     },
     {
@@ -165,7 +165,7 @@
       "speaker_en": "",
       "jp": "私は膝をつき、布を滑らせる。",
       "jp_plain": "私は膝をつき、布を滑らせる。",
-      "en": "",
+      "en": "I knelt down and glided my polishing cloth across the surface.",
       "tags": []
     },
     {
@@ -177,7 +177,7 @@
       "speaker_en": "",
       "jp": "石の冷たさが床越しに伝わり、\\n指先の動きは自然と慎重になる。",
       "jp_plain": "石の冷たさが床越しに伝わり、指先の動きは自然と慎重になる。",
-      "en": "",
+      "en": "The chill of the stone seeped through the floor, making the movement of my fingertips instinctively careful.",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
       "speaker_en": "",
       "jp": "隣ではカレンが同じように身をかがめ、\\n小さな身体で懸命に布を往復させていた。",
       "jp_plain": "隣ではカレンが同じように身をかがめ、小さな身体で懸命に布を往復させていた。",
-      "en": "",
+      "en": "Beside me, Karen crouched in the same posture, working her cloth back and forth with all the earnest energy of her small frame.",
       "tags": []
     },
     {
@@ -201,7 +201,7 @@
       "speaker_en": "",
       "jp": "「わぁ……見てください椿先輩！\\nほら、ここ……ピカピカですよ！\\nまるで鏡みたい！」",
       "jp_plain": "「わぁ……見てください椿先輩！ほら、ここ……ピカピカですよ！まるで鏡みたい！」",
-      "en": "",
+      "en": "\"Whoa... Look at this, Miss Tsubaki! Look right here... it's sparkling! Just like a mirror!\"",
       "tags": []
     },
     {
@@ -213,7 +213,7 @@
       "speaker_en": "",
       "jp": "弾む声が、まだ静かな広間に反響する。",
       "jp_plain": "弾む声が、まだ静かな広間に反響する。",
-      "en": "",
+      "en": "Her bright voice echoed through the still-quiet hall.",
       "tags": []
     },
     {
@@ -225,7 +225,7 @@
       "speaker_en": "",
       "jp": "その無邪気さは、\\n重苦しい屋敷の日常を一瞬だけ和らげた。",
       "jp_plain": "その無邪気さは、重苦しい屋敷の日常を一瞬だけ和らげた。",
-      "en": "",
+      "en": "That innocence softened the oppressive routine of the manor, if only for a moment.",
       "tags": []
     },
     {
@@ -237,7 +237,7 @@
       "speaker_en": "",
       "jp": "「ええ、光を映すくらいまで磨ければ一人前ね」",
       "jp_plain": "「ええ、光を映すくらいまで磨ければ一人前ね」",
-      "en": "",
+      "en": "\"Indeed. Once you can polish it bright enough to reflect the light, you're a full-fledged maid.\"",
       "tags": []
     },
     {
@@ -249,7 +249,7 @@
       "speaker_en": "",
       "jp": "「一人前……！」",
       "jp_plain": "「一人前……！」",
-      "en": "",
+      "en": "\"Full-fledged...!\"",
       "tags": []
     },
     {
@@ -261,7 +261,7 @@
       "speaker_en": "",
       "jp": "「えへへ、早くそう言ってもらえるようになりたいです」",
       "jp_plain": "「えへへ、早くそう言ってもらえるようになりたいです」",
-      "en": "",
+      "en": "\"Ehehe, I can't wait until someone calls me that!\"",
       "tags": []
     },
     {
@@ -273,7 +273,7 @@
       "speaker_en": "",
       "jp": "子供のような笑顔で布を握りしめるカレン。",
       "jp_plain": "子供のような笑顔で布を握りしめるカレン。",
-      "en": "",
+      "en": "Karen clutched her cloth with a childlike smile.",
       "tags": []
     },
     {
@@ -285,7 +285,7 @@
       "speaker_en": "",
       "jp": "その仕草を見ていると、私の胸の奥にも小さな温もりが芽生える。",
       "jp_plain": "その仕草を見ていると、私の胸の奥にも小さな温もりが芽生える。",
-      "en": "",
+      "en": "Watching her, a small warmth bloomed in the depths of my chest as well.",
       "tags": []
     },
     {
@@ -297,7 +297,7 @@
       "speaker_en": "",
       "jp": "しかし、そんな空気は長く続かなかった。",
       "jp_plain": "しかし、そんな空気は長く続かなかった。",
-      "en": "",
+      "en": "Yet that gentle atmosphere did not last long.",
       "tags": []
     },
     {
@@ -309,7 +309,7 @@
       "speaker_en": "",
       "jp": "コツ、コツ……。",
       "jp_plain": "コツ、コツ……。",
-      "en": "",
+      "en": "Clack, clack...",
       "tags": []
     },
     {
@@ -321,7 +321,7 @@
       "speaker_en": "",
       "jp": "石の上にヒールの音が響く。",
       "jp_plain": "石の上にヒールの音が響く。",
-      "en": "",
+      "en": "The sound of heels struck the stone floor.",
       "tags": []
     },
     {
@@ -333,7 +333,7 @@
       "speaker_en": "",
       "jp": "軽快ではなく%p-1;%fＭＳ ゴシック;――",
       "jp_plain": "軽快ではなく――",
-      "en": "",
+      "en": "Not brisk or lively—",
       "tags": [
         "%p-1;",
         "%fＭＳ ゴシック;"
@@ -348,7 +348,7 @@
       "speaker_en": "",
       "jp": "まるで『場を支配するための歩み』のように規則正しく。",
       "jp_plain": "まるで『場を支配するための歩み』のように規則正しく。",
-      "en": "",
+      "en": "But measured and rhythmic, as though \"stepping to claim dominion over the room.\"",
       "tags": []
     },
     {
@@ -360,7 +360,7 @@
       "speaker_en": "",
       "jp": "広間全体がその音に吸い寄せられるように静まり返り、\\nカレンの手の動きも自然と止まった。",
       "jp_plain": "広間全体がその音に吸い寄せられるように静まり返り、カレンの手の動きも自然と止まった。",
-      "en": "",
+      "en": "The entire hall seemed drawn into silence by that sound, and Karen's hands naturally came to a halt.",
       "tags": []
     },
     {
@@ -372,7 +372,7 @@
       "speaker_en": "",
       "jp": "私は振り向く。",
       "jp_plain": "私は振り向く。",
-      "en": "",
+      "en": "I turned around.",
       "tags": []
     },
     {
@@ -384,7 +384,7 @@
       "speaker_en": "",
       "jp": "そこに現れたのは、\\n艶やかな髪を背に流したレイナだった。",
       "jp_plain": "そこに現れたのは、艶やかな髪を背に流したレイナだった。",
-      "en": "",
+      "en": "Standing there was Reina, her glossy hair cascading down her back.",
       "tags": []
     },
     {
@@ -396,7 +396,7 @@
       "speaker_en": "",
       "jp": "その姿は朝の光さえ冷たく曇らせるようで、胸の奥に小さな棘が刺さる感覚を覚える。",
       "jp_plain": "その姿は朝の光さえ冷たく曇らせるようで、胸の奥に小さな棘が刺さる感覚を覚える。",
-      "en": "",
+      "en": "Her presence seemed to cast a cold pall over even the morning sunlight, and I felt a tiny thorn prick at my chest.",
       "tags": []
     },
     {
@@ -408,7 +408,7 @@
       "speaker_en": "",
       "jp": "「……瑠璃川さん。その磨き方は、綺麗すぎる」",
       "jp_plain": "「……瑠璃川さん。その磨き方は、綺麗すぎる」",
-      "en": "",
+      "en": "\"...Miss Rurikawa. Your polishing is too spotless.\"",
       "tags": []
     },
     {
@@ -420,7 +420,7 @@
       "speaker_en": "",
       "jp": "低く、抑えた声。",
       "jp_plain": "低く、抑えた声。",
-      "en": "",
+      "en": "A low, restrained voice.",
       "tags": []
     },
     {
@@ -432,7 +432,7 @@
       "speaker_en": "",
       "jp": "それは叱責でもなく、褒め言葉でもない。",
       "jp_plain": "それは叱責でもなく、褒め言葉でもない。",
-      "en": "",
+      "en": "It was neither a reprimand nor a compliment.",
       "tags": []
     },
     {
@@ -444,7 +444,7 @@
       "speaker_en": "",
       "jp": "ただ、氷の刃のように空気を震わせる音だった。",
       "jp_plain": "ただ、氷の刃のように空気を震わせる音だった。",
-      "en": "",
+      "en": "Merely a sound that quivered through the air like a blade of ice.",
       "tags": []
     },
     {
@@ -456,7 +456,7 @@
       "speaker_en": "",
       "jp": "布を動かしていた私の手が、思わず止まる。",
       "jp_plain": "布を動かしていた私の手が、思わず止まる。",
-      "en": "",
+      "en": "My hand, still resting on the cloth, froze involuntarily.",
       "tags": []
     },
     {
@@ -468,7 +468,7 @@
       "speaker_en": "",
       "jp": "指先に残った冷たい石の感触が、\\n痛みのように強くなった。",
       "jp_plain": "指先に残った冷たい石の感触が、痛みのように強くなった。",
-      "en": "",
+      "en": "The chill of the stone clinging to my fingertips sharpened until it felt almost like pain.",
       "tags": []
     },
     {
@@ -480,7 +480,7 @@
       "speaker_en": "",
       "jp": "「……それは悪いことでしょうか」",
       "jp_plain": "「……それは悪いことでしょうか」",
-      "en": "",
+      "en": "\"...Is that a fault?\"",
       "tags": []
     },
     {
@@ -492,7 +492,7 @@
       "speaker_en": "",
       "jp": "静かに返す私。",
       "jp_plain": "静かに返す私。",
-      "en": "",
+      "en": "I answered quietly.",
       "tags": []
     },
     {
@@ -504,7 +504,7 @@
       "speaker_en": "",
       "jp": "しかし心の奥では、言葉を選び間違えれば\\n床に落とした布よりも重い代償を払うのだと直感していた。",
       "jp_plain": "しかし心の奥では、言葉を選び間違えれば床に落とした布よりも重い代償を払うのだと直感していた。",
-      "en": "",
+      "en": "Yet deep inside, I sensed that a single mischosen word would exact a far heavier price than dropping a cloth on the floor.",
       "tags": []
     },
     {
@@ -516,7 +516,7 @@
       "speaker_en": "",
       "jp": "レイナの瞳が、\\n無機質な光を宿してこちらに向けられる。",
       "jp_plain": "レイナの瞳が、無機質な光を宿してこちらに向けられる。",
-      "en": "",
+      "en": "Reina turned her gaze on me, her eyes holding an inorganic glint.",
       "tags": []
     },
     {
@@ -528,7 +528,7 @@
       "speaker_en": "",
       "jp": "「ええ。完璧すぎると、かえって粗が目立つものよ」",
       "jp_plain": "「ええ。完璧すぎると、かえって粗が目立つものよ」",
-      "en": "",
+      "en": "\"Yes. When something is too perfect, the flaws around it only stand out all the more.\"",
       "tags": []
     },
     {
@@ -540,7 +540,7 @@
       "speaker_en": "",
       "jp": "大理石に反射する彼女の姿は、\\n磨き抜かれた床の冷たさそのもの。",
       "jp_plain": "大理石に反射する彼女の姿は、磨き抜かれた床の冷たさそのもの。",
-      "en": "",
+      "en": "Her reflection in the marble was the very embodiment of the freshly polished floor's chill.",
       "tags": []
     },
     {
@@ -552,7 +552,7 @@
       "speaker_en": "",
       "jp": "「そこまで磨き上げるのは骨が折れるでしょう？\\nほどほどになさいな」",
       "jp_plain": "「そこまで磨き上げるのは骨が折れるでしょう？ほどほどになさいな」",
-      "en": "",
+      "en": "\"Polishing it to that degree must be exhausting, no? Do try to exercise moderation.\"",
       "tags": []
     },
     {
@@ -564,7 +564,7 @@
       "speaker_en": "",
       "jp": "忠告にも揶揄にも聞こえるその声は、\\n耳の奥に沈んでいく。",
       "jp_plain": "忠告にも揶揄にも聞こえるその声は、耳の奥に沈んでいく。",
-      "en": "",
+      "en": "Her voice—sounding equal parts warning and mockery—sank deep into my ears.",
       "tags": []
     },
     {
@@ -576,7 +576,7 @@
       "speaker_en": "",
       "jp": "広間を漂う空気が、一層冷たくなった。",
       "jp_plain": "広間を漂う空気が、一層冷たくなった。",
-      "en": "",
+      "en": "The air drifting through the hall grew colder still.",
       "tags": []
     },
     {
@@ -588,7 +588,7 @@
       "speaker_en": "",
       "jp": "磨いたはずの床が、\\nまるで氷の湖面のように感じられる。",
       "jp_plain": "磨いたはずの床が、まるで氷の湖面のように感じられる。",
-      "en": "",
+      "en": "The floor I had just polished now felt like the frozen surface of a lake.",
       "tags": []
     },
     {
@@ -600,7 +600,7 @@
       "speaker_en": "",
       "jp": "「……心得ます」",
       "jp_plain": "「……心得ます」",
-      "en": "",
+      "en": "\"...I shall bear that in mind.\"",
       "tags": []
     },
     {
@@ -612,7 +612,7 @@
       "speaker_en": "",
       "jp": "「“心得ます”ばかり。\\n……あなたの感情は、どこにあるの？」",
       "jp_plain": "「“心得ます”ばかり。……あなたの感情は、どこにあるの？」",
-      "en": "",
+      "en": "\"Always 'I shall bear that in mind.' ...Where are your emotions hiding?\"",
       "tags": []
     },
     {
@@ -624,7 +624,7 @@
       "speaker_en": "",
       "jp": "%p-1;%fＭＳ ゴシック;――%p;%fuser;感情。",
       "jp_plain": "――感情。",
-      "en": "",
+      "en": "—Emotions.",
       "tags": [
         "%p-1;",
         "%fＭＳ ゴシック;",
@@ -641,7 +641,7 @@
       "speaker_en": "",
       "jp": "その言葉が胸の奥にもやをかける。",
       "jp_plain": "その言葉が胸の奥にもやをかける。",
-      "en": "",
+      "en": "That word cast a haze deep inside my chest.",
       "tags": []
     },
     {
@@ -653,7 +653,7 @@
       "speaker_en": "",
       "jp": "私は、感情を見せることを自分に許さない。",
       "jp_plain": "私は、感情を見せることを自分に許さない。",
-      "en": "",
+      "en": "I did not permit myself to show emotion.",
       "tags": []
     },
     {
@@ -665,7 +665,7 @@
       "speaker_en": "",
       "jp": "見せれば、それは隙になる。弱さになる。",
       "jp_plain": "見せれば、それは隙になる。弱さになる。",
-      "en": "",
+      "en": "To reveal it was to create an opening. To show weakness.",
       "tags": []
     },
     {
@@ -677,7 +677,7 @@
       "speaker_en": "",
       "jp": "それを誰より理解しているのは、目の前の彼女だ。",
       "jp_plain": "それを誰より理解しているのは、目の前の彼女だ。",
-      "en": "",
+      "en": "And no one understood that better than the woman standing before me.",
       "tags": []
     },
     {
@@ -689,7 +689,7 @@
       "speaker_en": "",
       "jp": "「感情で磨いても、曇りは落ちませんから」",
       "jp_plain": "「感情で磨いても、曇りは落ちませんから」",
-      "en": "",
+      "en": "\"Polishing with emotion will not remove the tarnish.\"",
       "tags": []
     },
     {
@@ -701,7 +701,7 @@
       "speaker_en": "",
       "jp": "「…………」",
       "jp_plain": "「…………」",
-      "en": "",
+      "en": "\"......\"",
       "tags": []
     },
     {
@@ -713,7 +713,7 @@
       "speaker_en": "",
       "jp": "その瞬間、\\n隣にいるカレンが小さく息を呑むのがわかった。",
       "jp_plain": "その瞬間、隣にいるカレンが小さく息を呑むのがわかった。",
-      "en": "",
+      "en": "At that exact instant, I heard Karen catch her breath softly beside me.",
       "tags": []
     },
     {
@@ -725,7 +725,7 @@
       "speaker_en": "",
       "jp": "彼女はきっと、\\nこの張り詰めた空気を察しているのだ。",
       "jp_plain": "彼女はきっと、この張り詰めた空気を察しているのだ。",
-      "en": "",
+      "en": "She must have sensed the taut tension crackling in the air.",
       "tags": []
     },
     {
@@ -737,7 +737,7 @@
       "speaker_en": "",
       "jp": "レイナの視線が、刃物のように私を射抜いた。",
       "jp_plain": "レイナの視線が、刃物のように私を射抜いた。",
-      "en": "",
+      "en": "Reina's gaze pierced through me like steel.",
       "tags": []
     },
     {
@@ -749,7 +749,7 @@
       "speaker_en": "",
       "jp": "「……なに？　皮肉かしら」",
       "jp_plain": "「……なに？　皮肉かしら」",
-      "en": "",
+      "en": "\"...What? Is that meant to be sarcasm?\"",
       "tags": []
     },
     {
@@ -761,7 +761,7 @@
       "speaker_en": "",
       "jp": "「いえ。そういうつもりでは。\\n気に障ったのでしたら、申し訳ありません」",
       "jp_plain": "「いえ。そういうつもりでは。気に障ったのでしたら、申し訳ありません」",
-      "en": "",
+      "en": "\"No, I intended nothing of the sort. If I have given offense, I apologize.\"",
       "tags": []
     },
     {
@@ -773,7 +773,7 @@
       "speaker_en": "",
       "jp": "頭を下げるわけでもなく、ただ事実を告げる声。",
       "jp_plain": "頭を下げるわけでもなく、ただ事実を告げる声。",
-      "en": "",
+      "en": "I did not bow my head; I simply stated the fact.",
       "tags": []
     },
     {
@@ -785,7 +785,7 @@
       "speaker_en": "",
       "jp": "それでも、氷の壁を打つような硬さを保っていた。",
       "jp_plain": "それでも、氷の壁を打つような硬さを保っていた。",
-      "en": "",
+      "en": "Yet my tone retained the hardness of striking a wall of ice.",
       "tags": []
     },
     {
@@ -797,7 +797,7 @@
       "speaker_en": "",
       "jp": "「……いいわ。掃除を続けなさい」",
       "jp_plain": "「……いいわ。掃除を続けなさい」",
-      "en": "",
+      "en": "\"...Very well. Resume your cleaning.\"",
       "tags": []
     },
     {
@@ -809,7 +809,7 @@
       "speaker_en": "",
       "jp": "「ただし、まわりを見ながら磨くことね。\\nあなたのところだけ光りすぎてもおかしいわ」",
       "jp_plain": "「ただし、まわりを見ながら磨くことね。あなたのところだけ光りすぎてもおかしいわ」",
-      "en": "",
+      "en": "\"Just be sure to mind your surroundings as you polish. It would look absurd if only your section gleamed so brightly.\"",
       "tags": []
     },
     {
@@ -821,7 +821,7 @@
       "speaker_en": "",
       "jp": "背を向け、ヒールの音を響かせながら\\n遠ざかっていくレイナ。",
       "jp_plain": "背を向け、ヒールの音を響かせながら遠ざかっていくレイナ。",
-      "en": "",
+      "en": "Turning her back, Reina walked away, her heels ringing against the stone.",
       "tags": []
     },
     {
@@ -833,7 +833,7 @@
       "speaker_en": "",
       "jp": "その足音は、\\n磨かれた床に吸い込まれながらも鋭く耳に残る。",
       "jp_plain": "その足音は、磨かれた床に吸い込まれながらも鋭く耳に残る。",
-      "en": "",
+      "en": "Her footsteps sank into the polished marble, yet lingered sharply in my ears.",
       "tags": []
     },
     {
@@ -845,7 +845,7 @@
       "speaker_en": "",
       "jp": "刺すような会話は終わった。",
       "jp_plain": "刺すような会話は終わった。",
-      "en": "",
+      "en": "The barbed exchange was over.",
       "tags": []
     },
     {
@@ -857,7 +857,7 @@
       "speaker_en": "",
       "jp": "けれど、張り詰めた糸は緩まない。",
       "jp_plain": "けれど、張り詰めた糸は緩まない。",
-      "en": "",
+      "en": "Even so, the taut wire between us did not slacken.",
       "tags": []
     },
     {
@@ -869,7 +869,7 @@
       "speaker_en": "",
       "jp": "広間に残されたのは%p-1;%fＭＳ ゴシック;――",
       "jp_plain": "広間に残されたのは――",
-      "en": "",
+      "en": "All that remained in the grand hall—",
       "tags": [
         "%p-1;",
         "%fＭＳ ゴシック;"
@@ -884,7 +884,7 @@
       "speaker_en": "",
       "jp": "布のこすれる音、息を潜めるカレンの鼓動、\\nそして冷え切った余韻だけだった。",
       "jp_plain": "布のこすれる音、息を潜めるカレンの鼓動、そして冷え切った余韻だけだった。",
-      "en": "",
+      "en": "Was the whisper of polishing cloths, the sound of Karen's hushed heartbeat, and the frigid aftermath.",
       "tags": []
     }
   ]

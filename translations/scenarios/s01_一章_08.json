@@ -4,7 +4,7 @@
   "source_bin_rel": "_hxv4_hash/0FD3480DDD67B91E/0000011e_767E8251F0B2B208EBCA14EFCDB8528695C2BAADBD1E241BE2F6307D267192E7.bin",
   "source_json_rel": "_hxv4_hash/0FD3480DDD67B91E/0000011e_767E8251F0B2B208EBCA14EFCDB8528695C2BAADBD1E241BE2F6307D267192E7.bin.json",
   "scene_title_jp": "一章",
-  "scene_title_en": "",
+  "scene_title_en": "Chapter 1",
   "line_count": 126,
   "entries": [
     {
@@ -16,7 +16,7 @@
       "speaker_en": "",
       "jp": "正午の光が屋敷を照らした。",
       "jp_plain": "正午の光が屋敷を照らした。",
-      "en": "",
+      "en": "Noonday sunlight bathed the manor.",
       "tags": []
     },
     {
@@ -28,7 +28,7 @@
       "speaker_en": "",
       "jp": "豪奢な壁を眩しさで染め上げ、\\n重厚な門扉から影が伸びた。",
       "jp_plain": "豪奢な壁を眩しさで染め上げ、重厚な門扉から影が伸びた。",
-      "en": "",
+      "en": "It steeped the opulent walls in dazzling brightness, casting long shadows from the heavy iron gates.",
       "tags": []
     },
     {
@@ -40,7 +40,7 @@
       "speaker_en": "",
       "jp": "冷たい空気が頬を撫で、吐息は白く揺れた。",
       "jp_plain": "冷たい空気が頬を撫で、吐息は白く揺れた。",
-      "en": "",
+      "en": "Crisp air brushed my cheeks, and every breath wavered white.",
       "tags": []
     },
     {
@@ -52,7 +52,7 @@
       "speaker_en": "",
       "jp": "冬の名残を思わせる午後だった。",
       "jp_plain": "冬の名残を思わせる午後だった。",
-      "en": "",
+      "en": "It was an afternoon that still held the lingering chill of winter.",
       "tags": []
     },
     {
@@ -64,7 +64,7 @@
       "speaker_en": "",
       "jp": "門前には磨き上げられた黒塗りの馬車には、\\n御者が既に座り、手綱を静かに握っていた。",
       "jp_plain": "門前には磨き上げられた黒塗りの馬車には、御者が既に座り、手綱を静かに握っていた。",
-      "en": "",
+      "en": "Before the gate stood a gleaming black-lacquered carriage, the coachman already perched atop the box with the reins held quietly in hand.",
       "tags": []
     },
     {
@@ -76,7 +76,7 @@
       "speaker_en": "",
       "jp": "石畳には背筋を伸ばし従者たちが列を作り、\\n主の出立を見送ろうと控えている。",
       "jp_plain": "石畳には背筋を伸ばし従者たちが列を作り、主の出立を見送ろうと控えている。",
-      "en": "",
+      "en": "Along the cobblestones, servants stood in straight-backed rows, waiting to see their master off.",
       "tags": []
     },
     {
@@ -88,7 +88,7 @@
       "speaker_en": "",
       "jp": "……初めて一緒に行く視察。",
       "jp_plain": "……初めて一緒に行く視察。",
-      "en": "",
+      "en": "...My very first time accompanying him on an inspection tour.",
       "tags": []
     },
     {
@@ -100,7 +100,7 @@
       "speaker_en": "",
       "jp": "領主の『徳』を誇示するための舞台。",
       "jp_plain": "領主の『徳』を誇示するための舞台。",
-      "en": "",
+      "en": "A grand stage meant to display the lord's 'virtue.'",
       "tags": []
     },
     {
@@ -112,7 +112,7 @@
       "speaker_en": "",
       "jp": "そんな目の前の光景に、私は圧倒されていた。",
       "jp_plain": "そんな目の前の光景に、私は圧倒されていた。",
-      "en": "",
+      "en": "The spectacle before me left me quietly overwhelmed.",
       "tags": []
     },
     {
@@ -124,7 +124,7 @@
       "speaker_en": "",
       "jp": "「今日も良い日になりそうですね」",
       "jp_plain": "「今日も良い日になりそうですね」",
-      "en": "",
+      "en": "\"It looks to be another fine day.\"",
       "tags": []
     },
     {
@@ -136,7 +136,7 @@
       "speaker_en": "",
       "jp": "使用人という立場を忘れてしまうくらい\\n親し気で、優しい語り口だった。",
       "jp_plain": "使用人という立場を忘れてしまうくらい親し気で、優しい語り口だった。",
-      "en": "",
+      "en": "His voice was so warm and approachable it almost made one forget one's station as a servant.",
       "tags": []
     },
     {
@@ -148,7 +148,7 @@
       "speaker_en": "",
       "jp": "身分を問わない、分け隔てない態度で、\\nその場にいる人たちの心を一瞬で掴んだ。",
       "jp_plain": "身分を問わない、分け隔てない態度で、その場にいる人たちの心を一瞬で掴んだ。",
-      "en": "",
+      "en": "With an egalitarian ease that paid no heed to rank, he captured the hearts of everyone present in an instant.",
       "tags": []
     },
     {
@@ -160,7 +160,7 @@
       "speaker_en": "",
       "jp": "「さあ、街へ向かいましょう。\\n人々の声を聞き届けるのです」",
       "jp_plain": "「さあ、街へ向かいましょう。人々の声を聞き届けるのです」",
-      "en": "",
+      "en": "\"Come, let us head into town. We must listen to the voices of the people.\"",
       "tags": []
     },
     {
@@ -172,7 +172,7 @@
       "speaker_en": "",
       "jp": "「領主の務めは、ただ治めることではない。\\n人々と共に歩み、笑顔を共にすることなのです」",
       "jp_plain": "「領主の務めは、ただ治めることではない。人々と共に歩み、笑顔を共にすることなのです」",
-      "en": "",
+      "en": "\"A lord's duty is not merely to govern—it is to walk alongside his people and share in their smiles.\"",
       "tags": []
     },
     {
@@ -184,7 +184,7 @@
       "speaker_en": "",
       "jp": "善き領主として、相応しい言葉。",
       "jp_plain": "善き領主として、相応しい言葉。",
-      "en": "",
+      "en": "Words wholly befitting a benevolent lord.",
       "tags": []
     },
     {
@@ -196,7 +196,7 @@
       "speaker_en": "",
       "jp": "それなのに、私には……芝居がかった言葉と\\n白々しく思えてしまう。",
       "jp_plain": "それなのに、私には……芝居がかった言葉と白々しく思えてしまう。",
-      "en": "",
+      "en": "And yet, to my ears... they rang hollow and theatrical.",
       "tags": []
     },
     {
@@ -208,7 +208,7 @@
       "speaker_en": "",
       "jp": "けど、従者たちは、主の言葉に素直に感嘆していた。",
       "jp_plain": "けど、従者たちは、主の言葉に素直に感嘆していた。",
-      "en": "",
+      "en": "Even so, the attendants listened in genuine awe.",
       "tags": []
     },
     {
@@ -220,7 +220,7 @@
       "speaker_en": "",
       "jp": "尊敬の意を込めた瞳で、\\n目を輝かせながら、深々と頭を下げる。",
       "jp_plain": "尊敬の意を込めた瞳で、目を輝かせながら、深々と頭を下げる。",
-      "en": "",
+      "en": "Eyes shining with admiration, they bowed deeply.",
       "tags": []
     },
     {
@@ -232,7 +232,7 @@
       "speaker_en": "",
       "jp": "「かしこまりました」",
       "jp_plain": "「かしこまりました」",
-      "en": "",
+      "en": "\"At once, my lord.\"",
       "tags": []
     },
     {
@@ -244,7 +244,7 @@
       "speaker_en": "",
       "jp": "レイナは一歩前に出て、静かに応える。",
       "jp_plain": "レイナは一歩前に出て、静かに応える。",
-      "en": "",
+      "en": "Reina stepped forward and replied quietly.",
       "tags": []
     },
     {
@@ -256,7 +256,7 @@
       "speaker_en": "",
       "jp": "その声は短く冷たいが、揺るぎがない。",
       "jp_plain": "その声は短く冷たいが、揺るぎがない。",
-      "en": "",
+      "en": "Her voice was brief and cool, yet utterly unshakable.",
       "tags": []
     },
     {
@@ -268,7 +268,7 @@
       "speaker_en": "",
       "jp": "「準備は整っております、ポイマン様」",
       "jp_plain": "「準備は整っております、ポイマン様」",
-      "en": "",
+      "en": "\"Everything is in readiness, Lord Poiman.\"",
       "tags": []
     },
     {
@@ -280,7 +280,7 @@
       "speaker_en": "",
       "jp": "ジリアンの瞳は、キラキラと輝いている。",
       "jp_plain": "ジリアンの瞳は、キラキラと輝いている。",
-      "en": "",
+      "en": "Jillian's eyes sparkled brightly.",
       "tags": []
     },
     {
@@ -292,7 +292,7 @@
       "speaker_en": "",
       "jp": "若いメイドが馬車の扉を開き、\\n恭しく身をかがめる。",
       "jp_plain": "若いメイドが馬車の扉を開き、恭しく身をかがめる。",
-      "en": "",
+      "en": "A young maid opened the carriage door and bent low in a reverent bow.",
       "tags": []
     },
     {
@@ -304,7 +304,7 @@
       "speaker_en": "",
       "jp": "緊張で頬が、わずかに紅潮していた。",
       "jp_plain": "緊張で頬が、わずかに紅潮していた。",
-      "en": "",
+      "en": "Her cheeks were faintly flushed with nervous excitement.",
       "tags": []
     },
     {
@@ -316,7 +316,7 @@
       "speaker_en": "",
       "jp": "「では行きましょう。\\n街が我らを待っています」",
       "jp_plain": "「では行きましょう。街が我らを待っています」",
-      "en": "",
+      "en": "\"Then let us be off. The town awaits us.\"",
       "tags": []
     },
     {
@@ -328,7 +328,7 @@
       "speaker_en": "",
       "jp": "彼は満足げに微笑み、馬車へと乗り込んだ。",
       "jp_plain": "彼は満足げに微笑み、馬車へと乗り込んだ。",
-      "en": "",
+      "en": "Smiling with quiet satisfaction, he stepped up into the carriage.",
       "tags": []
     },
     {
@@ -340,7 +340,7 @@
       "speaker_en": "",
       "jp": "……これが[この男,3]ポイマンの領主としての顔。",
       "jp_plain": "……これがこの男の領主としての顔。",
-      "en": "",
+      "en": "...So this was the face Poiman—this man—wore as a lord.",
       "tags": []
     },
     {
@@ -352,7 +352,7 @@
       "speaker_en": "",
       "jp": "私が初めて見る、この男の一面。",
       "jp_plain": "私が初めて見る、この男の一面。",
-      "en": "",
+      "en": "A side of him I was seeing for the very first time.",
       "tags": []
     },
     {
@@ -364,7 +364,7 @@
       "speaker_en": "",
       "jp": "「（%p-1;%fＭＳ ゴシック;――%p;%fuser;思えば私は[この男,3]ポイマンについてなにも知らない）」",
       "jp_plain": "「（――思えば私はこの男についてなにも知らない）」",
-      "en": "",
+      "en": "(—Come to think of it, I know nothing at all about this man, Poiman.)",
       "tags": [
         "%p-1;",
         "%fＭＳ ゴシック;",
@@ -381,7 +381,7 @@
       "speaker_en": "",
       "jp": "「（私が知っているのは、瑠璃川家を%p-1;%fＭＳ ゴシック;――\\n%p;%fuser;お父様たちを追い詰めたという事実のみ）」",
       "jp_plain": "「（私が知っているのは、瑠璃川家を――お父様たちを追い詰めたという事実のみ）」",
-      "en": "",
+      "en": "(All I know is the bare fact that he drove House Rurikawa—\\nthat he drove my father and mother into a corner.)",
       "tags": [
         "%p-1;",
         "%fＭＳ ゴシック;",
@@ -398,7 +398,7 @@
       "speaker_en": "",
       "jp": "「（いったい、この男はどんな風に領地を治め、\\nそこに住む人々と接しているのだろうか）」",
       "jp_plain": "「（いったい、この男はどんな風に領地を治め、そこに住む人々と接しているのだろうか）」",
-      "en": "",
+      "en": "(How on earth does he govern his domain, and how does he treat the people who live here?)",
       "tags": []
     },
     {
@@ -410,7 +410,7 @@
       "speaker_en": "",
       "jp": "「（本当に領主として優れた人物なのか……）」",
       "jp_plain": "「（本当に領主として優れた人物なのか……）」",
-      "en": "",
+      "en": "(Is he truly a capable lord...?)",
       "tags": []
     },
     {
@@ -422,7 +422,7 @@
       "speaker_en": "",
       "jp": "例え、[この男,3]ポイマンが表向きでは\\n善良な顔で領民たちを魅了していたとしても%p-1;%fＭＳ ゴシック;――",
       "jp_plain": "例え、この男が表向きでは善良な顔で領民たちを魅了していたとしても――",
-      "en": "",
+      "en": "Even if Poiman—this man—charmed his subjects behind a benevolent public mask—",
       "tags": [
         "%p-1;",
         "%fＭＳ ゴシック;"
@@ -437,7 +437,7 @@
       "speaker_en": "",
       "jp": "領主としての手腕には、純粋に興味があった。",
       "jp_plain": "領主としての手腕には、純粋に興味があった。",
-      "en": "",
+      "en": "I felt a genuine curiosity to witness his skill as a ruler.",
       "tags": []
     },
     {
@@ -449,7 +449,7 @@
       "speaker_en": "",
       "jp": "「君たちも乗りなさい」",
       "jp_plain": "「君たちも乗りなさい」",
-      "en": "",
+      "en": "\"You girls get in as well.\"",
       "tags": []
     },
     {
@@ -461,7 +461,7 @@
       "speaker_en": "",
       "jp": "「……よいのですか？\\n私たちの身分はただのメイドです。私はハウスメイドで」",
       "jp_plain": "「……よいのですか？私たちの身分はただのメイドです。私はハウスメイドで」",
-      "en": "",
+      "en": "\"...Are you certain? We are merely maids—I am only a housemaid.\"",
       "tags": []
     },
     {
@@ -473,7 +473,7 @@
       "speaker_en": "",
       "jp": "主と同じ馬車に乗れるのは、女主人に仕える[レディーズメイド,1]侍女だ。誰一人そんな階級ではない。身分が違う。",
       "jp_plain": "主と同じ馬車に乗れるのは、女主人に仕えるレディーズメイドだ。誰一人そんな階級ではない。身分が違う。",
-      "en": "",
+      "en": "Only a lady's maid serving the mistress of the house could ride in the same carriage as her employer. Not one of us held such rank. Our station was wholly different.",
       "tags": []
     },
     {
@@ -485,7 +485,7 @@
       "speaker_en": "",
       "jp": "「同道するなら、君たちを[ヴァレット,1]従僕と見做せばいいのです。その分、仕事はしなさい」",
       "jp_plain": "「同道するなら、君たちをヴァレットと見做せばいいのです。その分、仕事はしなさい」",
-      "en": "",
+      "en": "\"If you accompany me, I need only regard you as valets. Just be sure you earn your keep.\"",
       "tags": []
     },
     {
@@ -497,7 +497,7 @@
       "speaker_en": "",
       "jp": "「誰かに見とがめられたら、ポイマン様に非難が！」",
       "jp_plain": "「誰かに見とがめられたら、ポイマン様に非難が！」",
-      "en": "",
+      "en": "\"If someone were to take notice, it would invite criticism upon you, Lord Poiman!\"",
       "tags": []
     },
     {
@@ -509,7 +509,7 @@
       "speaker_en": "",
       "jp": "「私の領地で、私に文句を言う者がどこにいますか？\\n第一、いつも一緒に行ってるんですよ、ねジリアン」",
       "jp_plain": "「私の領地で、私に文句を言う者がどこにいますか？第一、いつも一緒に行ってるんですよ、ねジリアン」",
-      "en": "",
+      "en": "\"Where in my own domain is there anyone who would dare complain to me? Besides, they always come along—isn't that right, Jillian?\"",
       "tags": []
     },
     {
@@ -521,7 +521,7 @@
       "speaker_en": "",
       "jp": "めちゃくちゃなことをしている……。主とはいえ、横紙破りにもほどがある。",
       "jp_plain": "めちゃくちゃなことをしている……。主とはいえ、横紙破りにもほどがある。",
-      "en": "",
+      "en": "This was outrageous... Master or not, there was a limit to flouting propriety.",
       "tags": []
     },
     {
@@ -533,7 +533,7 @@
       "speaker_en": "",
       "jp": "そんなに女連れを見せびらかしたいの？　僭越なメイドがいると思わせたいの？",
       "jp_plain": "そんなに女連れを見せびらかしたいの？　僭越なメイドがいると思わせたいの？",
-      "en": "",
+      "en": "Did he want to flaunt a retinue of women so badly? Did he want people thinking his maids were presumptuous upstarts?",
       "tags": []
     },
     {
@@ -545,7 +545,7 @@
       "speaker_en": "",
       "jp": "でも仕方がない。私はその背に従いながら、領地での彼の、動向を見守ることにした。",
       "jp_plain": "でも仕方がない。私はその背に従いながら、領地での彼の、動向を見守ることにした。",
-      "en": "",
+      "en": "Yet I had no choice. Following behind him, I resolved to keep close watch on how he conducted himself across his territory.",
       "tags": []
     },
     {
@@ -557,7 +557,7 @@
       "speaker_en": "",
       "jp": "街路に一歩踏み入れると、\\n熱気と喧騒が波のように押し寄せてきた。",
       "jp_plain": "街路に一歩踏み入れると、熱気と喧騒が波のように押し寄せてきた。",
-      "en": "",
+      "en": "The moment we entered the town streets, a wave of heat and clamor washed over us.",
       "tags": []
     },
     {
@@ -569,7 +569,7 @@
       "speaker_en": "",
       "jp": "石畳の両脇には、果実を山と積んだ籠。",
       "jp_plain": "石畳の両脇には、果実を山と積んだ籠。",
-      "en": "",
+      "en": "Baskets piled high with fruit lined both sides of the cobblestones.",
       "tags": []
     },
     {
@@ -581,7 +581,7 @@
       "speaker_en": "",
       "jp": "色鮮やかな布を吊り下げた店。",
       "jp_plain": "色鮮やかな布を吊り下げた店。",
-      "en": "",
+      "en": "Shops hung vivid bolts of cloth from their eaves.",
       "tags": []
     },
     {
@@ -593,7 +593,7 @@
       "speaker_en": "",
       "jp": "陶器を並べ、値を叫ぶ行商人。",
       "jp_plain": "陶器を並べ、値を叫ぶ行商人。",
-      "en": "",
+      "en": "Peddlers laid out rows of pottery and shouted their prices.",
       "tags": []
     },
     {
@@ -605,7 +605,7 @@
       "speaker_en": "",
       "jp": "鼻を突く香辛料の刺激的な匂いに、\\n焼き菓子の甘い香り%p-1;%fＭＳ ゴシック;――",
       "jp_plain": "鼻を突く香辛料の刺激的な匂いに、焼き菓子の甘い香り――",
-      "en": "",
+      "en": "The sharp sting of spices mingled with the sweet aroma of freshly baked pastries—",
       "tags": [
         "%p-1;",
         "%fＭＳ ゴシック;"
@@ -620,7 +620,7 @@
       "speaker_en": "",
       "jp": "雑多なすべてが渦を巻く。",
       "jp_plain": "雑多なすべてが渦を巻く。",
-      "en": "",
+      "en": "A chaotic medley of sights and scents swirled all around us.",
       "tags": []
     },
     {
@@ -632,7 +632,7 @@
       "speaker_en": "",
       "jp": "子供たちが追いかけっこをし、笑い声を上げる。",
       "jp_plain": "子供たちが追いかけっこをし、笑い声を上げる。",
-      "en": "",
+      "en": "Children chased one another, peals of laughter ringing out.",
       "tags": []
     },
     {
@@ -644,7 +644,7 @@
       "speaker_en": "",
       "jp": "荷馬車が石畳を軋ませ、\\n絶え間なく商人たちの声で賑わっている。",
       "jp_plain": "荷馬車が石畳を軋ませ、絶え間なく商人たちの声で賑わっている。",
-      "en": "",
+      "en": "Carts rattled over the paving stones amid the ceaseless bustle of merchants' cries.",
       "tags": []
     },
     {
@@ -656,7 +656,7 @@
       "speaker_en": "",
       "jp": "「……ここは、市場？」",
       "jp_plain": "「……ここは、市場？」",
-      "en": "",
+      "en": "\"...Is this a market?\"",
       "tags": []
     },
     {
@@ -668,7 +668,7 @@
       "speaker_en": "",
       "jp": "瑠璃川の領地では、市場は特定の日に立つものだった。",
       "jp_plain": "瑠璃川の領地では、市場は特定の日に立つものだった。",
-      "en": "",
+      "en": "Back on the Rurikawa estate, markets were only held on appointed days.",
       "tags": []
     },
     {
@@ -680,7 +680,7 @@
       "speaker_en": "",
       "jp": "「前まで貧民街だったところよ。この辺りは屋台が多いでしょう？　慣れるまで独り歩きなどしない方がいいわ」",
       "jp_plain": "「前まで貧民街だったところよ。この辺りは屋台が多いでしょう？　慣れるまで独り歩きなどしない方がいいわ」",
-      "en": "",
+      "en": "\"This used to be the slums. Notice all the street stalls? You shouldn't walk around here alone until you've grown used to it.\"",
       "tags": []
     },
     {
@@ -692,7 +692,7 @@
       "speaker_en": "",
       "jp": "「（これが！？　街が生きているみたい）」",
       "jp_plain": "「（これが！？　街が生きているみたい）」",
-      "en": "",
+      "en": "(This?! The whole street feels alive!)",
       "tags": []
     },
     {
@@ -704,7 +704,7 @@
       "speaker_en": "",
       "jp": "思わずそう思ってしまうほど、貧民街の印象はない。\\n貧しい身なりでもきちんと働いている。\\nただ寝転がるだけの人もほとんどいない……",
       "jp_plain": "思わずそう思ってしまうほど、貧民街の印象はない。貧しい身なりでもきちんと働いている。ただ寝転がるだけの人もほとんどいない……",
-      "en": "",
+      "en": "So much so that it bore no trace of a slum at all. Even those dressed in humble clothes were hard at work; scarcely anyone lay idle in the gutters...",
       "tags": []
     },
     {
@@ -716,7 +716,7 @@
       "speaker_en": "",
       "jp": "「ね、すごいでしょう？\\nポイマン様が屋台の商売を登録制にして、けど簡単に始められる制度を整えたのよ」",
       "jp_plain": "「ね、すごいでしょう？ポイマン様が屋台の商売を登録制にして、けど簡単に始められる制度を整えたのよ」",
-      "en": "",
+      "en": "\"Amazing, isn't it? Lord Poiman set up a registration system for street stalls—simple enough that anyone can start one right away.\"",
       "tags": []
     },
     {
@@ -728,7 +728,7 @@
       "speaker_en": "",
       "jp": "「本当に貧しい人は、専用の基金からお金を貸りられるの。優しいでしょ？」",
       "jp_plain": "「本当に貧しい人は、専用の基金からお金を貸りられるの。優しいでしょ？」",
-      "en": "",
+      "en": "\"And people who are truly poor can borrow startup money from a special fund. Isn't he kind?\"",
       "tags": []
     },
     {
@@ -740,7 +740,7 @@
       "speaker_en": "",
       "jp": "私の隣に座るジリアンの耳打ちはとても嬉しそうだった。",
       "jp_plain": "私の隣に座るジリアンの耳打ちはとても嬉しそうだった。",
-      "en": "",
+      "en": "Seated beside me, Jillian leaned in to whisper with unmistakable pride.",
       "tags": []
     },
     {
@@ -752,7 +752,7 @@
       "speaker_en": "",
       "jp": "「ジリアン君が言うより私は厳しいですよ。借り逃げは許さないし、不定期に警察の巡回もさせています」",
       "jp_plain": "「ジリアン君が言うより私は厳しいですよ。借り逃げは許さないし、不定期に警察の巡回もさせています」",
-      "en": "",
+      "en": "\"I am stricter than Jillian makes me sound. I don't tolerate defaulters, and I have the constabulary run irregular patrols through the district.\"",
       "tags": []
     },
     {
@@ -764,7 +764,7 @@
       "speaker_en": "",
       "jp": "ぽわぽわした髪の女の子は、ポイマンに名を呼ばれると頬を赤らめた。",
       "jp_plain": "ぽわぽわした髪の女の子は、ポイマンに名を呼ばれると頬を赤らめた。",
-      "en": "",
+      "en": "The girl with the fluffy hair blushed bright red the moment Poiman spoke her name.",
       "tags": []
     },
     {
@@ -776,7 +776,7 @@
       "speaker_en": "",
       "jp": "「屋台は、小さな商売を開始するのにもってこいです」",
       "jp_plain": "「屋台は、小さな商売を開始するのにもってこいです」",
-      "en": "",
+      "en": "\"Street stalls are ideal for launching a small venture.\"",
       "tags": []
     },
     {
@@ -788,7 +788,7 @@
       "speaker_en": "",
       "jp": "「ここで始まった商店の中から才ある人物が出現する。万が一、失敗してもやり直しがききやすい」",
       "jp_plain": "「ここで始まった商店の中から才ある人物が出現する。万が一、失敗してもやり直しがききやすい」",
-      "en": "",
+      "en": "\"From the shops that take root here, genuine talent eventually emerges. And even if someone fails, it's easy enough to get back up and try again.\"",
       "tags": []
     },
     {
@@ -800,7 +800,7 @@
       "speaker_en": "",
       "jp": "誰に言うともなく、ポイマンはそう口にした。",
       "jp_plain": "誰に言うともなく、ポイマンはそう口にした。",
-      "en": "",
+      "en": "Poiman murmured this as though speaking to no one in particular.",
       "tags": []
     },
     {
@@ -812,7 +812,7 @@
       "speaker_en": "",
       "jp": "……私は、故郷でお母さまの慈善活動を手伝ったことはあるけれど、貧民街でこんな活気を感じた覚えはなかった。",
       "jp_plain": "……私は、故郷でお母さまの慈善活動を手伝ったことはあるけれど、貧民街でこんな活気を感じた覚えはなかった。",
-      "en": "",
+      "en": "...I had helped my mother with her charitable work back home, yet I could not recall ever sensing such vitality in a poor quarter.",
       "tags": []
     },
     {
@@ -824,7 +824,7 @@
       "speaker_en": "",
       "jp": "やがて馬車は渋滞につかまった。\\nポイマンの馬車を見つけた人々が道路を詰まらせたのだ。",
       "jp_plain": "やがて馬車は渋滞につかまった。ポイマンの馬車を見つけた人々が道路を詰まらせたのだ。",
-      "en": "",
+      "en": "Before long, the carriage slowed to a crawl. Recognizing Poiman's coach, crowds of townsfolk had thronged into the road.",
       "tags": []
     },
     {
@@ -836,7 +836,7 @@
       "speaker_en": "",
       "jp": "「ポイマン様！\\n新しい道路のおかげで商売が楽になりました！」",
       "jp_plain": "「ポイマン様！新しい道路のおかげで商売が楽になりました！」",
-      "en": "",
+      "en": "\"Lord Poiman! Thanks to the new road, business has never been easier!\"",
       "tags": []
     },
     {
@@ -848,7 +848,7 @@
       "speaker_en": "",
       "jp": "「それは何より。\\nですがね、ここに道路を引きたいと言い出したのは皆さんですよ？　額に汗して工事をしたのも皆さんだ」",
       "jp_plain": "「それは何より。ですがね、ここに道路を引きたいと言い出したのは皆さんですよ？　額に汗して工事をしたのも皆さんだ」",
-      "en": "",
+      "en": "\"I am glad to hear it. Mind you, it was all of you who asked to have this road laid, wasn't it? And it was by the sweat of your own brows that it was built.\"",
       "tags": []
     },
     {
@@ -860,7 +860,7 @@
       "speaker_en": "",
       "jp": "「素晴らしいのはここの皆さんだ。\\n私は皆さんの活気が嬉しいですよ」",
       "jp_plain": "「素晴らしいのはここの皆さんだ。私は皆さんの活気が嬉しいですよ」",
-      "en": "",
+      "en": "\"The credit belongs to everyone here. Your energy gladdens my heart.\"",
       "tags": []
     },
     {
@@ -872,7 +872,7 @@
       "speaker_en": "",
       "jp": "ポイマンの姿を見るなりに、\\n商人たちは自然と頭を下げ、感謝の言葉を口にする。",
       "jp_plain": "ポイマンの姿を見るなりに、商人たちは自然と頭を下げ、感謝の言葉を口にする。",
-      "en": "",
+      "en": "The moment they caught sight of Poiman, the merchants instinctively bowed their heads and poured out their thanks.",
       "tags": []
     },
     {
@@ -884,7 +884,7 @@
       "speaker_en": "",
       "jp": "その様子に、ポイマンは窓越しでも穏やかな声で応対する。\\nしかも、住民への称賛を欠かさない。\\n荷運びらしい逞しい男たちも、嬉しげに胸を張った。",
       "jp_plain": "その様子に、ポイマンは窓越しでも穏やかな声で応対する。しかも、住民への称賛を欠かさない。荷運びらしい逞しい男たちも、嬉しげに胸を張った。",
-      "en": "",
+      "en": "Poiman answered them through the carriage window in a calm, gracious tone—never forgetting to turn the praise back onto the townsfolk themselves. Even brawny porters puffed out their chests with pride.",
       "tags": []
     },
     {
@@ -896,7 +896,7 @@
       "speaker_en": "",
       "jp": "「諸君、すまないが道を空けてくれないかな。\\n他にも行くところが沢山あるんだ」",
       "jp_plain": "「諸君、すまないが道を空けてくれないかな。他にも行くところが沢山あるんだ」",
-      "en": "",
+      "en": "\"Good people, forgive me, but might you clear the way? I still have many places to visit today.\"",
       "tags": []
     },
     {
@@ -908,7 +908,7 @@
       "speaker_en": "",
       "jp": "皆がニコニコ笑顔で道を譲った。\\n帽子をかぶった男たちは馬車に向かって脱帽した。",
       "jp_plain": "皆がニコニコ笑顔で道を譲った。帽子をかぶった男たちは馬車に向かって脱帽した。",
-      "en": "",
+      "en": "Everyone parted with beaming smiles. Men in caps doffed their hats toward the carriage.",
       "tags": []
     },
     {
@@ -920,7 +920,7 @@
       "speaker_en": "",
       "jp": "「ポイマン様、これを受け取って！」",
       "jp_plain": "「ポイマン様、これを受け取って！」",
-      "en": "",
+      "en": "\"Lord Poiman, please take these!\"",
       "tags": []
     },
     {
@@ -932,7 +932,7 @@
       "speaker_en": "",
       "jp": "女たちは……老いも若きも、どこからか買ってきた花や果物を馬車に向かって捧げた。私たちはそれを受け取るのが仕事になった。",
       "jp_plain": "女たちは……老いも若きも、どこからか買ってきた花や果物を馬車に向かって捧げた。私たちはそれを受け取るのが仕事になった。",
-      "en": "",
+      "en": "Women—young and old alike—held up flowers and fruit they had bought somewhere, offering them toward the carriage. Receiving their gifts quickly became our job.",
       "tags": []
     },
     {
@@ -944,7 +944,7 @@
       "speaker_en": "",
       "jp": "「ポイマン様いつもこう。外に出るとお菓子や果物をもらうの」",
       "jp_plain": "「ポイマン様いつもこう。外に出るとお菓子や果物をもらうの」",
-      "en": "",
+      "en": "\"It's always like this for Lord Poiman. Every time he goes out, people press sweets and fruit into his hands.\"",
       "tags": []
     },
     {
@@ -956,7 +956,7 @@
       "speaker_en": "",
       "jp": "誰からも信頼され、愛される領主。\\n男たちは敬愛し、女たちは情熱の籠った眼差しで見つめる。",
       "jp_plain": "誰からも信頼され、愛される領主。男たちは敬愛し、女たちは情熱の籠った眼差しで見つめる。",
-      "en": "",
+      "en": "A lord trusted and beloved by all. The men looked upon him with deep respect; the women gazed at him with fervent devotion.",
       "tags": []
     },
     {
@@ -968,7 +968,7 @@
       "speaker_en": "",
       "jp": "「（……私も、なにも知らなければ、\\n彼らと同じようにポイマンを信頼していたはずだ）」",
       "jp_plain": "「（……私も、なにも知らなければ、彼らと同じようにポイマンを信頼していたはずだ）」",
-      "en": "",
+      "en": "(...If I knew nothing either, I would surely trust Poiman just as they do.)",
       "tags": []
     },
     {
@@ -980,7 +980,7 @@
       "speaker_en": "",
       "jp": "「（だけど%p-1;%fＭＳ ゴシック;――%p;%fuser;私はあの男の本性を知っている）」",
       "jp_plain": "「（だけど――私はあの男の本性を知っている）」",
-      "en": "",
+      "en": "(And yet—I know that man's true nature.)",
       "tags": [
         "%p-1;",
         "%fＭＳ ゴシック;",
@@ -997,7 +997,7 @@
       "speaker_en": "",
       "jp": "「すごい人ですね……\\n今日は何かのお祭りでしょうか？」",
       "jp_plain": "「すごい人ですね……今日は何かのお祭りでしょうか？」",
-      "en": "",
+      "en": "\"What a crowd... Is there some sort of festival today?\"",
       "tags": []
     },
     {
@@ -1009,7 +1009,7 @@
       "speaker_en": "",
       "jp": "道が開けても、見渡す限りの笑顔と声援。\\n馬車は相変わらずカタツムリの速度で進む。",
       "jp_plain": "道が開けても、見渡す限りの笑顔と声援。馬車は相変わらずカタツムリの速度で進む。",
-      "en": "",
+      "en": "Even after the road cleared, smiles and cheers stretched as far as the eye could see. Our carriage still crept along at a snail's pace.",
       "tags": []
     },
     {
@@ -1021,7 +1021,7 @@
       "speaker_en": "",
       "jp": "あまりの熱気に、面食らう私に、ジリアンが笑顔で説明してくれた。",
       "jp_plain": "あまりの熱気に、面食らう私に、ジリアンが笑顔で説明してくれた。",
-      "en": "",
+      "en": "Seeing me stunned by the sheer fervor, Jillian explained with a bright smile.",
       "tags": []
     },
     {
@@ -1033,7 +1033,7 @@
       "speaker_en": "",
       "jp": "「違うのよ、瑠璃川さん。\\nポイマン様が来られたから、人が集まっているの！」",
       "jp_plain": "「違うのよ、瑠璃川さん。ポイマン様が来られたから、人が集まっているの！」",
-      "en": "",
+      "en": "\"No, Miss Rurikawa! People are gathering because Lord Poiman came!\"",
       "tags": []
     },
     {
@@ -1045,7 +1045,7 @@
       "speaker_en": "",
       "jp": "「視察の日はいつもこう。\\n通り全体が祝祭みたいに賑やかになるのよ」",
       "jp_plain": "「視察の日はいつもこう。通り全体が祝祭みたいに賑やかになるのよ」",
-      "en": "",
+      "en": "\"Inspection days are always like this. The whole avenue turns as lively as a festival!\"",
       "tags": []
     },
     {
@@ -1057,7 +1057,7 @@
       "speaker_en": "",
       "jp": "まるで自分のことのように、彼女は胸を張って熱弁する。",
       "jp_plain": "まるで自分のことのように、彼女は胸を張って熱弁する。",
-      "en": "",
+      "en": "She puffed out her chest and spoke with passionate pride, as though it were her own triumph.",
       "tags": []
     },
     {
@@ -1069,7 +1069,7 @@
       "speaker_en": "",
       "jp": "「…………」",
       "jp_plain": "「…………」",
-      "en": "",
+      "en": "\".........\"",
       "tags": []
     },
     {
@@ -1081,7 +1081,7 @@
       "speaker_en": "",
       "jp": "「私、前はあっち側だったの。今お手伝いできるのがなんだか嬉しい」",
       "jp_plain": "「私、前はあっち側だったの。今お手伝いできるのがなんだか嬉しい」",
-      "en": "",
+      "en": "\"I used to be out there in the crowd myself. Being able to help him now just makes me so happy.\"",
       "tags": []
     },
     {
@@ -1093,7 +1093,7 @@
       "speaker_en": "",
       "jp": "胸の奥がざわめく。",
       "jp_plain": "胸の奥がざわめく。",
-      "en": "",
+      "en": "An uneasy tremor stirred deep in my chest.",
       "tags": []
     },
     {
@@ -1105,7 +1105,7 @@
       "speaker_en": "",
       "jp": "きっと、彼女はまだ、ポイマンから教育を受けてない。",
       "jp_plain": "きっと、彼女はまだ、ポイマンから教育を受けてない。",
-      "en": "",
+      "en": "She surely had not yet undergone Poiman's 'education.'",
       "tags": []
     },
     {
@@ -1117,7 +1117,7 @@
       "speaker_en": "",
       "jp": "だからこそ、[　　　あ]ポ[　　　の]イ[　　　男]マンを心から立派な領主だと、尊敬し、慕うことができるのだ。",
       "jp_plain": "だからこそ、あの男ンを心から立派な領主だと、尊敬し、慕うことができるのだ。",
-      "en": "",
+      "en": "That was why she could sincerely admire and adore that man—Poiman—as a noble lord.",
       "tags": []
     },
     {
@@ -1129,7 +1129,7 @@
       "speaker_en": "",
       "jp": "それは、この街の人々も同じ。",
       "jp_plain": "それは、この街の人々も同じ。",
-      "en": "",
+      "en": "The same held true for the people of this town.",
       "tags": []
     },
     {
@@ -1141,7 +1141,7 @@
       "speaker_en": "",
       "jp": "私の家族にした悪意ある仕打ちを、\\n私の肉体にした行為を、\\n知らないからこそ、ポイマンに信頼できるのだ。",
       "jp_plain": "私の家族にした悪意ある仕打ちを、私の肉体にした行為を、知らないからこそ、ポイマンに信頼できるのだ。",
-      "en": "",
+      "en": "It was only because they knew nothing of the malice he had inflicted upon my family—nothing of what he had done to my body—that they could place their faith in him.",
       "tags": []
     },
     {
@@ -1153,7 +1153,7 @@
       "speaker_en": "",
       "jp": "幾つか通りを曲がった時、通りの一角から、\\n焼きたてのパンの香ばしい匂いが漂ってきた。\\nポイマンは馬車の壁を叩いた。",
       "jp_plain": "幾つか通りを曲がった時、通りの一角から、焼きたてのパンの香ばしい匂いが漂ってきた。ポイマンは馬車の壁を叩いた。",
-      "en": "",
+      "en": "After we turned down several lanes, the rich aroma of freshly baked bread drifted from a street corner. Poiman rapped against the carriage wall.",
       "tags": []
     },
     {
@@ -1165,7 +1165,7 @@
       "speaker_en": "",
       "jp": "「停めてください。少し出たい」",
       "jp_plain": "「停めてください。少し出たい」",
-      "en": "",
+      "en": "\"Stop here, please. I'd like to step out for a moment.\"",
       "tags": []
     },
     {
@@ -1177,7 +1177,7 @@
       "speaker_en": "",
       "jp": "パン屋の前には子供たちが列をなし、\\n女将が笑顔で、湯気が立つパンを手渡していた。",
       "jp_plain": "パン屋の前には子供たちが列をなし、女将が笑顔で、湯気が立つパンを手渡していた。",
-      "en": "",
+      "en": "Outside the bakery, children stood in line while the baker's wife beamed and handed out steaming loaves.",
       "tags": []
     },
     {
@@ -1189,7 +1189,7 @@
       "speaker_en": "",
       "jp": "全粒粉の中まで茶色いパンだろう。貧しい人たちの食べるもの。",
       "jp_plain": "全粒粉の中まで茶色いパンだろう。貧しい人たちの食べるもの。",
-      "en": "",
+      "en": "Brown all the way through—coarse whole-wheat bread. The fare of the poor.",
       "tags": []
     },
     {
@@ -1201,7 +1201,7 @@
       "speaker_en": "",
       "jp": "「あれぇ？　ひょっとしてポイマン様？」",
       "jp_plain": "「あれぇ？　ひょっとしてポイマン様？」",
-      "en": "",
+      "en": "\"Hey, wait a sec! Are you Lord Poiman?!\"",
       "tags": []
     },
     {
@@ -1213,7 +1213,7 @@
       "speaker_en": "",
       "jp": "汚い服の子供が気付いた。私なら少したじろいでしまう様子は、貧しさを物語っていた。",
       "jp_plain": "汚い服の子供が気付いた。私なら少したじろいでしまう様子は、貧しさを物語っていた。",
-      "en": "",
+      "en": "A child in grimy clothes noticed him first. The child's ragged appearance—the sort that might have made me hesitate—spoke plainly of poverty.",
       "tags": []
     },
     {
@@ -1225,7 +1225,7 @@
       "speaker_en": "",
       "jp": "ポイマンは、そんな子供たちに囲まれても動じず、腰をかがめた。",
       "jp_plain": "ポイマンは、そんな子供たちに囲まれても動じず、腰をかがめた。",
-      "en": "",
+      "en": "Unfazed even as the children swarmed around him, Poiman crouched down to their eye level.",
       "tags": []
     },
     {
@@ -1237,7 +1237,7 @@
       "speaker_en": "",
       "jp": "「ポイマンですよ。君たち、どの辺の子ですか？」",
       "jp_plain": "「ポイマンですよ。君たち、どの辺の子ですか？」",
-      "en": "",
+      "en": "\"I am indeed Poiman. And which neighborhood do you all live in?\"",
       "tags": []
     },
     {
@@ -1249,7 +1249,7 @@
       "speaker_en": "",
       "jp": "「俺らねー、あっちに住んでる！」",
       "jp_plain": "「俺らねー、あっちに住んでる！」",
-      "en": "",
+      "en": "\"We live over that way!\"",
       "tags": []
     },
     {
@@ -1261,7 +1261,7 @@
       "speaker_en": "",
       "jp": "指さした先は小さな窓が並ぶ集合住宅だ。\\n下町の子供たちはこういうものなのだろうか。",
       "jp_plain": "指さした先は小さな窓が並ぶ集合住宅だ。下町の子供たちはこういうものなのだろうか。",
-      "en": "",
+      "en": "The child pointed toward a row of tenements lined with tiny windows. Was this how children of the lower town always were?",
       "tags": []
     },
     {
@@ -1273,7 +1273,7 @@
       "speaker_en": "",
       "jp": "「ポイマン様！　おかげで粉の供給も安定してます！\\n子供たちにお腹いっぱい食べさせられますよ！」",
       "jp_plain": "「ポイマン様！　おかげで粉の供給も安定してます！子供たちにお腹いっぱい食べさせられますよ！」",
-      "en": "",
+      "en": "\"Lord Poiman! Thanks to you, our flour supply is steady as a rock! We can finally feed these kids until their bellies are full!\"",
       "tags": []
     },
     {
@@ -1285,7 +1285,7 @@
       "speaker_en": "",
       "jp": "女将は頬を紅潮させ、声を弾ませて感謝の言葉を述べた。",
       "jp_plain": "女将は頬を紅潮させ、声を弾ませて感謝の言葉を述べた。",
-      "en": "",
+      "en": "Flushed with delight, the baker's wife voiced her gratitude in a buoyant voice.",
       "tags": []
     },
     {
@@ -1297,7 +1297,7 @@
       "speaker_en": "",
       "jp": "「それは良かった。元気な子供たちほど素晴らしいものはありませんからね」",
       "jp_plain": "「それは良かった。元気な子供たちほど素晴らしいものはありませんからね」",
-      "en": "",
+      "en": "\"That is wonderful to hear. Nothing is finer than seeing children healthy and full of life.\"",
       "tags": []
     },
     {
@@ -1309,7 +1309,7 @@
       "speaker_en": "",
       "jp": "ポイマンは笑顔で答えると、\\nパンを抱えて元気に走り回る子供たちを見つめた。",
       "jp_plain": "ポイマンは笑顔で答えると、パンを抱えて元気に走り回る子供たちを見つめた。",
-      "en": "",
+      "en": "Answering with a warm smile, Poiman watched the children scamper about cheerfully with loaves hugged to their chests.",
       "tags": []
     },
     {
@@ -1321,7 +1321,7 @@
       "speaker_en": "",
       "jp": "「ポイマン様もパン買って帰りなよ！　うめーから！」",
       "jp_plain": "「ポイマン様もパン買って帰りなよ！　うめーから！」",
-      "en": "",
+      "en": "\"You should buy a loaf too, Lord Poiman! It's super tasty!\"",
       "tags": []
     },
     {
@@ -1333,7 +1333,7 @@
       "speaker_en": "",
       "jp": "「そうか、じゃあ女将、私にもパンひとつ。お代は？」",
       "jp_plain": "「そうか、じゃあ女将、私にもパンひとつ。お代は？」",
-      "en": "",
+      "en": "\"Is that so? Then madam, one loaf for me as well. How much do I owe you?\"",
       "tags": []
     },
     {
@@ -1345,7 +1345,7 @@
       "speaker_en": "",
       "jp": "「お代取るなんて！　ひとつと言わずお持ちください！」",
       "jp_plain": "「お代取るなんて！　ひとつと言わずお持ちください！」",
-      "en": "",
+      "en": "\"As if I'd ever take your money! Don't stop at one—please take as many as you like!\"",
       "tags": []
     },
     {
@@ -1357,7 +1357,7 @@
       "speaker_en": "",
       "jp": "無邪気な笑い声が響く、微笑ましい光景に、\\n通りすがりの大人たちもつられて笑っていた。",
       "jp_plain": "無邪気な笑い声が響く、微笑ましい光景に、通りすがりの大人たちもつられて笑っていた。",
-      "en": "",
+      "en": "It was a heartwarming scene filled with innocent laughter, and passing adults found themselves smiling along.",
       "tags": []
     },
     {
@@ -1369,7 +1369,7 @@
       "speaker_en": "",
       "jp": "……心温まる光景のはずなのに、どうしてだろう。",
       "jp_plain": "……心温まる光景のはずなのに、どうしてだろう。",
-      "en": "",
+      "en": "...It should have been a touching sight. Why, then?",
       "tags": []
     },
     {
@@ -1381,7 +1381,7 @@
       "speaker_en": "",
       "jp": "私だけが目の前の光景を、素直に賞賛出来なかった。",
       "jp_plain": "私だけが目の前の光景を、素直に賞賛出来なかった。",
-      "en": "",
+      "en": "Why was I the only one who could not bring myself to praise it wholeheartedly?",
       "tags": []
     },
     {
@@ -1393,7 +1393,7 @@
       "speaker_en": "",
       "jp": "「見たでしょ、瑠璃川さん。\\n子供たちにもあんなに気さくに……あんな領主さま、他にいる？」",
       "jp_plain": "「見たでしょ、瑠璃川さん。子供たちにもあんなに気さくに……あんな領主さま、他にいる？」",
-      "en": "",
+      "en": "\"Did you see that, Miss Rurikawa? So warm and easy even with the children... Is there another lord like him anywhere?\"",
       "tags": []
     },
     {
@@ -1405,7 +1405,7 @@
       "speaker_en": "",
       "jp": "ジリアンはうっすら涙ぐんでいるように見えた。",
       "jp_plain": "ジリアンはうっすら涙ぐんでいるように見えた。",
-      "en": "",
+      "en": "Jillian's eyes looked faintly misty with tears.",
       "tags": []
     },
     {
@@ -1417,7 +1417,7 @@
       "speaker_en": "",
       "jp": "「麦の値段もね、なるべく変わらないようにって。\\n大凶作の年、ポイマン様、身銭を切ってみんなを食べさせたの」",
       "jp_plain": "「麦の値段もね、なるべく変わらないようにって。大凶作の年、ポイマン様、身銭を切ってみんなを食べさせたの」",
-      "en": "",
+      "en": "\"He works so hard to keep the price of grain steady, too. During the year of the great famine, Lord Poiman spent his own fortune to keep everyone fed.\"",
       "tags": []
     },
     {
@@ -1429,7 +1429,7 @@
       "speaker_en": "",
       "jp": "「…………」",
       "jp_plain": "「…………」",
-      "en": "",
+      "en": "\".........\"",
       "tags": []
     },
     {
@@ -1441,7 +1441,7 @@
       "speaker_en": "",
       "jp": "「この街じゃ、石の粉や木屑みたいな混ぜ物でパンを増量したことはないの。ポイマン様が禁じてからは」",
       "jp_plain": "「この街じゃ、石の粉や木屑みたいな混ぜ物でパンを増量したことはないの。ポイマン様が禁じてからは」",
-      "en": "",
+      "en": "\"In this town, nobody pads out bread with chalk dust or sawdust anymore—not since Lord Poiman outlawed it.\"",
       "tags": []
     },
     {
@@ -1453,7 +1453,7 @@
       "speaker_en": "",
       "jp": "なんと答えたらいいのだろう。\\n確かにお父さまやお母さまは違っていたけれど、\\n他にも絶対いたはず。瑠璃川にだって。",
       "jp_plain": "なんと答えたらいいのだろう。確かにお父さまやお母さまは違っていたけれど、他にも絶対いたはず。瑠璃川にだって。",
-      "en": "",
+      "en": "How was I supposed to answer? My father and mother had certainly never been like that, yet surely there had been other good lords—even among the Rurikawas.",
       "tags": []
     },
     {
@@ -1465,7 +1465,7 @@
       "speaker_en": "",
       "jp": "たとえば、私のおばあ様はどうだろう。\\n気高く、同時に颯爽とした人だったという、おばあ様ならどうしただろう……。",
       "jp_plain": "たとえば、私のおばあ様はどうだろう。気高く、同時に颯爽とした人だったという、おばあ様ならどうしただろう……。",
-      "en": "",
+      "en": "My grandmother, for instance. Everyone said she had been both noble and spirited—what would she have done...?",
       "tags": []
     },
     {
@@ -1477,7 +1477,7 @@
       "speaker_en": "",
       "jp": "けれど、ジリアンはそれを同調したと思ったのか。\\nあるいは私が感動で言葉を失っていると思ったのか、\\n満足そうに微笑んでいた。",
       "jp_plain": "けれど、ジリアンはそれを同調したと思ったのか。あるいは私が感動で言葉を失っていると思ったのか、満足そうに微笑んでいた。",
-      "en": "",
+      "en": "Yet Jillian—perhaps mistaking my silence for agreement, or believing I was simply moved beyond words—smiled in quiet satisfaction.",
       "tags": []
     },
     {
@@ -1489,7 +1489,7 @@
       "speaker_en": "",
       "jp": "この人にとって、ポイマンは理想の人なのだ。\\nひょっとしたら、私以外の全員にとって。\\n街の人、メイドたち、レイナにとっても。",
       "jp_plain": "この人にとって、ポイマンは理想の人なのだ。ひょっとしたら、私以外の全員にとって。街の人、メイドたち、レイナにとっても。",
-      "en": "",
+      "en": "To her, Poiman was the ideal man. Perhaps he was to everyone except me—the townsfolk, the maids, even Reina.",
       "tags": []
     },
     {
@@ -1501,7 +1501,7 @@
       "speaker_en": "",
       "jp": "「（……この男は、皆が思うような人じゃない）」",
       "jp_plain": "「（……この男は、皆が思うような人じゃない）」",
-      "en": "",
+      "en": "(...This man is not who everyone believes him to be.)",
       "tags": []
     },
     {
@@ -1513,7 +1513,7 @@
       "speaker_en": "",
       "jp": "「（笑顔の裏に、恐ろしい顔を隠している）」",
       "jp_plain": "「（笑顔の裏に、恐ろしい顔を隠している）」",
-      "en": "",
+      "en": "(Behind that gentle smile, he hides a terrifying face.)",
       "tags": []
     },
     {
@@ -1525,7 +1525,7 @@
       "speaker_en": "",
       "jp": "私だけが知っている事実。",
       "jp_plain": "私だけが知っている事実。",
-      "en": "",
+      "en": "A truth known only to me.",
       "tags": []
     },
     {
@@ -1537,7 +1537,7 @@
       "speaker_en": "",
       "jp": "%p-1;%fＭＳ ゴシック;――%p;%fuser;それでも、この街の人たちにとって、\\n[この男,3]ポイマンは紛れもなく素晴らしい領主だ。",
       "jp_plain": "――それでも、この街の人たちにとって、この男は紛れもなく素晴らしい領主だ。",
-      "en": "",
+      "en": "—And yet, to the people of this town, Poiman—this man—was unmistakably a magnificent lord.",
       "tags": [
         "%p-1;",
         "%fＭＳ ゴシック;",

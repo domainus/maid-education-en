@@ -4,7 +4,7 @@
   "source_bin_rel": "_hxv4_hash/0FD3480DDD67B91E/0000013a_EEE1CD3361DD43BFCB2405341A6A0C67B652A1184C9E1ACB484C82F9E9BB9B84.bin",
   "source_json_rel": "_hxv4_hash/0FD3480DDD67B91E/0000013a_EEE1CD3361DD43BFCB2405341A6A0C67B652A1184C9E1ACB484C82F9E9BB9B84.bin.json",
   "scene_title_jp": "三章",
-  "scene_title_en": "",
+  "scene_title_en": "Chapter 3",
   "line_count": 69,
   "entries": [
     {
@@ -16,7 +16,7 @@
       "speaker_en": "",
       "jp": "部屋に戻ると、すでに椿先輩が寝ていた。",
       "jp_plain": "部屋に戻ると、すでに椿先輩が寝ていた。",
-      "en": "",
+      "en": "When I got back to our room, Miss Tsubaki was already fast asleep.",
       "tags": []
     },
     {
@@ -28,7 +28,7 @@
       "speaker_en": "",
       "jp": "頭からブリムも外さず、いけませんと言ってたメイドの服のままで。スカートが皺になるのも気にしてない。",
       "jp_plain": "頭からブリムも外さず、いけませんと言ってたメイドの服のままで。スカートが皺になるのも気にしてない。",
-      "en": "",
+      "en": "She hadn't even taken off her lace headdress, and she was still wearing the maid uniform she always told me not to sleep in—not caring a bit if her skirt got wrinkled.",
       "tags": []
     },
     {
@@ -40,7 +40,7 @@
       "speaker_en": "",
       "jp": "うちのお母さんみたいに腰に手を当てて『だめでしょ！』をするなら今だと思う。\\nけど、それより心配が先に立った。",
       "jp_plain": "うちのお母さんみたいに腰に手を当てて『だめでしょ！』をするなら今だと思う。けど、それより心配が先に立った。",
-      "en": "",
+      "en": "If I were going to put my hands on my hips like Mother and say \"That won't do at all!\", now would be the time. Only, worry hit me first.",
       "tags": []
     },
     {
@@ -52,7 +52,7 @@
       "speaker_en": "",
       "jp": "「珍しい……。\\n椿先輩が着替えないまま、寝てるなんて……」",
       "jp_plain": "「珍しい……。椿先輩が着替えないまま、寝てるなんて……」",
-      "en": "",
+      "en": "\"How unusual... For Miss Tsubaki to fall asleep without even changing...\"",
       "tags": []
     },
     {
@@ -64,7 +64,7 @@
       "speaker_en": "",
       "jp": "「よっぽど疲れたんですね……」",
       "jp_plain": "「よっぽど疲れたんですね……」",
-      "en": "",
+      "en": "\"She must have been completely worn out...\"",
       "tags": []
     },
     {
@@ -76,7 +76,7 @@
       "speaker_en": "",
       "jp": "ご飯、みんな食べちゃったけど、何も食べなくていいのかな。おなか空くよね。",
       "jp_plain": "ご飯、みんな食べちゃったけど、何も食べなくていいのかな。おなか空くよね。",
-      "en": "",
+      "en": "Everyone had already finished supper, so I wondered if she'd be alright without eating anything. She was bound to wake up hungry.",
       "tags": []
     },
     {
@@ -88,7 +88,7 @@
       "speaker_en": "",
       "jp": "今ならまだキッチン担当のみんなもいるだろうし、残ったパンやお肉でサンドイッチ作ってあげようかな。",
       "jp_plain": "今ならまだキッチン担当のみんなもいるだろうし、残ったパンやお肉でサンドイッチ作ってあげようかな。",
-      "en": "",
+      "en": "The kitchen staff should still be around right now—maybe I could make her a sandwich with some leftover bread and meat.",
       "tags": []
     },
     {
@@ -100,7 +100,7 @@
       "speaker_en": "",
       "jp": "……食べに来れないほど寝ちゃうなんて。\\n疲れた理由、私もいっぱいあるけど、先輩のは違う。",
       "jp_plain": "……食べに来れないほど寝ちゃうなんて。疲れた理由、私もいっぱいあるけど、先輩のは違う。",
-      "en": "",
+      "en": "...Sleeping so hard she couldn't even come down for dinner. I had plenty of reasons to feel tired myself, sure, but what happened to Miss Tsubaki was different.",
       "tags": []
     },
     {
@@ -112,7 +112,7 @@
       "speaker_en": "",
       "jp": "まさか……",
       "jp_plain": "まさか……",
-      "en": "",
+      "en": "No way...",
       "tags": []
     },
     {
@@ -124,7 +124,7 @@
       "speaker_en": "",
       "jp": "「や、嫌だ。何想像してるの私！！」",
       "jp_plain": "「や、嫌だ。何想像してるの私！！」",
-      "en": "",
+      "en": "\"N-No! Stop it! What am I even imagining?!\"",
       "tags": []
     },
     {
@@ -136,7 +136,7 @@
       "speaker_en": "",
       "jp": "いくら衝撃的だったとはいえ、椿先輩のあんな、えっと、\\n……想像するなんて……絶対によくない！",
       "jp_plain": "いくら衝撃的だったとはいえ、椿先輩のあんな、えっと、……想像するなんて……絶対によくない！",
-      "en": "",
+      "en": "No matter how shocking it had been, imagining Miss Tsubaki like... um... that was definitely not okay!",
       "tags": []
     },
     {
@@ -148,7 +148,7 @@
       "speaker_en": "",
       "jp": "「うーんダメダメ……本当にダメだってば……」",
       "jp_plain": "「うーんダメダメ……本当にダメだってば……」",
-      "en": "",
+      "en": "\"Nope, nope, nope... seriously, cut it out!\"",
       "tags": []
     },
     {
@@ -160,7 +160,7 @@
       "speaker_en": "",
       "jp": "それに、きっとポイマン様のあの頼み事は、\\n何かの間違い。そう、間違いに決まってる。",
       "jp_plain": "それに、きっとポイマン様のあの頼み事は、何かの間違い。そう、間違いに決まってる。",
-      "en": "",
+      "en": "Besides, that strange request Lord Poiman made had to be some kind of misunderstanding. Yes—it just had to be!",
       "tags": []
     },
     {
@@ -172,7 +172,7 @@
       "speaker_en": "",
       "jp": "ここのところ一人で仕事をすることが多かったから、\\n私、きっと疲れてて……変な幻覚を見えちゃっただけ。",
       "jp_plain": "ここのところ一人で仕事をすることが多かったから、私、きっと疲れてて……変な幻覚を見えちゃっただけ。",
-      "en": "",
+      "en": "I'd been working alone so much lately that I was probably just overtired... and seeing weird hallucinations.",
       "tags": []
     },
     {
@@ -184,7 +184,7 @@
       "speaker_en": "",
       "jp": "……そうだよね？",
       "jp_plain": "……そうだよね？",
-      "en": "",
+      "en": "...Right?",
       "tags": []
     },
     {
@@ -196,7 +196,7 @@
       "speaker_en": "",
       "jp": "「そ、そうだ。\\n眠くならないうちに仕事日誌書かないと」",
       "jp_plain": "「そ、そうだ。眠くならないうちに仕事日誌書かないと」",
-      "en": "",
+      "en": "\"O-Oh, right! I have to write in the work journal before I get sleepy!\"",
       "tags": []
     },
     {
@@ -208,7 +208,7 @@
       "speaker_en": "",
       "jp": "「書くところ見てもらおうと思ったけど、\\n疲れてる先輩を起こすわけにはいかないし、\\nもう書いちゃおう」",
       "jp_plain": "「書くところ見てもらおうと思ったけど、疲れてる先輩を起こすわけにはいかないし、もう書いちゃおう」",
-      "en": "",
+      "en": "\"I wanted her to watch while I wrote it, but I can't wake her up when she's this exhausted, so I'll just go ahead and write it myself.\"",
       "tags": []
     },
     {
@@ -220,7 +220,7 @@
       "speaker_en": "",
       "jp": "すぐにドレッサーに座り、仕事日誌を書き始める。",
       "jp_plain": "すぐにドレッサーに座り、仕事日誌を書き始める。",
-      "en": "",
+      "en": "Sitting down at the dressing table right away, I began writing in the work journal.",
       "tags": []
     },
     {
@@ -232,7 +232,7 @@
       "speaker_en": "",
       "jp": "「ええと、『朝：廊下掃除。朝食後：庭の手入れ。\\n午後はポイマン様の書斎の掃除』」",
       "jp_plain": "「ええと、『朝：廊下掃除。朝食後：庭の手入れ。午後はポイマン様の書斎の掃除』」",
-      "en": "",
+      "en": "\"Let's see... 'Morning: Cleaned the corridors. After breakfast: Tended the garden. Afternoon: Cleaned Lord Poiman's study.'\"",
       "tags": []
     },
     {
@@ -244,7 +244,7 @@
       "speaker_en": "",
       "jp": "突然、あの時の記憶が頭にわっと蘇ってきた。",
       "jp_plain": "突然、あの時の記憶が頭にわっと蘇ってきた。",
-      "en": "",
+      "en": "All at once, the memory of that moment came rushing back into my head.",
       "tags": []
     },
     {
@@ -256,7 +256,7 @@
       "speaker_en": "",
       "jp": "「ひゃう！」",
       "jp_plain": "「ひゃう！」",
-      "en": "",
+      "en": "\"Eep!\"",
       "tags": []
     },
     {
@@ -268,7 +268,7 @@
       "speaker_en": "",
       "jp": "変な声が出ちゃって、慌てて椿先輩を見る。\\n何も気付かないみたいに静かに寝息を立てている。",
       "jp_plain": "変な声が出ちゃって、慌てて椿先輩を見る。何も気付かないみたいに静かに寝息を立てている。",
-      "en": "",
+      "en": "A squeak slipped right out of me, and I whipped around to check on Miss Tsubaki. She breathed softly in her sleep, completely unaware.",
       "tags": []
     },
     {
@@ -280,7 +280,7 @@
       "speaker_en": "",
       "jp": "「（も～う、なんで考えちゃうの～\\n私のバカ。え、えっち）」",
       "jp_plain": "「（も～う、なんで考えちゃうの～私のバカ。え、えっち）」",
-      "en": "",
+      "en": "(Ugh, why do I keep thinking about that?! Stupid, stupid me! S-So perverted!)",
       "tags": []
     },
     {
@@ -292,7 +292,7 @@
       "speaker_en": "",
       "jp": "自分のほっぺたをつまんでみる。ちょっと痛い。反省。",
       "jp_plain": "自分のほっぺたをつまんでみる。ちょっと痛い。反省。",
-      "en": "",
+      "en": "I pinched my own cheek. Ow—that stung a little. Serves me right.",
       "tags": []
     },
     {
@@ -304,7 +304,7 @@
       "speaker_en": "",
       "jp": "「（いくら驚いたからって、いつも親切な椿先輩のことを、\\n変な目で見るなんて絶対にダメなんだから！！）」",
       "jp_plain": "「（いくら驚いたからって、いつも親切な椿先輩のことを、変な目で見るなんて絶対にダメなんだから！！）」",
-      "en": "",
+      "en": "(No matter how startled I was, looking at Miss Tsubaki—who's always so kind to me—in a weird way like that is totally unforgivable!!)",
       "tags": []
     },
     {
@@ -316,7 +316,7 @@
       "speaker_en": "",
       "jp": "……けど、本当にあの光景はいったいなんだったんだろう",
       "jp_plain": "……けど、本当にあの光景はいったいなんだったんだろう",
-      "en": "",
+      "en": "...Still, what on earth had that scene really been?",
       "tags": []
     },
     {
@@ -328,7 +328,7 @@
       "speaker_en": "",
       "jp": "ポイマン様が椿先輩に『机に手をつきなさい』って、\\n不思議な頼みごとをして……。",
       "jp_plain": "ポイマン様が椿先輩に『机に手をつきなさい』って、不思議な頼みごとをして……。",
-      "en": "",
+      "en": "Lord Poiman giving Miss Tsubaki such a strange request—\"Place your hands on the desk\"...",
       "tags": []
     },
     {
@@ -340,7 +340,7 @@
       "speaker_en": "",
       "jp": "それだけじゃない。\\n突然、あんな……椿先輩の服を……めくって\\n胸やお尻を出させるなんて……。",
       "jp_plain": "それだけじゃない。突然、あんな……椿先輩の服を……めくって胸やお尻を出させるなんて……。",
-      "en": "",
+      "en": "And not only that. Suddenly pulling open Miss Tsubaki's dress like that... and flipping up her skirt to bare her chest and bottom...",
       "tags": []
     },
     {
@@ -352,7 +352,7 @@
       "speaker_en": "",
       "jp": "「（あ、あんな恥ずかしいことなんで突然したの？）」",
       "jp_plain": "「（あ、あんな恥ずかしいことなんで突然したの？）」",
-      "en": "",
+      "en": "(Wh-Why would he suddenly do something so embarrassing?!)",
       "tags": []
     },
     {
@@ -364,7 +364,7 @@
       "speaker_en": "",
       "jp": "「（ああゆうことは、その二人っきりのときに、\\n好きな人同士でするんじゃないの？）」",
       "jp_plain": "「（ああゆうことは、その二人っきりのときに、好きな人同士でするんじゃないの？）」",
-      "en": "",
+      "en": "(Aren't things like that supposed to be done in private, between two people who love each other?!)",
       "tags": []
     },
     {
@@ -376,7 +376,7 @@
       "speaker_en": "",
       "jp": "「（あれ、もしかして、二人は恋人……？）」",
       "jp_plain": "「（あれ、もしかして、二人は恋人……？）」",
-      "en": "",
+      "en": "(Wait—could the two of them actually be lovers...?)",
       "tags": []
     },
     {
@@ -388,7 +388,7 @@
       "speaker_en": "",
       "jp": "「（でも、ポイマン様はご主人様で、\\n椿先輩はメイドだし）」",
       "jp_plain": "「（でも、ポイマン様はご主人様で、椿先輩はメイドだし）」",
-      "en": "",
+      "en": "(No, Lord Poiman is the Master, and Miss Tsubaki is a maid...)",
       "tags": []
     },
     {
@@ -400,7 +400,7 @@
       "speaker_en": "",
       "jp": "「（それとも、ポイマン様は……椿先輩のことが……\\n好き、なのかな？）」",
       "jp_plain": "「（それとも、ポイマン様は……椿先輩のことが……好き、なのかな？）」",
-      "en": "",
+      "en": "(Or maybe... Lord Poiman actually... has feelings for Miss Tsubaki?)",
       "tags": []
     },
     {
@@ -412,7 +412,7 @@
       "speaker_en": "",
       "jp": "人気のロマンス小説の一つに、貴族の男性が平民の女性に\\n一目惚れをする物語がある。",
       "jp_plain": "人気のロマンス小説の一つに、貴族の男性が平民の女性に一目惚れをする物語がある。",
-      "en": "",
+      "en": "There was a popular romance novel about a nobleman who fell in love at first sight with a commoner girl.",
       "tags": []
     },
     {
@@ -424,7 +424,7 @@
       "speaker_en": "",
       "jp": "実は二人は幼い頃に出会っていて、運命的な再会をきっかけに、やがて二人の気持ちが通じ合い、結ばれる。",
       "jp_plain": "実は二人は幼い頃に出会っていて、運命的な再会をきっかけに、やがて二人の気持ちが通じ合い、結ばれる。",
-      "en": "",
+      "en": "It turned out they had actually met as children, and after a fateful reunion, their feelings finally reached each other and they were united.",
       "tags": []
     },
     {
@@ -436,7 +436,7 @@
       "speaker_en": "",
       "jp": "素敵って、街の女の子たちの間で流行っていたんだよね。",
       "jp_plain": "素敵って、街の女の子たちの間で流行っていたんだよね。",
-      "en": "",
+      "en": "All the girls in town had raved about how dreamy it was.",
       "tags": []
     },
     {
@@ -448,7 +448,7 @@
       "speaker_en": "",
       "jp": "あ、でも、椿先輩は元貴族だから違うか。",
       "jp_plain": "あ、でも、椿先輩は元貴族だから違うか。",
-      "en": "",
+      "en": "Oh, wait—Miss Tsubaki used to be a noblewoman, so that's a little different.",
       "tags": []
     },
     {
@@ -460,7 +460,7 @@
       "speaker_en": "",
       "jp": "でも、それならもっと、\\n両想いになる可能性があるのかな……。",
       "jp_plain": "でも、それならもっと、両想いになる可能性があるのかな……。",
-      "en": "",
+      "en": "Though wouldn't that make it even more likely for them to be in love with each other...?",
       "tags": []
     },
     {
@@ -472,7 +472,7 @@
       "speaker_en": "",
       "jp": "そうだったら……素敵……。",
       "jp_plain": "そうだったら……素敵……。",
-      "en": "",
+      "en": "If that were true... how wonderful...",
       "tags": []
     },
     {
@@ -484,7 +484,7 @@
       "speaker_en": "",
       "jp": "…………。",
       "jp_plain": "…………。",
-      "en": "",
+      "en": "...",
       "tags": []
     },
     {
@@ -496,7 +496,7 @@
       "speaker_en": "",
       "jp": "ううん、そんなわけない。",
       "jp_plain": "ううん、そんなわけない。",
-      "en": "",
+      "en": "No—that couldn't be it.",
       "tags": []
     },
     {
@@ -508,7 +508,7 @@
       "speaker_en": "",
       "jp": "……だって、あのときの椿先輩……。\\n明らかに苦しそうっていうか……嫌がっていた。",
       "jp_plain": "……だって、あのときの椿先輩……。明らかに苦しそうっていうか……嫌がっていた。",
-      "en": "",
+      "en": "...Because Miss Tsubaki back then... she had clearly looked like she was in pain—like she hated every second of it.",
       "tags": []
     },
     {
@@ -520,7 +520,7 @@
       "speaker_en": "",
       "jp": "ポイマン様の頼みごとをしたときの椿先輩の姿は、\\n全身で苦痛に耐えるみたいに、震えていた気がした。",
       "jp_plain": "ポイマン様の頼みごとをしたときの椿先輩の姿は、全身で苦痛に耐えるみたいに、震えていた気がした。",
-      "en": "",
+      "en": "When she obeyed Lord Poiman's order, her whole body looked like it was trembling, bracing to endure agony.",
       "tags": []
     },
     {
@@ -532,7 +532,7 @@
       "speaker_en": "",
       "jp": "一瞬先輩の目が見えて……ポイマン様を睨んでた。",
       "jp_plain": "一瞬先輩の目が見えて……ポイマン様を睨んでた。",
-      "en": "",
+      "en": "For a split second I had seen her eyes... and she had been glaring right at Lord Poiman.",
       "tags": []
     },
     {
@@ -544,7 +544,7 @@
       "speaker_en": "",
       "jp": "体中の線が、やめてっていうみたいに強張ってて……",
       "jp_plain": "体中の線が、やめてっていうみたいに強張ってて……",
-      "en": "",
+      "en": "Every line of her body had been drawn rigid, practically screaming for him to stop...",
       "tags": []
     },
     {
@@ -556,7 +556,7 @@
       "speaker_en": "",
       "jp": "それに……ポイマン様が言った、『私が代わりに』って……\\nなんだったんだろう？",
       "jp_plain": "それに……ポイマン様が言った、『私が代わりに』って……なんだったんだろう？",
-      "en": "",
+      "en": "And besides... what had Lord Poiman meant when he said \"have Miss Karen take your place\"...?",
       "tags": []
     },
     {
@@ -568,7 +568,7 @@
       "speaker_en": "",
       "jp": "どうして、あそこで私の名前が出たの？",
       "jp_plain": "どうして、あそこで私の名前が出たの？",
-      "en": "",
+      "en": "Why had my name come up right then?",
       "tags": []
     },
     {
@@ -580,7 +580,7 @@
       "speaker_en": "",
       "jp": "もしかして、私……実はどこかでなにか失敗してたのかな？",
       "jp_plain": "もしかして、私……実はどこかでなにか失敗してたのかな？",
-      "en": "",
+      "en": "Wait—had I actually made some terrible mistake somewhere without realizing it?",
       "tags": []
     },
     {
@@ -592,7 +592,7 @@
       "speaker_en": "",
       "jp": "だからポイマン様は私の代わりに椿先輩を叱ったの？",
       "jp_plain": "だからポイマン様は私の代わりに椿先輩を叱ったの？",
-      "en": "",
+      "en": "Was that why Lord Poiman had punished Miss Tsubaki in my stead?",
       "tags": []
     },
     {
@@ -604,7 +604,7 @@
       "speaker_en": "",
       "jp": "「もし、そうだったら……嫌だな……」",
       "jp_plain": "「もし、そうだったら……嫌だな……」",
-      "en": "",
+      "en": "\"If that's why... I'd hate that...\"",
       "tags": []
     },
     {
@@ -616,7 +616,7 @@
       "speaker_en": "",
       "jp": "ポイマン様、もっと優しいと思ってたのに、そういうのはなんだっけ……理不尽？だと思います。",
       "jp_plain": "ポイマン様、もっと優しいと思ってたのに、そういうのはなんだっけ……理不尽？だと思います。",
-      "en": "",
+      "en": "I'd always thought Lord Poiman was so much gentler than that—what's the word for that... unreasonable? That's totally unfair!",
       "tags": []
     },
     {
@@ -628,7 +628,7 @@
       "speaker_en": "",
       "jp": "「椿先輩はなにも悪くないのに、私の代わりに叱られるなんて……。\\n絶対におかしいよね……」",
       "jp_plain": "「椿先輩はなにも悪くないのに、私の代わりに叱られるなんて……。絶対におかしいよね……」",
-      "en": "",
+      "en": "\"Miss Tsubaki didn't do anything wrong—getting punished in my place like that... That's just not right!\"",
       "tags": []
     },
     {
@@ -640,7 +640,7 @@
       "speaker_en": "",
       "jp": "あんな絶対に逆らえない命令を、\\n一人で背負い込むなんて絶対にダメ。",
       "jp_plain": "あんな絶対に逆らえない命令を、一人で背負い込むなんて絶対にダメ。",
-      "en": "",
+      "en": "She shouldn't have to shoulder an order she can't refuse all by herself.",
       "tags": []
     },
     {
@@ -652,7 +652,7 @@
       "speaker_en": "",
       "jp": "「よ、よし。私、もっとしっかりしよう」",
       "jp_plain": "「よ、よし。私、もっとしっかりしよう」",
-      "en": "",
+      "en": "\"A-Alright! I need to pull myself together and be more dependable!\"",
       "tags": []
     },
     {
@@ -664,7 +664,7 @@
       "speaker_en": "",
       "jp": "「椿先輩は優しいから、私、無意識で甘えてたんだよ。\\nだから、これからは私が%p-1;%fＭＳ ゴシック;――%p;%fuser;」",
       "jp_plain": "「椿先輩は優しいから、私、無意識で甘えてたんだよ。だから、これからは私が――」",
-      "en": "",
+      "en": "\"Miss Tsubaki is so kind that I've been leaning on her without even realizing it. So from now on, I'll—\"",
       "tags": [
         "%p-1;",
         "%fＭＳ ゴシック;",
@@ -681,7 +681,7 @@
       "speaker_en": "",
       "jp": "覚悟を決めるつもりで、私は業務日誌のコメントを書いていく。",
       "jp_plain": "覚悟を決めるつもりで、私は業務日誌のコメントを書いていく。",
-      "en": "",
+      "en": "Steeling my resolve, I began writing my comment in the work journal.",
       "tags": []
     },
     {
@@ -693,7 +693,7 @@
       "speaker_en": "",
       "jp": "『最近、椿先輩やポイマン様たちに一人で仕事を頼まれることが増えた。\\n私一人で仕事をするのは、すごく緊張する』",
       "jp_plain": "『最近、椿先輩やポイマン様たちに一人で仕事を頼まれることが増えた。私一人で仕事をするのは、すごく緊張する』",
-      "en": "",
+      "en": "\"Lately, Miss Tsubaki and Lord Poiman have been trusting me with more chores on my own. Working alone makes me terribly nervous.\"",
       "tags": []
     },
     {
@@ -705,7 +705,7 @@
       "speaker_en": "",
       "jp": "『だけど、お仕事を任せられてと思うと、お仕事を頼んでくれた人の為に\\n頑張らないとと、気持ちが引き締まる』",
       "jp_plain": "『だけど、お仕事を任せられてと思うと、お仕事を頼んでくれた人の為に頑張らないとと、気持ちが引き締まる』",
-      "en": "",
+      "en": "\"Still, knowing they've entrusted a task to me makes me tighten my focus and want to work hard for the people counting on me.\"",
       "tags": []
     },
     {
@@ -717,7 +717,7 @@
       "speaker_en": "",
       "jp": "『そうやって、一つ一つ成長できるようになりたい』",
       "jp_plain": "『そうやって、一つ一つ成長できるようになりたい』",
-      "en": "",
+      "en": "\"I want to keep growing, one step at a time, like this.\"",
       "tags": []
     },
     {
@@ -729,7 +729,7 @@
       "speaker_en": "",
       "jp": "『今はまだ頼りないかもしれないけど、椿先輩が困ったとき、\\n私が助けてあげられるようになりたいです』",
       "jp_plain": "『今はまだ頼りないかもしれないけど、椿先輩が困ったとき、私が助けてあげられるようになりたいです』",
-      "en": "",
+      "en": "\"I may still be unreliable right now, but whenever Miss Tsubaki is in trouble, I want to become someone who can help her.\"",
       "tags": []
     },
     {
@@ -741,7 +741,7 @@
       "speaker_en": "",
       "jp": "『追伸。\\nアイロンかけが上手になったと褒められます』",
       "jp_plain": "『追伸。アイロンかけが上手になったと褒められます』",
-      "en": "",
+      "en": "\"P.S. People have been complimenting me on how much better my ironing has gotten!\"",
       "tags": []
     },
     {
@@ -753,7 +753,7 @@
       "speaker_en": "",
       "jp": "椿先輩がいつも、困っている私を助けてくれるように、\\n私も椿先輩の力になってあげたい。",
       "jp_plain": "椿先輩がいつも、困っている私を助けてくれるように、私も椿先輩の力になってあげたい。",
-      "en": "",
+      "en": "Just as Miss Tsubaki always helped me whenever I was in a bind, I wanted to be someone she could lean on too.",
       "tags": []
     },
     {
@@ -765,7 +765,7 @@
       "speaker_en": "",
       "jp": "メイドとか貴族とか関係ない。",
       "jp_plain": "メイドとか貴族とか関係ない。",
-      "en": "",
+      "en": "Being a maid or a noble didn't matter one bit.",
       "tags": []
     },
     {
@@ -777,7 +777,7 @@
       "speaker_en": "",
       "jp": "いつも私に親切にしてくれる椿先輩のことが、大好きだから力になりたいの。",
       "jp_plain": "いつも私に親切にしてくれる椿先輩のことが、大好きだから力になりたいの。",
-      "en": "",
+      "en": "I adored Miss Tsubaki for always being so kind to me—and that was why I wanted to help her.",
       "tags": []
     },
     {
@@ -789,7 +789,7 @@
       "speaker_en": "",
       "jp": "「……伝わるといいな」",
       "jp_plain": "「……伝わるといいな」",
-      "en": "",
+      "en": "\"...I hope it gets through to her.\"",
       "tags": []
     },
     {
@@ -801,7 +801,7 @@
       "speaker_en": "",
       "jp": "業務日誌を書き終えると、\\n私は椿先輩が寝てるベッドのほうに振り返る。",
       "jp_plain": "業務日誌を書き終えると、私は椿先輩が寝てるベッドのほうに振り返る。",
-      "en": "",
+      "en": "After finishing my entry in the work journal, I turned back toward the bed where Miss Tsubaki lay sleeping.",
       "tags": []
     },
     {
@@ -813,7 +813,7 @@
       "speaker_en": "",
       "jp": "「…………」",
       "jp_plain": "「…………」",
-      "en": "",
+      "en": "\"...\"",
       "tags": []
     },
     {
@@ -825,7 +825,7 @@
       "speaker_en": "",
       "jp": "すぐ傍に椿先輩がいるのに、どうしてだろう。",
       "jp_plain": "すぐ傍に椿先輩がいるのに、どうしてだろう。",
-      "en": "",
+      "en": "Miss Tsubaki was right beside me, and yet—why?",
       "tags": []
     },
     {
@@ -837,7 +837,7 @@
       "speaker_en": "",
       "jp": "なんだか、椿先輩がずっと遠くにいるように感じた。",
       "jp_plain": "なんだか、椿先輩がずっと遠くにいるように感じた。",
-      "en": "",
+      "en": "Somehow, she felt terribly, terribly far away.",
       "tags": []
     }
   ]

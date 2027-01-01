@@ -44,7 +44,9 @@ def psb_dict_set(obj: dict, key: str, value: dict):
 
 
 def strip_tags(s: str) -> str:
-    return re.sub(r"%[^;]*;", "", s)
+    s = re.sub(r"%[^;]*;", "", s)
+    s = s.replace("\\n", " ").replace("\n", " ")
+    return re.sub(r"  +", " ", s).strip()
 
 
 def resolve_speaker(entry: dict, glossary: dict) -> str | None:
@@ -139,7 +141,7 @@ def build_scenarios(extracted_root: Path, staging_dir: Path, work_dir: Path, glo
     print(f"Rebuilt {rebuilt_count} scenario .scn files ({translated_lines_total} translated lines)")
 
 
-def build_ui_and_engine_overrides(extracted_root: Path, staging_dir: Path):
+def build_ui_and_engine_overrides(extracted_root: Path, staging_dir: Path, include_ui_graphics: bool):
     # 1. Copy translated UI files from translations/ui/en/
     ui_en_dir = TRANSLATIONS_DIR / "ui" / "en"
     copied = 0
@@ -150,15 +152,134 @@ def build_ui_and_engine_overrides(extracted_root: Path, staging_dir: Path):
                 write_utf16le(staging_dir / p.name.lower(), text)
                 copied += 1
 
-    # 2. Patch custom.tjs to enable native English word-wrapping in LangRender & Backlog!
+    # 2. Patch custom.tjs to enable native English word-wrapping & Win32 menu bar localization
     custom_src = next((extracted_root / "_hxv4_hash" / "F051058EFED71C42").glob("0000006e_*.txt"))
     custom_text = custom_src.read_bytes()[2:].decode("utf-16le")
-    en_hook = """
+    en_hook = r"""
 
-// === English Translation Patch: Word-Wrapping & Typography ===
+// === English Translation Patch: Word-Wrapping, Typography & Win32 Menu Localization ===
 // word_break = 0 enables proper English space-delimited word wrapping in TextRender/LangRender & Backlog.
 global.LanguageWordBreaks = [ 0 ];
 global.LanguageWidthTimeScales = [ 1 ];
+
+global._enPatchWalkMenu = function(item, enMenuMap) {
+	if (item === void || item === null) return;
+	try {
+		var cap = item.caption;
+		if (typeof cap == "String" && cap != "" && enMenuMap[cap] !== void) {
+			item.caption = enMenuMap[cap];
+		}
+	} catch (e) {}
+	try {
+		var ch = item.children;
+		if (typeof ch == "Object" && ch !== null) {
+			for (var i = 0; i < ch.count; i++) global._enPatchWalkMenu(ch[i], enMenuMap);
+		}
+	} catch (e) {}
+};
+
+addKagHookCallback("onKAGSetupMenuVisible", function(kag) {
+	var enMenuMap = %[
+		// File menu
+		"ファイル(&F)" => "&File",
+		"セーブ(&S)" => "&Save",
+		"セーブ(F2)" => "Save (F2)",
+		"ロード(&L)" => "&Load",
+		"ロード(F3)" => "Load (F3)",
+		"クイックセーブ(&W)" => "Quick Save (&W)",
+		"クイックセーブ(F11)" => "Quick Save (F11)",
+		"クイックロード(&Q)" => "Quick Load (&Q)",
+		"クイックロード(F12)" => "Quick Load (F12)",
+		"タイトルへ戻る(&T)" => "Return to &Title",
+		"タイトルへ戻る(F10)" => "Return to Title (F10)",
+		"終了(&X)" => "E&xit",
+		// Display menu
+		"画面(&S)" => "&Display",
+		"ウィンドウ表示(&W)" => "&Windowed",
+		"フルスクリーン(&F)" => "&Fullscreen",
+		"窓表示⇔全画面 切り替え" => "Toggle Windowed / Fullscreen",
+		"窓表示⇔全画面 切り替え(F4)" => "Toggle Windowed / Fullscreen (F4)",
+		"ウィンドウ表示時サイズ(&S)" => "Window &Size",
+		"標準：等倍サイズ(&D)" => "&Default (100%)",
+		"固定(&F)" => "&Fixed Size",
+		"フルスクリーン時解像度(&R)" => "Fullscreen &Resolution",
+		"解像度を変えない(&O)" => "&Original Resolution",
+		"内接で拡大：端に黒帯(&I)" => "Fit &Inside (Letterbox)",
+		"外接で拡大：端をカット(&C)" => "Fill &Outside (Crop)",
+		"拡大しない：中央に表示(&D)" => "&Do Not Scale (Centered)",
+		"中間で拡大：カットして黒帯(&M)" => "&Medium Scale",
+		"拡大割合指定(&Z)" => "Custom &Zoom...",
+		"描画スレッド分割数(&N)" => "Render &Threads",
+		"無効：スレッド分割しない(&D)" => "&Disabled (Single Thread)",
+		"自動：プロセッサ数で分割(&A)" => "&Auto (Match CPU Cores)",
+		"2スレッド" => "2 Threads",
+		"4スレッド" => "4 Threads",
+		"8スレッド" => "8 Threads",
+		"拡大時スムージング(&T)" => "Scale Smoo&thing",
+		"画面効果(&E)" => "Visual &Effects",
+		"最大フレームレート(&M)" => "&Max Frame Rate",
+		"制限なし(&N)" => "&Unlimited",
+		"1&44フレーム/秒" => "1&44 FPS",
+		"1&20フレーム/秒" => "1&20 FPS",
+		"&90フレーム/秒" => "&90 FPS",
+		"&75フレーム/秒" => "&75 FPS",
+		"&60フレーム/秒" => "&60 FPS",
+		"4&5フレーム/秒" => "4&5 FPS",
+		"&30フレーム/秒" => "&30 FPS",
+		"&15フレーム/秒" => "&15 FPS",
+		// Playback / Control menu
+		"進行制御(&M)" => "&Controls",
+		"バックログ(&L)" => "Back&log",
+		"オート(&A)" => "&Auto Mode",
+		"オート(F6)" => "Auto Mode (F6)",
+		"スキップ(&S)" => "&Skip Mode",
+		"スキップ(F7)" => "Skip Mode (F7)",
+		"1クリック戻る(&1)" => "Step Back &1 Line",
+		"次の選択肢へ進む(&N)" => "&Next Choice",
+		"前の選択肢に戻る(&B)" => "Previous Choice (&B)",
+		"オプション(&O)" => "&Config",
+		"オプション(F8)" => "Config (F8)",
+		"音声リプレイ(&R)" => "&Replay Voice",
+		"音声リプレイ(F9)" => "Replay Voice (F9)",
+		// Text display menu
+		"文字表示(&C)" => "&Text",
+		"表示速度(&C)" => "Text &Speed",
+		"遅い(&S)" => "&Slow",
+		"普通(&N)" => "&Normal",
+		"速い(&F)" => "&Fast",
+		"オート待ち時間(&D)" => "Auto &Delay",
+		"短い(&1)" => "Short (&1)",
+		"やや短い(&2)" => "Slightly Short (&2)",
+		"普通(&3)" => "Normal (&3)",
+		"やや長い(&4)" => "Slightly Long (&4)",
+		"長い(&5)" => "Long (&5)",
+		"左クリックでオートを停止(&K)" => "Stop Auto on Left Clic&k",
+		"未読台詞スキップ(&I)" => "Skip Unread Text (&I)",
+		"アンチエイリアス(&A)" => "&Antialiasing",
+		"フォント(&F) ..." => "&Font...",
+		"テキスト読み上げ...(&S)" => "Text-to-&Speech...",
+		// Help menu
+		"ヘルプ(&H)" => "&Help",
+		"目次(&I) ..." => "&Contents...",
+		"Read Me(&R)..." => "&Read Me...",
+		"&WEBサイトを開く" => "Open &Website",
+		"開始メニューの表示(&S)" => "Show &Startup Menu",
+		"環境依存の不具合回避(&T)" => "&Troubleshooting",
+		"ムービー表示" => "Movie Playback",
+		"自動設定" => "Auto",
+		"オーバーレイ" => "Overlay",
+		"ミキサー" => "Mixer",
+		"レイヤー" => "Layer",
+		"マウスカーソルの自動移動を禁止" => "Disable Auto Cursor Move",
+		"マウスホイールの取得方法を変更" => "Alternate Mouse Wheel Input",
+		"ゲームパッドの使用禁止" => "Disable Gamepad",
+		"ゲームパッドのボタン割り当て変更" => "Configure Gamepad Buttons",
+		"省メモリ動作モード" => "Low Memory Mode",
+		"バージョン情報(&A)" => "&About",
+		"バージョン情報(F1)" => "About (F1)",
+	];
+	global._enPatchWalkMenu(kag.menu, enMenuMap);
+}, 1);
 """
     write_utf16le(staging_dir / "custom.tjs", custom_text + en_hook)
     copied += 1
@@ -192,6 +313,18 @@ global.LanguageWidthTimeScales = [ 1 ];
     write_utf16le(staging_dir / "config.tjs", config_text)
     copied += 1
 
+    # 5. Generate and stage localized UI .pimg graphics (dialog, file, option, extra)
+    if include_ui_graphics:
+        ui_pimg_out = REPO_ROOT / "work" / "ui_pimg_out"
+        subprocess.run(
+            [sys.executable, str(REPO_ROOT / "scripts" / "localize_ui_graphics.py"),
+             "--extracted", str(extracted_root), "--out-dir", str(ui_pimg_out)],
+            check=True,
+        )
+        for pimg in sorted(ui_pimg_out.glob("*.pimg")):
+            shutil.copy2(pimg, staging_dir / pimg.name.lower())
+            copied += 1
+
     print(f"Staged {copied} UI/engine override files")
 
 
@@ -201,6 +334,7 @@ def main():
     parser.add_argument("--extracted", type=Path, default=DEFAULT_EXTRACTED)
     parser.add_argument("--out", type=Path, default=DIST_OUT)
     parser.add_argument("--include-untranslated", action="store_true")
+    parser.add_argument("--no-ui-graphics", action="store_true", help="Skip localized .pimg UI graphics")
     parser.add_argument("--install", action="store_true", help="Also copy patch.xp3 into game-dir")
     args = parser.parse_args()
 
@@ -219,7 +353,7 @@ def main():
         d.mkdir(parents=True, exist_ok=True)
 
     build_scenarios(args.extracted, staging_dir, work_dir, glossary, args.include_untranslated)
-    build_ui_and_engine_overrides(args.extracted, staging_dir)
+    build_ui_and_engine_overrides(args.extracted, staging_dir, include_ui_graphics=not args.no_ui_graphics)
 
     exe_path = args.game_dir / "maid01.exe"
     data_xp3 = args.game_dir / "data.xp3"

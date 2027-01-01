@@ -4,7 +4,7 @@
   "source_bin_rel": "_hxv4_hash/0FD3480DDD67B91E/00000122_C01688ACE266CF7C7D22FBFDEFDC8D65231BE39C726076FD22CB2B860C7E689F.bin",
   "source_json_rel": "_hxv4_hash/0FD3480DDD67B91E/00000122_C01688ACE266CF7C7D22FBFDEFDC8D65231BE39C726076FD22CB2B860C7E689F.bin.json",
   "scene_title_jp": "一章",
-  "scene_title_en": "",
+  "scene_title_en": "Chapter 1",
   "line_count": 193,
   "entries": [
     {
@@ -16,7 +16,7 @@
       "speaker_en": "",
       "jp": "雲ひとつない青い空。",
       "jp_plain": "雲ひとつない青い空。",
-      "en": "",
+      "en": "A cloudless blue sky.",
       "tags": []
     },
     {
@@ -28,7 +28,7 @@
       "speaker_en": "",
       "jp": "陽光は冷たく澄み渡り、\\n影をくっきりと刻んでいた。",
       "jp_plain": "陽光は冷たく澄み渡り、影をくっきりと刻んでいた。",
-      "en": "",
+      "en": "The sunlight shone crisp and clear, carving sharp-edged shadows across the ground.",
       "tags": []
     },
     {
@@ -40,7 +40,7 @@
       "speaker_en": "",
       "jp": "高く聳える塔、\\n磨き上げられた壁面、\\n緑を縁取る庭木。",
       "jp_plain": "高く聳える塔、磨き上げられた壁面、緑を縁取る庭木。",
-      "en": "",
+      "en": "Soaring towers, immaculately polished walls, and manicured garden trees framing the greenery.",
       "tags": []
     },
     {
@@ -52,7 +52,7 @@
       "speaker_en": "",
       "jp": "外から見れば、威厳ある豪邸だったが。",
       "jp_plain": "外から見れば、威厳ある豪邸だったが。",
-      "en": "",
+      "en": "Seen from outside, it was a grand and imposing estate.",
       "tags": []
     },
     {
@@ -64,7 +64,7 @@
       "speaker_en": "",
       "jp": "私にとっては%p-1;%fＭＳ ゴシック;――%p;%fuser;ここは檻だ。",
       "jp_plain": "私にとっては――ここは檻だ。",
-      "en": "",
+      "en": "To me, however—this place was a cage.",
       "tags": [
         "%p-1;",
         "%fＭＳ ゴシック;",
@@ -81,7 +81,7 @@
       "speaker_en": "",
       "jp": "一生メイドとしてご主人様に仕えて生きていくよう\\n定められた、最後の居場所だ。",
       "jp_plain": "一生メイドとしてご主人様に仕えて生きていくよう定められた、最後の居場所だ。",
-      "en": "",
+      "en": "The final place where I was fated to spend the rest of my life serving my master as a maid.",
       "tags": []
     },
     {
@@ -93,7 +93,7 @@
       "speaker_en": "",
       "jp": "重厚な鉄の門が軋みを上げて開く。\\n長く引き延ばされる音は、耳の奥を刺す。",
       "jp_plain": "重厚な鉄の門が軋みを上げて開く。長く引き延ばされる音は、耳の奥を刺す。",
-      "en": "",
+      "en": "The heavy iron gates groaned open. The drawn-out screech pierced deep into my ears.",
       "tags": []
     },
     {
@@ -105,7 +105,7 @@
       "speaker_en": "",
       "jp": "蹄が石畳を叩き、乾いた音が庭に響く。",
       "jp_plain": "蹄が石畳を叩き、乾いた音が庭に響く。",
-      "en": "",
+      "en": "Hooves struck the flagstones, sending a crisp clatter echoing across the courtyard.",
       "tags": []
     },
     {
@@ -117,7 +117,7 @@
       "speaker_en": "",
       "jp": "馬車がゆっくりと停まると、窓からのぞく影が見えた。",
       "jp_plain": "馬車がゆっくりと停まると、窓からのぞく影が見えた。",
-      "en": "",
+      "en": "As the carriage rolled slowly to a halt, a silhouette appeared behind the window.",
       "tags": []
     },
     {
@@ -129,7 +129,7 @@
       "speaker_en": "",
       "jp": "扉が開き、姿を現すのは%p-1;%fＭＳ ゴシック;――%p;%fuser;バルト卿。\\n小さな領地を持つ男爵でいらっしゃる。",
       "jp_plain": "扉が開き、姿を現すのは――バルト卿。小さな領地を持つ男爵でいらっしゃる。",
-      "en": "",
+      "en": "The door opened, and stepping out was—Lord Bart, a baron who governed a modest domain.",
       "tags": [
         "%p-1;",
         "%fＭＳ ゴシック;",
@@ -146,7 +146,7 @@
       "speaker_en": "",
       "jp": "旅の疲れをまといながらも、姿勢は崩さない。\\n表情にも余裕のなさは不機嫌は一切ない。",
       "jp_plain": "旅の疲れをまといながらも、姿勢は崩さない。表情にも余裕のなさは不機嫌は一切ない。",
-      "en": "",
+      "en": "Though he carried the fatigue of travel, his posture remained unbowed. Neither impatience nor ill humor showed anywhere on his face.",
       "tags": []
     },
     {
@@ -158,7 +158,7 @@
       "speaker_en": "",
       "jp": "小貴族だけど、矜持を忘れない人。",
       "jp_plain": "小貴族だけど、矜持を忘れない人。",
-      "en": "",
+      "en": "A minor noble, yet a man who never forgot his pride.",
       "tags": []
     },
     {
@@ -170,7 +170,7 @@
       "speaker_en": "",
       "jp": "その背筋が、少しだけ眩しい。\\n私からは、もう奪われたものだから。",
       "jp_plain": "その背筋が、少しだけ眩しい。私からは、もう奪われたものだから。",
-      "en": "",
+      "en": "That straight spine looked almost dazzling to me—for it was something already stripped away from myself.",
       "tags": []
     },
     {
@@ -182,7 +182,7 @@
       "speaker_en": "",
       "jp": "思っていたよりも早く、\\n屋敷の大扉が静かに開く。",
       "jp_plain": "思っていたよりも早く、屋敷の大扉が静かに開く。",
-      "en": "",
+      "en": "Sooner than I expected, the manor's grand front doors swung quietly open.",
       "tags": []
     },
     {
@@ -194,7 +194,7 @@
       "speaker_en": "",
       "jp": "影が差し込み、そこから現れる人物。\\n恭しい執事などではない。",
       "jp_plain": "影が差し込み、そこから現れる人物。恭しい執事などではない。",
-      "en": "",
+      "en": "A figure stepped forth from the shadow—not a deferential butler.",
       "tags": []
     },
     {
@@ -206,7 +206,7 @@
       "speaker_en": "",
       "jp": "私のご主人様%p-1;%fＭＳ ゴシック;――%p;%fuser;ポイマンが直々に。",
       "jp_plain": "私のご主人様――ポイマンが直々に。",
-      "en": "",
+      "en": "It was my master—Poiman himself.",
       "tags": [
         "%p-1;",
         "%fＭＳ ゴシック;",
@@ -223,7 +223,7 @@
       "speaker_en": "",
       "jp": "貴婦人ならば、客を待たせるのを見識とする。\\nあなたに会うのに身繕いが必要だ、という意味だ。\\n男性貴族の場合もまずは執事が出てくる。",
       "jp_plain": "貴婦人ならば、客を待たせるのを見識とする。あなたに会うのに身繕いが必要だ、という意味だ。男性貴族の場合もまずは執事が出てくる。",
-      "en": "",
+      "en": "A noblewoman considers keeping a guest waiting a mark of decorum, a sign that she took care with her toilette to receive them. Even among noblemen, the butler always greets a visitor first.",
       "tags": []
     },
     {
@@ -235,7 +235,7 @@
       "speaker_en": "",
       "jp": "なのにこの男。\\n衣の裾を軽やかに揺らし、歩みを進める。",
       "jp_plain": "なのにこの男。衣の裾を軽やかに揺らし、歩みを進める。",
-      "en": "",
+      "en": "Yet here strode this man, coattails swaying lightly as he stepped forward.",
       "tags": []
     },
     {
@@ -247,7 +247,7 @@
       "speaker_en": "",
       "jp": "整った微笑みで、声を響かせた。",
       "jp_plain": "整った微笑みで、声を響かせた。",
-      "en": "",
+      "en": "Wearing an immaculate smile, he let his voice ring out.",
       "tags": []
     },
     {
@@ -259,7 +259,7 @@
       "speaker_en": "",
       "jp": "「お待ちしておりました、バルト卿。\\n遠路はるばる、ようこそお越しくださいました」",
       "jp_plain": "「お待ちしておりました、バルト卿。遠路はるばる、ようこそお越しくださいました」",
-      "en": "",
+      "en": "\"I have been expecting you, Lord Bart. Welcome—thank you for making such a long journey.\"",
       "tags": []
     },
     {
@@ -271,7 +271,7 @@
       "speaker_en": "",
       "jp": "……貴族同士で会うときは、こんな態度をするのね。",
       "jp_plain": "……貴族同士で会うときは、こんな態度をするのね。",
-      "en": "",
+      "en": "...So this was how he comported himself among fellow nobles.",
       "tags": []
     },
     {
@@ -283,7 +283,7 @@
       "speaker_en": "",
       "jp": "優雅な振る舞いで、立場関係なく親しみやすい笑顔で、\\n客人をもてなす。",
       "jp_plain": "優雅な振る舞いで、立場関係なく親しみやすい笑顔で、客人をもてなす。",
-      "en": "",
+      "en": "With effortless grace and a warm smile unburdened by rank, he welcomed his guest.",
       "tags": []
     },
     {
@@ -295,7 +295,7 @@
       "speaker_en": "",
       "jp": "こんな風に穏やかな笑顔で手放しに歓迎されたら、\\n喜ばない客人はいないだろう",
       "jp_plain": "こんな風に穏やかな笑顔で手放しに歓迎されたら、喜ばない客人はいないだろう",
-      "en": "",
+      "en": "Greeted so openly with such a gentle smile, what guest could fail to be charmed?",
       "tags": []
     },
     {
@@ -307,7 +307,7 @@
       "speaker_en": "",
       "jp": "ポイマンを前にして強張っていた\\nバルト卿の顔がみるみるほころんでいく。",
       "jp_plain": "ポイマンを前にして強張っていたバルト卿の顔がみるみるほころんでいく。",
-      "en": "",
+      "en": "Lord Bart's face, tense before Poiman moments earlier, melted swiftly into warmth.",
       "tags": []
     },
     {
@@ -319,7 +319,7 @@
       "speaker_en": "",
       "jp": "「これは……！\\nポイマン卿ご自身に出迎えていただけるとは」",
       "jp_plain": "「これは……！ポイマン卿ご自身に出迎えていただけるとは」",
-      "en": "",
+      "en": "\"Why—! To be met personally at the door by Lord Poiman himself!\"",
       "tags": []
     },
     {
@@ -331,7 +331,7 @@
       "speaker_en": "",
       "jp": "目を見開き、感激する。",
       "jp_plain": "目を見開き、感激する。",
-      "en": "",
+      "en": "His eyes widened in genuine emotion.",
       "tags": []
     },
     {
@@ -343,7 +343,7 @@
       "speaker_en": "",
       "jp": "「召使い任せにするのは容易い。\\nしかし、それでは主の心が伝わらぬでしょう」",
       "jp_plain": "「召使い任せにするのは容易い。しかし、それでは主の心が伝わらぬでしょう」",
-      "en": "",
+      "en": "\"Leaving it to servants is easy enough. Yet that scarcely conveys the host's regard.\"",
       "tags": []
     },
     {
@@ -355,7 +355,7 @@
       "speaker_en": "",
       "jp": "「大切なお客様を迎えるならば%p-1;%fＭＳ ゴシック;――\\n%p;%fuser;自ら扉を開くのが礼儀です」",
       "jp_plain": "「大切なお客様を迎えるならば――自ら扉を開くのが礼儀です」",
-      "en": "",
+      "en": "\"When welcoming an honored guest—\\nopening the door oneself is only proper courtesy.\"",
       "tags": [
         "%p-1;",
         "%fＭＳ ゴシック;",
@@ -372,7 +372,7 @@
       "speaker_en": "",
       "jp": "……本当に、これはこの男の本心なのだろうか。",
       "jp_plain": "……本当に、これはこの男の本心なのだろうか。",
-      "en": "",
+      "en": "...Were those truly this man's honest feelings?",
       "tags": []
     },
     {
@@ -384,7 +384,7 @@
       "speaker_en": "",
       "jp": "思いやる口ぶりで、相手が求める振る舞いをする。",
       "jp_plain": "思いやる口ぶりで、相手が求める振る舞いをする。",
-      "en": "",
+      "en": "Speaking with seeming consideration, acting out the exact gesture his guest wished to see.",
       "tags": []
     },
     {
@@ -396,7 +396,7 @@
       "speaker_en": "",
       "jp": "ポイマンの“本当の顔”を知っている私なら信用しないが、\\n知らなければ私も疑うことなく、この男を信じただろう。",
       "jp_plain": "ポイマンの“本当の顔”を知っている私なら信用しないが、知らなければ私も疑うことなく、この男を信じただろう。",
-      "en": "",
+      "en": "Knowing Poiman's 'true face,' I would never trust him—yet had I not known, I too would have believed him without a flicker of doubt.",
       "tags": []
     },
     {
@@ -408,7 +408,7 @@
       "speaker_en": "",
       "jp": "それだけこの男には人を魅了する説得力がある。\\nあるいは、他人を魅了する異常な訓練を積んでいるのではないか。",
       "jp_plain": "それだけこの男には人を魅了する説得力がある。あるいは、他人を魅了する異常な訓練を積んでいるのではないか。",
-      "en": "",
+      "en": "That was how persuasively charming this man could be. Or perhaps he had undergone some unnatural training in the art of captivating people.",
       "tags": []
     },
     {
@@ -420,7 +420,7 @@
       "speaker_en": "",
       "jp": "私がバルト卿でも、きっと信じてしまうだろう。",
       "jp_plain": "私がバルト卿でも、きっと信じてしまうだろう。",
-      "en": "",
+      "en": "Were I in Lord Bart's shoes, I would surely have been won over as well.",
       "tags": []
     },
     {
@@ -432,7 +432,7 @@
       "speaker_en": "",
       "jp": "「もっとも……それは建前に過ぎません」",
       "jp_plain": "「もっとも……それは建前に過ぎません」",
-      "en": "",
+      "en": "\"Though in truth... that is merely the polite excuse.\"",
       "tags": []
     },
     {
@@ -444,7 +444,7 @@
       "speaker_en": "",
       "jp": "砕けた笑みになった。あの視察の日に、領民たちに向けたものとよく似ていた。",
       "jp_plain": "砕けた笑みになった。あの視察の日に、領民たちに向けたものとよく似ていた。",
-      "en": "",
+      "en": "His smile relaxed into an easier curve, much like the one he had shown his townsfolk during the inspection tour.",
       "tags": []
     },
     {
@@ -456,7 +456,7 @@
       "speaker_en": "",
       "jp": "「本心を申し上げれば%p-1;%fＭＳ ゴシック;――\\n%p;%fuser;ただ、少しでも早くバルト卿にお会いしたかった」",
       "jp_plain": "「本心を申し上げれば――ただ、少しでも早くバルト卿にお会いしたかった」",
-      "en": "",
+      "en": "\"If I may speak plainly—\\nI simply wished to see you again as soon as possible, Lord Bart.\"",
       "tags": [
         "%p-1;",
         "%fＭＳ ゴシック;",
@@ -473,7 +473,7 @@
       "speaker_en": "",
       "jp": "「ただ、それだけなのです」",
       "jp_plain": "「ただ、それだけなのです」",
-      "en": "",
+      "en": "\"That is all there is to it.\"",
       "tags": []
     },
     {
@@ -485,7 +485,7 @@
       "speaker_en": "",
       "jp": "出会えたことを喜ぶ。\\n客人の為に、特別な配慮をしたわけではなく、\\n飾らず心のまま、本心を口にしている%p-1;%fＭＳ ゴシック;――%p;%fuser;。",
       "jp_plain": "出会えたことを喜ぶ。客人の為に、特別な配慮をしたわけではなく、飾らず心のまま、本心を口にしている――。",
-      "en": "",
+      "en": "Rejoicing in the meeting itself—not putting on special airs for a guest, simply speaking candidly from the heart—",
       "tags": [
         "%p-1;",
         "%fＭＳ ゴシック;",
@@ -502,7 +502,7 @@
       "speaker_en": "",
       "jp": "ように見せている。\\n理想的な貴族。または王立劇団の俳優になれる逸材。",
       "jp_plain": "ように見せている。理想的な貴族。または王立劇団の俳優になれる逸材。",
-      "en": "",
+      "en": "Or at least making it look that way. Either the ideal aristocrat, or a talent worthy of the Royal Theater.",
       "tags": []
     },
     {
@@ -514,7 +514,7 @@
       "speaker_en": "",
       "jp": "「っ……！　なんと……」",
       "jp_plain": "「っ……！　なんと……」",
-      "en": "",
+      "en": "\"Ah...! Well, I never...\"",
       "tags": []
     },
     {
@@ -526,7 +526,7 @@
       "speaker_en": "",
       "jp": "感極まり、言葉を探すように唇が震える。",
       "jp_plain": "感極まり、言葉を探すように唇が震える。",
-      "en": "",
+      "en": "Overcome, the baron's lips trembled as he searched for words.",
       "tags": []
     },
     {
@@ -538,7 +538,7 @@
       "speaker_en": "",
       "jp": "「恐れ入ります。\\nそのように仰っていただけるとは……」",
       "jp_plain": "「恐れ入ります。そのように仰っていただけるとは……」",
-      "en": "",
+      "en": "\"You do me far too much honor. To hear you say such a thing...\"",
       "tags": []
     },
     {
@@ -550,7 +550,7 @@
       "speaker_en": "",
       "jp": "上辺ではなく心から歓迎されたと、\\n胸の奥から湧き上がる感動が見て取れる。",
       "jp_plain": "上辺ではなく心から歓迎されたと、胸の奥から湧き上がる感動が見て取れる。",
-      "en": "",
+      "en": "One could plainly see the genuine emotion welling in his chest, convinced he was welcomed not superficially, but from the heart.",
       "tags": []
     },
     {
@@ -562,7 +562,7 @@
       "speaker_en": "",
       "jp": "「しかし……これで納得しました」",
       "jp_plain": "「しかし……これで納得しました」",
-      "en": "",
+      "en": "\"Yet... now everything makes sense to me.\"",
       "tags": []
     },
     {
@@ -574,7 +574,7 @@
       "speaker_en": "",
       "jp": "「と、申されますと？」",
       "jp_plain": "「と、申されますと？」",
-      "en": "",
+      "en": "\"Oh? And what might you mean by that?\"",
       "tags": []
     },
     {
@@ -586,7 +586,7 @@
       "speaker_en": "",
       "jp": "「この街を見るだけで感じました。\\n人々が生き生きとして笑顔が絶えない」",
       "jp_plain": "「この街を見るだけで感じました。人々が生き生きとして笑顔が絶えない」",
-      "en": "",
+      "en": "\"A single glance at your town told me everything. The people are vibrant, and smiles never leave their faces.\"",
       "tags": []
     },
     {
@@ -598,7 +598,7 @@
       "speaker_en": "",
       "jp": "「その理由はただ一つ。\\n領主であるポイマン卿の人柄ゆえでしょう」",
       "jp_plain": "「その理由はただ一つ。領主であるポイマン卿の人柄ゆえでしょう」",
-      "en": "",
+      "en": "\"There can be only one reason for that—your own character as their lord, Lord Poiman.\"",
       "tags": []
     },
     {
@@ -610,7 +610,7 @@
       "speaker_en": "",
       "jp": "「片田舎をただ統治している私にまで\\n温かい言葉をかけてくださる。\\n市民が幸福である理由は、まさにそこにある」",
       "jp_plain": "「片田舎をただ統治している私にまで温かい言葉をかけてくださる。市民が幸福である理由は、まさにそこにある」",
-      "en": "",
+      "en": "\"You extend such warmth even to a humble baron governing a quiet rural backwater. That very grace is why your citizens are so happy.\"",
       "tags": []
     },
     {
@@ -622,7 +622,7 @@
       "speaker_en": "",
       "jp": "心の底からポイマンを賛辞する。",
       "jp_plain": "心の底からポイマンを賛辞する。",
-      "en": "",
+      "en": "He praised Poiman from the very bottom of his heart.",
       "tags": []
     },
     {
@@ -634,7 +634,7 @@
       "speaker_en": "",
       "jp": "威厳、口調、立ち振る舞い。",
       "jp_plain": "威厳、口調、立ち振る舞い。",
-      "en": "",
+      "en": "Dignity, eloquence, bearing.",
       "tags": []
     },
     {
@@ -646,7 +646,7 @@
       "speaker_en": "",
       "jp": "全てが完璧で理想的な貴族そのものだ、",
       "jp_plain": "全てが完璧で理想的な貴族そのものだ、",
-      "en": "",
+      "en": "Every single facet was the picture of the flawless, ideal nobleman.",
       "tags": []
     },
     {
@@ -658,7 +658,7 @@
       "speaker_en": "",
       "jp": "こんな優秀な人物が目の前に現れたら、\\n誰もが疑うことなく信じてしまうだろう。",
       "jp_plain": "こんな優秀な人物が目の前に現れたら、誰もが疑うことなく信じてしまうだろう。",
-      "en": "",
+      "en": "Confronted with someone so accomplished, anyone would trust him without a second thought.",
       "tags": []
     },
     {
@@ -670,7 +670,7 @@
       "speaker_en": "",
       "jp": "そう思ってしまうだけの魅力と実力が、\\n……ポイマンには確かにあった。",
       "jp_plain": "そう思ってしまうだけの魅力と実力が、……ポイマンには確かにあった。",
-      "en": "",
+      "en": "The charisma and ability to inspire such faith... Poiman undeniably possessed them.",
       "tags": []
     },
     {
@@ -682,7 +682,7 @@
       "speaker_en": "",
       "jp": "こんなにも優秀だというのに、どうして%p-1;%fＭＳ ゴシック;――%p;%fuser;。",
       "jp_plain": "こんなにも優秀だというのに、どうして――。",
-      "en": "",
+      "en": "If he was truly this capable, then why—",
       "tags": [
         "%p-1;",
         "%fＭＳ ゴシック;",
@@ -699,7 +699,7 @@
       "speaker_en": "",
       "jp": "どうして、こんなに裏表が激しいのだろうか。",
       "jp_plain": "どうして、こんなに裏表が激しいのだろうか。",
-      "en": "",
+      "en": "Why was the gulf between his two faces so extreme?",
       "tags": []
     },
     {
@@ -711,7 +711,7 @@
       "speaker_en": "",
       "jp": "いくら本心を表に出すわけにはいかなくても、\\nこの男の場合、あまりにも差がありすぎる。",
       "jp_plain": "いくら本心を表に出すわけにはいかなくても、この男の場合、あまりにも差がありすぎる。",
-      "en": "",
+      "en": "Even allowing that no one shows their true mind in public, in this man's case the contrast was monstrous.",
       "tags": []
     },
     {
@@ -723,7 +723,7 @@
       "speaker_en": "",
       "jp": "貴族は皆こうなのだろうか。",
       "jp_plain": "貴族は皆こうなのだろうか。",
-      "en": "",
+      "en": "Were all nobles like this?",
       "tags": []
     },
     {
@@ -735,7 +735,7 @@
       "speaker_en": "",
       "jp": "…………。",
       "jp_plain": "…………。",
-      "en": "",
+      "en": ".........",
       "tags": []
     },
     {
@@ -747,7 +747,7 @@
       "speaker_en": "",
       "jp": "私の両親もこんな風に、\\n私に見せられないような一面を隠していたの？",
       "jp_plain": "私の両親もこんな風に、私に見せられないような一面を隠していたの？",
-      "en": "",
+      "en": "Had my own parents also concealed a side they could never let me see?",
       "tags": []
     },
     {
@@ -759,7 +759,7 @@
       "speaker_en": "",
       "jp": "「（っ……そんなはずない！）」",
       "jp_plain": "「（っ……そんなはずない！）」",
-      "en": "",
+      "en": "(No... that's impossible!)",
       "tags": []
     },
     {
@@ -771,7 +771,7 @@
       "speaker_en": "",
       "jp": "私の両親とポイマンは違う。",
       "jp_plain": "私の両親とポイマンは違う。",
-      "en": "",
+      "en": "My parents were nothing like Poiman.",
       "tags": []
     },
     {
@@ -783,7 +783,7 @@
       "speaker_en": "",
       "jp": "それは私自身が一番知っている。",
       "jp_plain": "それは私自身が一番知っている。",
-      "en": "",
+      "en": "Nobody knew that better than I did.",
       "tags": []
     },
     {
@@ -795,7 +795,7 @@
       "speaker_en": "",
       "jp": "「…………」",
       "jp_plain": "「…………」",
-      "en": "",
+      "en": "\".........\"",
       "tags": []
     },
     {
@@ -807,7 +807,7 @@
       "speaker_en": "",
       "jp": "それなら、何故、私や一部のメイドたちには\\nあんな、恐ろしい一面を見せるのか。",
       "jp_plain": "それなら、何故、私や一部のメイドたちにはあんな、恐ろしい一面を見せるのか。",
-      "en": "",
+      "en": "Then why did he show only me—and a select few maids—that terrifying face?",
       "tags": []
     },
     {
@@ -819,7 +819,7 @@
       "speaker_en": "",
       "jp": "どちらも本当のポイマンなのだろうか。",
       "jp_plain": "どちらも本当のポイマンなのだろうか。",
-      "en": "",
+      "en": "Were both sides the real Poiman?",
       "tags": []
     },
     {
@@ -831,7 +831,7 @@
       "speaker_en": "",
       "jp": "そんなことを色々と考えてしまう。",
       "jp_plain": "そんなことを色々と考えてしまう。",
-      "en": "",
+      "en": "All manner of dark thoughts swirled through my mind.",
       "tags": []
     },
     {
@@ -843,7 +843,7 @@
       "speaker_en": "",
       "jp": "「買い被りですよ」",
       "jp_plain": "「買い被りですよ」",
-      "en": "",
+      "en": "\"You give me far too much credit.\"",
       "tags": []
     },
     {
@@ -855,7 +855,7 @@
       "speaker_en": "",
       "jp": "「私は日々、\\nできる限りのことをしているだけです」",
       "jp_plain": "「私は日々、できる限りのことをしているだけです」",
-      "en": "",
+      "en": "\"I merely do the best I can each day.\"",
       "tags": []
     },
     {
@@ -867,7 +867,7 @@
       "speaker_en": "",
       "jp": "……どうして、この男の言葉には\\nこんなにも、本当の言葉のように聞こえてしまうのか。",
       "jp_plain": "……どうして、この男の言葉にはこんなにも、本当の言葉のように聞こえてしまうのか。",
-      "en": "",
+      "en": "...Why did this man's words always ring so convincingly sincere?",
       "tags": []
     },
     {
@@ -879,7 +879,7 @@
       "speaker_en": "",
       "jp": "自分をよく見せるために、耳障りの良い言葉を口にし、\\n表向きには理想的な領主を演じているだけなのに。",
       "jp_plain": "自分をよく見せるために、耳障りの良い言葉を口にし、表向きには理想的な領主を演じているだけなのに。",
-      "en": "",
+      "en": "Even when he was only spinning pleasant phrases to flatter his own image and playing the part of the ideal lord for show.",
       "tags": []
     },
     {
@@ -891,7 +891,7 @@
       "speaker_en": "",
       "jp": "そうでなければ、何故%p-1;%fＭＳ ゴシック;――%p;%fuser;。\\n私たち瑠璃川家はこの男に陥れられたの？",
       "jp_plain": "そうでなければ、何故――。私たち瑠璃川家はこの男に陥れられたの？",
-      "en": "",
+      "en": "Otherwise, why—\\nWhy had House Rurikawa been brought to ruin by this man?",
       "tags": [
         "%p-1;",
         "%fＭＳ ゴシック;",
@@ -908,7 +908,7 @@
       "speaker_en": "",
       "jp": "そう思わずには、いられない。",
       "jp_plain": "そう思わずには、いられない。",
-      "en": "",
+      "en": "I could not keep the question from rising in my mind.",
       "tags": []
     },
     {
@@ -920,7 +920,7 @@
       "speaker_en": "",
       "jp": "「ふふ……。\\n　その謙虚さこそ、慕われる所以でしょう」",
       "jp_plain": "「ふふ……。　その謙虚さこそ、慕われる所以でしょう」",
-      "en": "",
+      "en": "\"Heh... That very humility is surely why everyone adores you.\"",
       "tags": []
     },
     {
@@ -932,7 +932,7 @@
       "speaker_en": "",
       "jp": "「そう思っていただけるなら幸いです」",
       "jp_plain": "「そう思っていただけるなら幸いです」",
-      "en": "",
+      "en": "\"If you think so, then I am truly glad.\"",
       "tags": []
     },
     {
@@ -944,7 +944,7 @@
       "speaker_en": "",
       "jp": "「%p-1;%fＭＳ ゴシック;――%p;%fuser;さて。\\nいつまでもここで立ち話を続けるのは無粋でしょう」",
       "jp_plain": "「――さて。いつまでもここで立ち話を続けるのは無粋でしょう」",
-      "en": "",
+      "en": "\"—Now then. It would be boorish to keep standing out here chatting.\"",
       "tags": [
         "%p-1;",
         "%fＭＳ ゴシック;",
@@ -961,7 +961,7 @@
       "speaker_en": "",
       "jp": "「中に参りましょう。\\nお茶をいただきながら、ゆっくり語らいたい」",
       "jp_plain": "「中に参りましょう。お茶をいただきながら、ゆっくり語らいたい」",
-      "en": "",
+      "en": "\"Please, come inside. Let us talk at our leisure over a cup of tea.\"",
       "tags": []
     },
     {
@@ -973,7 +973,7 @@
       "speaker_en": "",
       "jp": "「二人とも、バルト卿をお部屋へご案内を」",
       "jp_plain": "「二人とも、バルト卿をお部屋へご案内を」",
-      "en": "",
+      "en": "\"You two—show Lord Bart to the study.\"",
       "tags": []
     },
     {
@@ -985,7 +985,7 @@
       "speaker_en": "",
       "jp": "「かしこまりました」",
       "jp_plain": "「かしこまりました」",
-      "en": "",
+      "en": "\"At once, my lord.\"",
       "tags": []
     },
     {
@@ -997,7 +997,7 @@
       "speaker_en": "",
       "jp": "ポイマンの指示に恭しく頭を下げる。",
       "jp_plain": "ポイマンの指示に恭しく頭を下げる。",
-      "en": "",
+      "en": "I bowed reverently to Poiman's command.",
       "tags": []
     },
     {
@@ -1009,7 +1009,7 @@
       "speaker_en": "",
       "jp": "いまはもう%p-1;%fＭＳ ゴシック;――",
       "jp_plain": "いまはもう――",
-      "en": "",
+      "en": "Because now—",
       "tags": [
         "%p-1;",
         "%fＭＳ ゴシック;"
@@ -1024,7 +1024,7 @@
       "speaker_en": "",
       "jp": "この男が私の“ご主人様”なのだから。",
       "jp_plain": "この男が私の“ご主人様”なのだから。",
-      "en": "",
+      "en": "This man was my 'Master.'",
       "tags": []
     },
     {
@@ -1036,7 +1036,7 @@
       "speaker_en": "",
       "jp": "廊下に足を踏み入れた瞬間、空気が変わる。",
       "jp_plain": "廊下に足を踏み入れた瞬間、空気が変わる。",
-      "en": "",
+      "en": "The moment we stepped into the corridor, the atmosphere shifted.",
       "tags": []
     },
     {
@@ -1048,7 +1048,7 @@
       "speaker_en": "",
       "jp": "外の陽光が、ところどころにみずみずしい花や\\n貴重な調度品を照らし、わずかな光を反射して煌めく。",
       "jp_plain": "外の陽光が、ところどころにみずみずしい花や貴重な調度品を照らし、わずかな光を反射して煌めく。",
-      "en": "",
+      "en": "Sunlight from outside touched fresh floral arrangements and rare furnishings along the way, glinting softly off polished surfaces.",
       "tags": []
     },
     {
@@ -1060,7 +1060,7 @@
       "speaker_en": "",
       "jp": "塵や汚れが一切なく綺麗に磨かれた床は長く延び、\\n歩くと床板は人の重みでわずかに軋んだ。",
       "jp_plain": "塵や汚れが一切なく綺麗に磨かれた床は長く延び、歩くと床板は人の重みでわずかに軋んだ。",
-      "en": "",
+      "en": "The spotless, gleaming hallway stretched far ahead, floorboards giving a faint creak beneath our steps.",
       "tags": []
     },
     {
@@ -1072,7 +1072,7 @@
       "speaker_en": "",
       "jp": "……すべて舞台装置。",
       "jp_plain": "……すべて舞台装置。",
-      "en": "",
+      "en": "...All of it was mere stagecraft.",
       "tags": []
     },
     {
@@ -1084,7 +1084,7 @@
       "speaker_en": "",
       "jp": "この屋敷も飾られた調度品や絵画、\\nそして私たち従者や使用人たち全てが%p-1;%fＭＳ ゴシック;――%p;%fuser;。",
       "jp_plain": "この屋敷も飾られた調度品や絵画、そして私たち従者や使用人たち全てが――。",
-      "en": "",
+      "en": "This manor, its fine furnishings and paintings, and every last one of us attendants and servants—",
       "tags": [
         "%p-1;",
         "%fＭＳ ゴシック;",
@@ -1101,7 +1101,7 @@
       "speaker_en": "",
       "jp": "[ポイマン,1]領主の威光を誇示するための虚飾に過ぎない。",
       "jp_plain": "ポイマンの威光を誇示するための虚飾に過ぎない。",
-      "en": "",
+      "en": "Nothing more than hollow ostentation meant to display the lord's—Poiman's—prestige.",
       "tags": []
     },
     {
@@ -1113,7 +1113,7 @@
       "speaker_en": "",
       "jp": "私には見慣れた景色。",
       "jp_plain": "私には見慣れた景色。",
-      "en": "",
+      "en": "It was a sight I knew all too well.",
       "tags": []
     },
     {
@@ -1125,7 +1125,7 @@
       "speaker_en": "",
       "jp": "だからこそ、虚ろに思えた。",
       "jp_plain": "だからこそ、虚ろに思えた。",
-      "en": "",
+      "en": "And precisely for that reason, it felt utterly hollow.",
       "tags": []
     },
     {
@@ -1137,7 +1137,7 @@
       "speaker_en": "",
       "jp": "書斎に入ると、\\n古い木と革表紙の本の匂いが漂った。",
       "jp_plain": "書斎に入ると、古い木と革表紙の本の匂いが漂った。",
-      "en": "",
+      "en": "Stepping into the study, we were met by the scent of aged wood and leather-bound volumes.",
       "tags": []
     },
     {
@@ -1149,7 +1149,7 @@
       "speaker_en": "",
       "jp": "書架には希少な専門知識の本が、ぎっしりと並び、\\nあの男が一代で大貴族にまでのしあがった事実を物語る。",
       "jp_plain": "書架には希少な専門知識の本が、ぎっしりと並び、あの男が一代で大貴族にまでのしあがった事実を物語る。",
-      "en": "",
+      "en": "Rare, specialized treatises packed the shelves from end to end, silent testimony to how that man had climbed to the pinnacle of the nobility in a single generation.",
       "tags": []
     },
     {
@@ -1161,7 +1161,7 @@
       "speaker_en": "",
       "jp": "窓からの光は、柔らかな影を床に落とす。",
       "jp_plain": "窓からの光は、柔らかな影を床に落とす。",
-      "en": "",
+      "en": "Light through the windows laid soft shadows across the floor.",
       "tags": []
     },
     {
@@ -1173,7 +1173,7 @@
       "speaker_en": "",
       "jp": "風が揺らすたび、その模様が淡く波打った。",
       "jp_plain": "風が揺らすたび、その模様が淡く波打った。",
-      "en": "",
+      "en": "Whenever the breeze stirred outside, those patterns rippled faintly.",
       "tags": []
     },
     {
@@ -1185,7 +1185,7 @@
       "speaker_en": "",
       "jp": "「お待たせいたしました。\\nこちら、フォートナム＆メイソンの\\n紅茶でございます」",
       "jp_plain": "「お待たせいたしました。こちら、フォートナム＆メイソンの紅茶でございます」",
-      "en": "",
+      "en": "\"Thank you for waiting. Here is your tea—Fortnum & Mason.\"",
       "tags": []
     },
     {
@@ -1197,7 +1197,7 @@
       "speaker_en": "",
       "jp": "磨き抜かれた銀のポットから、\\n琥珀の液体がリモージュのカップに注がれる。",
       "jp_plain": "磨き抜かれた銀のポットから、琥珀の液体がリモージュのカップに注がれる。",
-      "en": "",
+      "en": "From a gleaming silver teapot, amber liquid streamed into a Limoges teacup.",
       "tags": []
     },
     {
@@ -1209,7 +1209,7 @@
       "speaker_en": "",
       "jp": "かすかな蒸気が立ち昇り、室内に芳しい香りが広がった。",
       "jp_plain": "かすかな蒸気が立ち昇り、室内に芳しい香りが広がった。",
-      "en": "",
+      "en": "Delicate wisps of steam curled upward, filling the room with a fragrant aroma.",
       "tags": []
     },
     {
@@ -1221,7 +1221,7 @@
       "speaker_en": "",
       "jp": "懐かしい香りだった。",
       "jp_plain": "懐かしい香りだった。",
-      "en": "",
+      "en": "A nostalgic scent.",
       "tags": []
     },
     {
@@ -1233,7 +1233,7 @@
       "speaker_en": "",
       "jp": "かつては私も、客人として飲み、\\nお母様と……家族と飲んだ思い出の味だ。",
       "jp_plain": "かつては私も、客人として飲み、お母様と……家族と飲んだ思い出の味だ。",
-      "en": "",
+      "en": "Once, I too had sipped it as an honored guest—a cherished taste shared with Mother and my family.",
       "tags": []
     },
     {
@@ -1245,7 +1245,7 @@
       "speaker_en": "",
       "jp": "今は%p-1;%fＭＳ ゴシック;――%p;%fuser;給仕する側として紅茶を振る舞う。\\n紅茶一つで、私の、今の立場に雲泥の差があることを痛感する。",
       "jp_plain": "今は――給仕する側として紅茶を振る舞う。紅茶一つで、私の、今の立場に雲泥の差があることを痛感する。",
-      "en": "",
+      "en": "Now—I stood on the serving side, pouring tea for others. A single cup of tea drove home the yawning abyss between my former station and my present one.",
       "tags": [
         "%p-1;",
         "%fＭＳ ゴシック;",
@@ -1262,7 +1262,7 @@
       "speaker_en": "",
       "jp": "懐かしい香りが、幸せだった頃の記憶を呼び起こし、\\n切なく胸に染みこんでいった。",
       "jp_plain": "懐かしい香りが、幸せだった頃の記憶を呼び起こし、切なく胸に染みこんでいった。",
-      "en": "",
+      "en": "The familiar fragrance stirred memories of happier days, seeping painfully into my chest.",
       "tags": []
     },
     {
@@ -1274,7 +1274,7 @@
       "speaker_en": "",
       "jp": "「ああ……ありがとう。\\n鼻をくすぐる、なんと良い香りだ」",
       "jp_plain": "「ああ……ありがとう。鼻をくすぐる、なんと良い香りだ」",
-      "en": "",
+      "en": "\"Ah... thank you. What an exquisite aroma—it tickles the nose.\"",
       "tags": []
     },
     {
@@ -1286,7 +1286,7 @@
       "speaker_en": "",
       "jp": "目を細め、深く香りを吸い込む。",
       "jp_plain": "目を細め、深く香りを吸い込む。",
-      "en": "",
+      "en": "Narrowing his eyes, Lord Bart inhaled deeply.",
       "tags": []
     },
     {
@@ -1298,7 +1298,7 @@
       "speaker_en": "",
       "jp": "その仕草は心からの感嘆に満ちていた。",
       "jp_plain": "その仕草は心からの感嘆に満ちていた。",
-      "en": "",
+      "en": "His gesture brimmed with unfeigned appreciation.",
       "tags": []
     },
     {
@@ -1310,7 +1310,7 @@
       "speaker_en": "",
       "jp": "「覚えておりますよ、バルト卿」",
       "jp_plain": "「覚えておりますよ、バルト卿」",
-      "en": "",
+      "en": "\"I remembered, Lord Bart.\"",
       "tags": []
     },
     {
@@ -1322,7 +1322,7 @@
       "speaker_en": "",
       "jp": "「あなたはトワイニングよりも、\\nフォートナム＆メイソンをお好みでしたね？」",
       "jp_plain": "「あなたはトワイニングよりも、フォートナム＆メイソンをお好みでしたね？」",
-      "en": "",
+      "en": "\"You favor Fortnum & Mason over Twinings, do you not?\"",
       "tags": []
     },
     {
@@ -1334,7 +1334,7 @@
       "speaker_en": "",
       "jp": "また、相手が喜ぶような振る舞いをする。",
       "jp_plain": "また、相手が喜ぶような振る舞いをする。",
-      "en": "",
+      "en": "Once again, he delivered the exact touch guaranteed to delight his guest.",
       "tags": []
     },
     {
@@ -1346,7 +1346,7 @@
       "speaker_en": "",
       "jp": "自分が相手の信頼に値するよう人物と思わせようと、\\n嗜好を把握し、相手の心を掴む。",
       "jp_plain": "自分が相手の信頼に値するよう人物と思わせようと、嗜好を把握し、相手の心を掴む。",
-      "en": "",
+      "en": "Mastering a man's tastes to win his heart and convince him one was worthy of trust.",
       "tags": []
     },
     {
@@ -1358,7 +1358,7 @@
       "speaker_en": "",
       "jp": "「……！\\nそこまで覚えてくださっていたとは」",
       "jp_plain": "「……！そこまで覚えてくださっていたとは」",
-      "en": "",
+      "en": "\"...! To think you remembered even a trifle like that!\"",
       "tags": []
     },
     {
@@ -1370,7 +1370,7 @@
       "speaker_en": "",
       "jp": "「小さなことこそ、人の心に触れるのです。\\n私はそうしたことを大切にしております」",
       "jp_plain": "「小さなことこそ、人の心に触れるのです。私はそうしたことを大切にしております」",
-      "en": "",
+      "en": "\"It is the small things that touch the human heart. I make a point of cherishing them.\"",
       "tags": []
     },
     {
@@ -1382,7 +1382,7 @@
       "speaker_en": "",
       "jp": "「フォートナム＆メイソンは香り豊かで、\\n渋みが少ない」",
       "jp_plain": "「フォートナム＆メイソンは香り豊かで、渋みが少ない」",
-      "en": "",
+      "en": "\"Fortnum & Mason offers a rich bouquet with very little astringency.\"",
       "tags": []
     },
     {
@@ -1394,7 +1394,7 @@
       "speaker_en": "",
       "jp": "「まろやかで上品な味わいは、\\nまさに特別なお客様にふさわしい」",
       "jp_plain": "「まろやかで上品な味わいは、まさに特別なお客様にふさわしい」",
-      "en": "",
+      "en": "\"Its mellow, refined finish is fitting for a truly distinguished guest.\"",
       "tags": []
     },
     {
@@ -1406,7 +1406,7 @@
       "speaker_en": "",
       "jp": "「もちろん私自身も好んでおります。\\nだからこそ%p-1;%fＭＳ ゴシック;――%p;%fuser;この場にこそ、最適だと考えたのです」",
       "jp_plain": "「もちろん私自身も好んでおります。だからこそ――この場にこそ、最適だと考えたのです」",
-      "en": "",
+      "en": "\"Naturally, I am quite fond of it myself. Which is why—I felt nothing else would suit this occasion.\"",
       "tags": [
         "%p-1;",
         "%fＭＳ ゴシック;",
@@ -1423,7 +1423,7 @@
       "speaker_en": "",
       "jp": "本当にバルト卿のことを、懇意にしているのだろうか。",
       "jp_plain": "本当にバルト卿のことを、懇意にしているのだろうか。",
-      "en": "",
+      "en": "Did he genuinely hold Lord Bart in such warm regard?",
       "tags": []
     },
     {
@@ -1435,7 +1435,7 @@
       "speaker_en": "",
       "jp": "それとも……、やはり自己演出なのだろうか。",
       "jp_plain": "それとも……、やはり自己演出なのだろうか。",
-      "en": "",
+      "en": "Or... was this yet another calculated performance?",
       "tags": []
     },
     {
@@ -1447,7 +1447,7 @@
       "speaker_en": "",
       "jp": "分からない……。\\nこの男の真意が計り知れない",
       "jp_plain": "分からない……。この男の真意が計り知れない",
-      "en": "",
+      "en": "I could not tell... This man's true intentions were impossible to fathom.",
       "tags": []
     },
     {
@@ -1459,7 +1459,7 @@
       "speaker_en": "",
       "jp": "「さすがポイマン卿。素晴らしい心遣いですな」",
       "jp_plain": "「さすがポイマン卿。素晴らしい心遣いですな」",
-      "en": "",
+      "en": "\"Splendid as ever, Lord Poiman. What remarkable thoughtfulness.\"",
       "tags": []
     },
     {
@@ -1471,7 +1471,7 @@
       "speaker_en": "",
       "jp": "「これくらい当主として当然のことです」",
       "jp_plain": "「これくらい当主として当然のことです」",
-      "en": "",
+      "en": "\"As host, it is only to be expected.\"",
       "tags": []
     },
     {
@@ -1483,7 +1483,7 @@
       "speaker_en": "",
       "jp": "ポイマンが無言で私に視線を送ってきた。",
       "jp_plain": "ポイマンが無言で私に視線を送ってきた。",
-      "en": "",
+      "en": "Without a word, Poiman flicked his gaze toward me.",
       "tags": []
     },
     {
@@ -1495,7 +1495,7 @@
       "speaker_en": "",
       "jp": "バルト卿に紅茶を注げ……ということだろう。",
       "jp_plain": "バルト卿に紅茶を注げ……ということだろう。",
-      "en": "",
+      "en": "He meant for me to pour Lord Bart's tea.",
       "tags": []
     },
     {
@@ -1507,7 +1507,7 @@
       "speaker_en": "",
       "jp": "「かしこまりました」",
       "jp_plain": "「かしこまりました」",
-      "en": "",
+      "en": "\"Certainly.\"",
       "tags": []
     },
     {
@@ -1519,7 +1519,7 @@
       "speaker_en": "",
       "jp": "私はそう言って足早と向かう。",
       "jp_plain": "私はそう言って足早と向かう。",
-      "en": "",
+      "en": "Murmuring compliance, I stepped briskly forward.",
       "tags": []
     },
     {
@@ -1531,7 +1531,7 @@
       "speaker_en": "",
       "jp": "バルト卿になるべく顔を見せないよう\\n深々と頭を下げつつ、紅茶を注ぐ。",
       "jp_plain": "バルト卿になるべく顔を見せないよう深々と頭を下げつつ、紅茶を注ぐ。",
-      "en": "",
+      "en": "Keeping my head bowed low so Lord Bart would catch as little of my face as possible, I poured the tea.",
       "tags": []
     },
     {
@@ -1543,7 +1543,7 @@
       "speaker_en": "",
       "jp": "ゆらゆらと琥珀色の紅茶が揺れている……\\nこの遅さが煩わしい。",
       "jp_plain": "ゆらゆらと琥珀色の紅茶が揺れている……この遅さが煩わしい。",
-      "en": "",
+      "en": "The amber stream swayed gently into the cup... its slowness felt maddening.",
       "tags": []
     },
     {
@@ -1555,7 +1555,7 @@
       "speaker_en": "",
       "jp": "「ありがとう」",
       "jp_plain": "「ありがとう」",
-      "en": "",
+      "en": "\"Thank you.\"",
       "tags": []
     },
     {
@@ -1567,7 +1567,7 @@
       "speaker_en": "",
       "jp": "温かい笑みを浮かべるバルト卿。",
       "jp_plain": "温かい笑みを浮かべるバルト卿。",
-      "en": "",
+      "en": "Lord Bart offered a warm smile.",
       "tags": []
     },
     {
@@ -1579,7 +1579,7 @@
       "speaker_en": "",
       "jp": "メイドにも礼を言える暖かさ。\\nその顔もに懐かしさを覚える。",
       "jp_plain": "メイドにも礼を言える暖かさ。その顔もに懐かしさを覚える。",
-      "en": "",
+      "en": "A man gracious enough to thank even a maid. Even his face stirred a pang of nostalgia.",
       "tags": []
     },
     {
@@ -1591,7 +1591,7 @@
       "speaker_en": "",
       "jp": "かつて彼は瑠璃川家にも訪れたことがあった。\\nこの人が喫煙室でお父様と話していると、不思議な落ち着きを感じたものだった。",
       "jp_plain": "かつて彼は瑠璃川家にも訪れたことがあった。この人が喫煙室でお父様と話していると、不思議な落ち着きを感じたものだった。",
-      "en": "",
+      "en": "He had visited House Rurikawa in years past. Whenever he sat conversing with Father in the smoking room, he had brought a curious sense of calm with him.",
       "tags": []
     },
     {
@@ -1603,7 +1603,7 @@
       "speaker_en": "",
       "jp": "……一瞬、物思いに耽ってしまったのがいけなかった。",
       "jp_plain": "……一瞬、物思いに耽ってしまったのがいけなかった。",
-      "en": "",
+      "en": "...Letting myself drift into memory for even a split second had been a mistake.",
       "tags": []
     },
     {
@@ -1615,7 +1615,7 @@
       "speaker_en": "",
       "jp": "顔を見られる前に下がろうとした、その時。",
       "jp_plain": "顔を見られる前に下がろうとした、その時。",
-      "en": "",
+      "en": "Just as I moved to step back before he could see my face—",
       "tags": []
     },
     {
@@ -1627,7 +1627,7 @@
       "speaker_en": "",
       "jp": "「%p-1;%fＭＳ ゴシック;――%p;%fuser;おや？」",
       "jp_plain": "「――おや？」",
-      "en": "",
+      "en": "\"—Oh?\"",
       "tags": [
         "%p-1;",
         "%fＭＳ ゴシック;",
@@ -1644,7 +1644,7 @@
       "speaker_en": "",
       "jp": "「……っ」",
       "jp_plain": "「……っ」",
-      "en": "",
+      "en": "\"...!\"",
       "tags": []
     },
     {
@@ -1656,7 +1656,7 @@
       "speaker_en": "",
       "jp": "「ポイマン卿、彼女はもしや……」",
       "jp_plain": "「ポイマン卿、彼女はもしや……」",
-      "en": "",
+      "en": "\"Lord Poiman, could she by any chance be...\"",
       "tags": []
     },
     {
@@ -1668,7 +1668,7 @@
       "speaker_en": "",
       "jp": "バルト卿は私の顔をまじまじと見ている。",
       "jp_plain": "バルト卿は私の顔をまじまじと見ている。",
-      "en": "",
+      "en": "Lord Bart stared intently at my face.",
       "tags": []
     },
     {
@@ -1680,7 +1680,7 @@
       "speaker_en": "",
       "jp": "ここで顔を背けて下がろうかと思ったが、\\nそれは無礼だ……。",
       "jp_plain": "ここで顔を背けて下がろうかと思ったが、それは無礼だ……。",
-      "en": "",
+      "en": "I considered averting my eyes and retreating immediately, yet that would be unpardonably rude...",
       "tags": []
     },
     {
@@ -1692,7 +1692,7 @@
       "speaker_en": "",
       "jp": "「…………」",
       "jp_plain": "「…………」",
-      "en": "",
+      "en": "\".........\"",
       "tags": []
     },
     {
@@ -1704,7 +1704,7 @@
       "speaker_en": "",
       "jp": "バルト卿に目を合わせるのも、\\n無視するのもはばかれる……。",
       "jp_plain": "バルト卿に目を合わせるのも、無視するのもはばかれる……。",
-      "en": "",
+      "en": "I could neither meet Lord Bart's eyes nor ignore him...",
       "tags": []
     },
     {
@@ -1716,7 +1716,7 @@
       "speaker_en": "",
       "jp": "迷っている暇などない。",
       "jp_plain": "迷っている暇などない。",
-      "en": "",
+      "en": "There was no time to hesitate.",
       "tags": []
     },
     {
@@ -1728,7 +1728,7 @@
       "speaker_en": "",
       "jp": "私はその場をしのぐために、\\nポイマンに視線を向けた。",
       "jp_plain": "私はその場をしのぐために、ポイマンに視線を向けた。",
-      "en": "",
+      "en": "To weather the moment, I turned my gaze toward Poiman.",
       "tags": []
     },
     {
@@ -1740,7 +1740,7 @@
       "speaker_en": "",
       "jp": "ポイマンはそんな私を見て\\n『ふ……』と息を漏らした。",
       "jp_plain": "ポイマンはそんな私を見て『ふ……』と息を漏らした。",
-      "en": "",
+      "en": "Meeting my eyes, Poiman let out a quiet breath—'Heh...'",
       "tags": []
     },
     {
@@ -1752,7 +1752,7 @@
       "speaker_en": "",
       "jp": "「ええ……そうです……さすがバルト卿」",
       "jp_plain": "「ええ……そうです……さすがバルト卿」",
-      "en": "",
+      "en": "\"Yes... indeed she is. Sharp eyes as ever, Lord Bart.\"",
       "tags": []
     },
     {
@@ -1764,7 +1764,7 @@
       "speaker_en": "",
       "jp": "「やはり……！\\nしかし、なぜそのご令嬢がここに？」",
       "jp_plain": "「やはり……！しかし、なぜそのご令嬢がここに？」",
-      "en": "",
+      "en": "\"I thought so...! Good heavens, why is the young lady of that house here?\"",
       "tags": []
     },
     {
@@ -1776,7 +1776,7 @@
       "speaker_en": "",
       "jp": "問いかける声は真剣そのもので、\\n同情と驚きが入り混じっていた。",
       "jp_plain": "問いかける声は真剣そのもので、同情と驚きが入り混じっていた。",
-      "en": "",
+      "en": "His voice was dead earnest, laced equally with sympathy and shock.",
       "tags": []
     },
     {
@@ -1788,7 +1788,7 @@
       "speaker_en": "",
       "jp": "「…………」",
       "jp_plain": "「…………」",
-      "en": "",
+      "en": "\".........\"",
       "tags": []
     },
     {
@@ -1800,7 +1800,7 @@
       "speaker_en": "",
       "jp": "そういうことだったのね……。",
       "jp_plain": "そういうことだったのね……。",
-      "en": "",
+      "en": "So that was it...",
       "tags": []
     },
     {
@@ -1812,7 +1812,7 @@
       "speaker_en": "",
       "jp": "やられた……完全にしてやられた。",
       "jp_plain": "やられた……完全にしてやられた。",
-      "en": "",
+      "en": "He got me... he had played me completely.",
       "tags": []
     },
     {
@@ -1824,7 +1824,7 @@
       "speaker_en": "",
       "jp": "この場で私とバルト卿が出会うことも。",
       "jp_plain": "この場で私とバルト卿が出会うことも。",
-      "en": "",
+      "en": "My crossing paths with Lord Bart here.",
       "tags": []
     },
     {
@@ -1836,7 +1836,7 @@
       "speaker_en": "",
       "jp": "バルト卿が私に気付くことも。",
       "jp_plain": "バルト卿が私に気付くことも。",
-      "en": "",
+      "en": "Lord Bart recognizing my face.",
       "tags": []
     },
     {
@@ -1848,7 +1848,7 @@
       "speaker_en": "",
       "jp": "すべて%p-1;%fＭＳ ゴシック;――",
       "jp_plain": "すべて――",
-      "en": "",
+      "en": "Every last piece—",
       "tags": [
         "%p-1;",
         "%fＭＳ ゴシック;"
@@ -1863,7 +1863,7 @@
       "speaker_en": "",
       "jp": "この男によって仕組まれていたんだ。",
       "jp_plain": "この男によって仕組まれていたんだ。",
-      "en": "",
+      "en": "Had been orchestrated by this man from the start.",
       "tags": []
     },
     {
@@ -1875,7 +1875,7 @@
       "speaker_en": "",
       "jp": "過去バルト卿が瑠璃川家を\\n訪れていたことも全部知っている。",
       "jp_plain": "過去バルト卿が瑠璃川家を訪れていたことも全部知っている。",
-      "en": "",
+      "en": "He had known all along that Lord Bart used to visit House Rurikawa.",
       "tags": []
     },
     {
@@ -1887,7 +1887,7 @@
       "speaker_en": "",
       "jp": "それを知っていて今日という舞台が用意されていた。",
       "jp_plain": "それを知っていて今日という舞台が用意されていた。",
-      "en": "",
+      "en": "Knowing that, he had set this entire stage for today.",
       "tags": []
     },
     {
@@ -1899,7 +1899,7 @@
       "speaker_en": "",
       "jp": "なんてことを……！",
       "jp_plain": "なんてことを……！",
-      "en": "",
+      "en": "How dare he...!",
       "tags": []
     },
     {
@@ -1911,7 +1911,7 @@
       "speaker_en": "",
       "jp": "この男はどこまで、私を……。",
       "jp_plain": "この男はどこまで、私を……。",
-      "en": "",
+      "en": "How far did this man intend to go to humiliate me—",
       "tags": []
     },
     {
@@ -1923,7 +1923,7 @@
       "speaker_en": "",
       "jp": "瑠璃川家を、辱めるの……！",
       "jp_plain": "瑠璃川家を、辱めるの……！",
-      "en": "",
+      "en": "To humiliate House Rurikawa...!",
       "tags": []
     },
     {
@@ -1935,7 +1935,7 @@
       "speaker_en": "",
       "jp": "「無理に答える必要はありません。\\n私が説明いたしましょう」",
       "jp_plain": "「無理に答える必要はありません。私が説明いたしましょう」",
-      "en": "",
+      "en": "\"You need not force yourself to answer. Allow me to explain.\"",
       "tags": []
     },
     {
@@ -1947,7 +1947,7 @@
       "speaker_en": "",
       "jp": "「い、いえ……！　不躾をお許しください」",
       "jp_plain": "「い、いえ……！　不躾をお許しください」",
-      "en": "",
+      "en": "\"N-No...! Please forgive my impertinence!\"",
       "tags": []
     },
     {
@@ -1959,7 +1959,7 @@
       "speaker_en": "",
       "jp": "「当然の疑問です。お気になさらず」",
       "jp_plain": "「当然の疑問です。お気になさらず」",
-      "en": "",
+      "en": "\"A perfectly natural question. Think nothing of it.\"",
       "tags": []
     },
     {
@@ -1971,7 +1971,7 @@
       "speaker_en": "",
       "jp": "「瑠璃川君も、すまなかったね。\\n私の配慮が足りなかった」",
       "jp_plain": "「瑠璃川君も、すまなかったね。私の配慮が足りなかった」",
-      "en": "",
+      "en": "\"And my apologies to you as well, Miss Rurikawa. I was insufficiently considerate.\"",
       "tags": []
     },
     {
@@ -1983,7 +1983,7 @@
       "speaker_en": "",
       "jp": "「……私のような者にまで。\\nご配慮いただきありがとうございます」",
       "jp_plain": "「……私のような者にまで。ご配慮いただきありがとうございます」",
-      "en": "",
+      "en": "\"...Thank you for extending such consideration even to the likes of me.\"",
       "tags": []
     },
     {
@@ -1995,7 +1995,7 @@
       "speaker_en": "",
       "jp": "……言葉だけ。",
       "jp_plain": "……言葉だけ。",
-      "en": "",
+      "en": "...Empty words.",
       "tags": []
     },
     {
@@ -2007,7 +2007,7 @@
       "speaker_en": "",
       "jp": "感謝などしていない。",
       "jp_plain": "感謝などしていない。",
-      "en": "",
+      "en": "I felt not an ounce of gratitude.",
       "tags": []
     },
     {
@@ -2019,7 +2019,7 @@
       "speaker_en": "",
       "jp": "沸き上がる感情をグッと抑えて、\\nいつもの表情を貼り付ける。",
       "jp_plain": "沸き上がる感情をグッと抑えて、いつもの表情を貼り付ける。",
-      "en": "",
+      "en": "Crushing down the fury surging inside me, I pasted my usual composed mask onto my face.",
       "tags": []
     },
     {
@@ -2031,7 +2031,7 @@
       "speaker_en": "",
       "jp": "「瑠璃川家はすでに没落した。\\nだからこそ、我が屋敷で務めてもらっているのです」",
       "jp_plain": "「瑠璃川家はすでに没落した。だからこそ、我が屋敷で務めてもらっているのです」",
-      "en": "",
+      "en": "\"House Rurikawa has already fallen. That is why I have taken her into service at my manor.\"",
       "tags": []
     },
     {
@@ -2043,7 +2043,7 @@
       "speaker_en": "",
       "jp": "「“メイド”として」",
       "jp_plain": "「“メイド”として」",
-      "en": "",
+      "en": "\"As a 'maid.'\"",
       "tags": []
     },
     {
@@ -2055,7 +2055,7 @@
       "speaker_en": "",
       "jp": "その言葉とともに、視線が突き刺さる。\\nバルト卿が息を呑む。",
       "jp_plain": "その言葉とともに、視線が突き刺さる。バルト卿が息を呑む。",
-      "en": "",
+      "en": "With those words, gazes pierced straight through me. Lord Bart caught his breath.",
       "tags": []
     },
     {
@@ -2067,7 +2067,7 @@
       "speaker_en": "",
       "jp": "従順な仮面を被るしかない。",
       "jp_plain": "従順な仮面を被るしかない。",
-      "en": "",
+      "en": "I had no choice but to wear the mask of obedience.",
       "tags": []
     },
     {
@@ -2079,7 +2079,7 @@
       "speaker_en": "",
       "jp": "「はい、その通りでございます」",
       "jp_plain": "「はい、その通りでございます」",
-      "en": "",
+      "en": "\"Yes, precisely so.\"",
       "tags": []
     },
     {
@@ -2091,7 +2091,7 @@
       "speaker_en": "",
       "jp": "「ポイマン様のお心遣いにより、\\n務めを果たしております」",
       "jp_plain": "「ポイマン様のお心遣いにより、務めを果たしております」",
-      "en": "",
+      "en": "\"Thanks to Lord Poiman's gracious kindness, I am permitted to carry out my duties here.\"",
       "tags": []
     },
     {
@@ -2103,7 +2103,7 @@
       "speaker_en": "",
       "jp": "違う。",
       "jp_plain": "違う。",
-      "en": "",
+      "en": "No.",
       "tags": []
     },
     {
@@ -2115,7 +2115,7 @@
       "speaker_en": "",
       "jp": "これはあくまで、この場を収めるための言葉。\\n決して、私の本心ではない。",
       "jp_plain": "これはあくまで、この場を収めるための言葉。決して、私の本心ではない。",
-      "en": "",
+      "en": "These were only words meant to smooth over the moment—never my true feelings.",
       "tags": []
     },
     {
@@ -2127,7 +2127,7 @@
       "speaker_en": "",
       "jp": "頭では理解しているのに、\\n嘘を口にすると、それが真実に変わっていく気がした。",
       "jp_plain": "頭では理解しているのに、嘘を口にすると、それが真実に変わっていく気がした。",
-      "en": "",
+      "en": "My mind knew that, and yet the more I spoke the lie aloud, the more it felt as though the lie were turning into truth.",
       "tags": []
     },
     {
@@ -2139,7 +2139,7 @@
       "speaker_en": "",
       "jp": "「素晴らしい……！　さすがはポイマン卿」",
       "jp_plain": "「素晴らしい……！　さすがはポイマン卿」",
-      "en": "",
+      "en": "\"Magnificent...! Truly worthy of you, Lord Poiman!\"",
       "tags": []
     },
     {
@@ -2151,7 +2151,7 @@
       "speaker_en": "",
       "jp": "ぱん、と膝を叩いてバルト卿が賛嘆した。\\n何がそんなに素晴らしいと思ったのか……。",
       "jp_plain": "ぱん、と膝を叩いてバルト卿が賛嘆した。何がそんなに素晴らしいと思ったのか……。",
-      "en": "",
+      "en": "Slapping his knee, Lord Bart burst into admiration. Whatever on earth did he find so magnificent...?",
       "tags": []
     },
     {
@@ -2163,7 +2163,7 @@
       "speaker_en": "",
       "jp": "「当然のことです。\\n感謝しているのは、むしろ私の方ですよ」",
       "jp_plain": "「当然のことです。感謝しているのは、むしろ私の方ですよ」",
-      "en": "",
+      "en": "\"It was the least I could do. If anything, I am the one who ought to be grateful.\"",
       "tags": []
     },
     {
@@ -2175,7 +2175,7 @@
       "speaker_en": "",
       "jp": "まただ。",
       "jp_plain": "まただ。",
-      "en": "",
+      "en": "There he went again.",
       "tags": []
     },
     {
@@ -2187,7 +2187,7 @@
       "speaker_en": "",
       "jp": "言葉一つで『徳の人』を演じる。",
       "jp_plain": "言葉一つで『徳の人』を演じる。",
-      "en": "",
+      "en": "Playing the 'man of virtue' with a single well-placed phrase.",
       "tags": []
     },
     {
@@ -2199,7 +2199,7 @@
       "speaker_en": "",
       "jp": "「感謝……と、言いますと？」",
       "jp_plain": "「感謝……と、言いますと？」",
-      "en": "",
+      "en": "\"Grateful... how do you mean?\"",
       "tags": []
     },
     {
@@ -2211,7 +2211,7 @@
       "speaker_en": "",
       "jp": "「貴族……それもあの瑠璃川家出身ということもあり、\\n品性や立ち振る舞いは申し分ない」",
       "jp_plain": "「貴族……それもあの瑠璃川家出身ということもあり、品性や立ち振る舞いは申し分ない」",
-      "en": "",
+      "en": "\"Being of noble birth—and from the illustrious House Rurikawa at that—her refinement and bearing are beyond reproach.\"",
       "tags": []
     },
     {
@@ -2223,7 +2223,7 @@
       "speaker_en": "",
       "jp": "「メイドとして務めてもらっているのが、\\n申し訳ないほどですよ」",
       "jp_plain": "「メイドとして務めてもらっているのが、申し訳ないほどですよ」",
-      "en": "",
+      "en": "\"Why, I almost feel guilty having her serve merely as a maid.\"",
       "tags": []
     },
     {
@@ -2235,7 +2235,7 @@
       "speaker_en": "",
       "jp": "「それはそれは。\\nやはり違いますか？　貴族出身では」",
       "jp_plain": "「それはそれは。やはり違いますか？　貴族出身では」",
-      "en": "",
+      "en": "\"Indeed, indeed! Does noble breeding truly make such a difference?\"",
       "tags": []
     },
     {
@@ -2247,7 +2247,7 @@
       "speaker_en": "",
       "jp": "「ええ、違いますね。\\n高等教育のおかげとも言えますが、\\nもっと他のところに違いがある」",
       "jp_plain": "「ええ、違いますね。高等教育のおかげとも言えますが、もっと他のところに違いがある」",
-      "en": "",
+      "en": "\"Oh, unmistakably. One might credit her higher education, yet the difference runs deeper than that.\"",
       "tags": []
     },
     {
@@ -2259,7 +2259,7 @@
       "speaker_en": "",
       "jp": "「例えるなら%p-1;%fＭＳ ゴシック;――%p;%fuser;今飲んでいる紅茶。\\nフォートナム＆メイソンと、\\n雑味を多く含む下級茶葉ほどの違い」",
       "jp_plain": "「例えるなら――今飲んでいる紅茶。フォートナム＆メイソンと、雑味を多く含む下級茶葉ほどの違い」",
-      "en": "",
+      "en": "\"To put it in terms of the tea we are drinking—it is the difference between Fortnum & Mason and coarse, low-grade leaves rife with impurities.\"",
       "tags": [
         "%p-1;",
         "%fＭＳ ゴシック;",
@@ -2276,7 +2276,7 @@
       "speaker_en": "",
       "jp": "「その差は歴然。\\nミルクを多く入れても舌の上にざらついた味が残ります」",
       "jp_plain": "「その差は歴然。ミルクを多く入れても舌の上にざらついた味が残ります」",
-      "en": "",
+      "en": "\"The gap is stark. No matter how much milk you pour into cheap tea, a rough, gritty bitterness lingers on the tongue.\"",
       "tags": []
     },
     {
@@ -2288,7 +2288,7 @@
       "speaker_en": "",
       "jp": "「…………」",
       "jp_plain": "「…………」",
-      "en": "",
+      "en": "\".........\"",
       "tags": []
     },
     {
@@ -2300,7 +2300,7 @@
       "speaker_en": "",
       "jp": "一瞬だけ、レイナへと流れる視線。",
       "jp_plain": "一瞬だけ、レイナへと流れる視線。",
-      "en": "",
+      "en": "For a single instant, a glance drifted toward Reina.",
       "tags": []
     },
     {
@@ -2312,7 +2312,7 @@
       "speaker_en": "",
       "jp": "短い間が、冷たく空気を縛った。",
       "jp_plain": "短い間が、冷たく空気を縛った。",
-      "en": "",
+      "en": "A brief silence froze the air in the room.",
       "tags": []
     },
     {
@@ -2324,7 +2324,7 @@
       "speaker_en": "",
       "jp": "「失礼。あまり良い例えではありませんでしたね」",
       "jp_plain": "「失礼。あまり良い例えではありませんでしたね」",
-      "en": "",
+      "en": "\"Forgive me. That was not a very tactful analogy.\"",
       "tags": []
     },
     {
@@ -2336,7 +2336,7 @@
       "speaker_en": "",
       "jp": "「いつも感謝していますよ。瑠璃川君。\\n君の存在で他のメイドたちにも薫陶が行き届く」",
       "jp_plain": "「いつも感謝していますよ。瑠璃川君。君の存在で他のメイドたちにも薫陶が行き届く」",
-      "en": "",
+      "en": "\"I am always grateful to you, Miss Rurikawa. Your mere presence elevates the refinement of the other maids as well.\"",
       "tags": []
     },
     {
@@ -2348,7 +2348,7 @@
       "speaker_en": "",
       "jp": "「なるほど……ここでは素晴らしい女性が\\n何人も育つのでしょうな……」",
       "jp_plain": "「なるほど……ここでは素晴らしい女性が何人も育つのでしょうな……」",
-      "en": "",
+      "en": "\"I see... No doubt this manor will cultivate quite a number of remarkable young women...\"",
       "tags": []
     },
     {
@@ -2360,7 +2360,7 @@
       "speaker_en": "",
       "jp": "「勿体ないお言葉、ありがとうございます」",
       "jp_plain": "「勿体ないお言葉、ありがとうございます」",
-      "en": "",
+      "en": "\"I am unworthy of such generous praise. Thank you very much.\"",
       "tags": []
     },
     {
@@ -2372,7 +2372,7 @@
       "speaker_en": "",
       "jp": "……感謝なんてしていない。",
       "jp_plain": "……感謝なんてしていない。",
-      "en": "",
+      "en": "...I was not grateful in the least.",
       "tags": []
     },
     {
@@ -2384,7 +2384,7 @@
       "speaker_en": "",
       "jp": "憤る代わりに、\\n心の中で、誇りを奮い立たせた。",
       "jp_plain": "憤る代わりに、心の中で、誇りを奮い立たせた。",
-      "en": "",
+      "en": "Instead of giving way to rage, I steeled my pride silently in my chest.",
       "tags": []
     },
     {
@@ -2396,7 +2396,7 @@
       "speaker_en": "",
       "jp": "「さて、そろそろ業務提携の話に入りましょう。\\n実になる話にしたいものです」",
       "jp_plain": "「さて、そろそろ業務提携の話に入りましょう。実になる話にしたいものです」",
-      "en": "",
+      "en": "\"Now then, shall we move on to our business partnership? I trust our discussion will prove most fruitful.\"",
       "tags": []
     }
   ]

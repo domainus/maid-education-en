@@ -4,7 +4,7 @@
   "source_bin_rel": "_hxv4_hash/0FD3480DDD67B91E/00000128_00789ABB2F9FF13643240EBC5D7D3727AB8429FE2C3F8E1E83BFF1A8892EF700.bin",
   "source_json_rel": "_hxv4_hash/0FD3480DDD67B91E/00000128_00789ABB2F9FF13643240EBC5D7D3727AB8429FE2C3F8E1E83BFF1A8892EF700.bin.json",
   "scene_title_jp": "二章",
-  "scene_title_en": "",
+  "scene_title_en": "Chapter 2",
   "line_count": 167,
   "entries": [
     {
@@ -16,7 +16,7 @@
       "speaker_en": "",
       "jp": "「頼まれた食料品はお肉、野菜、調味料……あの、あれなんでしょう！」",
       "jp_plain": "「頼まれた食料品はお肉、野菜、調味料……あの、あれなんでしょう！」",
-      "en": "",
+      "en": "\"The groceries we were asked to buy are meat, vegetables, seasonings... Oh, what on earth is that?!\"",
       "tags": []
     },
     {
@@ -28,7 +28,7 @@
       "speaker_en": "",
       "jp": "カレンはちらほらと目移りしている。知らない香りのする謎のスパイスを嗅ぎ、干し魚をじっと見つめ。",
       "jp_plain": "カレンはちらほらと目移りしている。知らない香りのする謎のスパイスを嗅ぎ、干し魚をじっと見つめ。",
-      "en": "",
+      "en": "Karen's eyes kept darting from stall to stall. She sniffed an unfamiliar, mysterious spice and stared intently at a rack of dried fish.",
       "tags": []
     },
     {
@@ -40,7 +40,7 @@
       "speaker_en": "",
       "jp": "「ロングペッパー？　コショウの仲間なのかしら。\\nどんな味が……じゃないわ。お使いのチェックよ」",
       "jp_plain": "「ロングペッパー？　コショウの仲間なのかしら。どんな味が……じゃないわ。お使いのチェックよ」",
-      "en": "",
+      "en": "\"Long pepper? A relative of black pepper, perhaps? I wonder what it tastes like—no, focus. Let's check our errand list.\"",
       "tags": []
     },
     {
@@ -52,7 +52,7 @@
       "speaker_en": "",
       "jp": "気が散る二人で手の中のメモを見る。",
       "jp_plain": "気が散る二人で手の中のメモを見る。",
-      "en": "",
+      "en": "Equally distracted, the two of us peered down at the note in our hands.",
       "tags": []
     },
     {
@@ -64,7 +64,7 @@
       "speaker_en": "",
       "jp": "「あれ？　日用品って、石鹸とろうそくでしたよね？\\nさっき買いましたよね？」",
       "jp_plain": "「あれ？　日用品って、石鹸とろうそくでしたよね？さっき買いましたよね？」",
-      "en": "",
+      "en": "\"Huh? For household supplies, it was soap and candles, right? Didn't we buy those earlier?\"",
       "tags": []
     },
     {
@@ -76,7 +76,7 @@
       "speaker_en": "",
       "jp": "「洗剤もよ」",
       "jp_plain": "「洗剤もよ」",
-      "en": "",
+      "en": "\"Detergent as well.\"",
       "tags": []
     },
     {
@@ -88,7 +88,7 @@
       "speaker_en": "",
       "jp": "「わわっ！　そうでした！\\n危ない危ない、私ひとりじゃ忘れるところでした！」",
       "jp_plain": "「わわっ！　そうでした！危ない危ない、私ひとりじゃ忘れるところでした！」",
-      "en": "",
+      "en": "\"Whoa! That's right! Close call—I would've completely forgotten if I were on my own!\"",
       "tags": []
     },
     {
@@ -100,7 +100,7 @@
       "speaker_en": "",
       "jp": "「買い忘れたら、\\nレイナさんに怒られちゃいますもんね……」",
       "jp_plain": "「買い忘れたら、レイナさんに怒られちゃいますもんね……」",
-      "en": "",
+      "en": "\"If we forget to buy something, Miss Reina will scold us...\"",
       "tags": []
     },
     {
@@ -112,7 +112,7 @@
       "speaker_en": "",
       "jp": "「そうね。かわりに得体の知れないスパイスを買って帰ったりしたら……」",
       "jp_plain": "「そうね。かわりに得体の知れないスパイスを買って帰ったりしたら……」",
-      "en": "",
+      "en": "\"Indeed. Imagine if we came back with some mysterious spice instead...\"",
       "tags": []
     },
     {
@@ -124,7 +124,7 @@
       "speaker_en": "",
       "jp": "土曜の午前中。",
       "jp_plain": "土曜の午前中。",
-      "en": "",
+      "en": "Saturday morning.",
       "tags": []
     },
     {
@@ -136,7 +136,7 @@
       "speaker_en": "",
       "jp": "買い物を頼まれ、私はカレンと街の市場へとやってきた。",
       "jp_plain": "買い物を頼まれ、私はカレンと街の市場へとやってきた。",
-      "en": "",
+      "en": "Sent out on a shopping errand, Karen and I had come to the town market.",
       "tags": []
     },
     {
@@ -148,7 +148,7 @@
       "speaker_en": "",
       "jp": "ここまで、何人かのメイドも同行していた。\\nみんなは自由時間を楽しむのだろう。\\n一方私たちは買い出しだ。",
       "jp_plain": "ここまで、何人かのメイドも同行していた。みんなは自由時間を楽しむのだろう。一方私たちは買い出しだ。",
-      "en": "",
+      "en": "Several other maids had ridden along with us as far as town. The rest of them would be enjoying their free time, while the two of us were stuck with the supply run.",
       "tags": []
     },
     {
@@ -160,7 +160,7 @@
       "speaker_en": "",
       "jp": "「二人とも、そういうのが好きなの？\\n買い食いや、余計なものを買うのが……無駄遣い……」",
       "jp_plain": "「二人とも、そういうのが好きなの？買い食いや、余計なものを買うのが……無駄遣い……」",
-      "en": "",
+      "en": "\"Do you two really enjoy that sort of thing? Snacking on street food, buying frivolous things... wasting money...\"",
       "tags": []
     },
     {
@@ -172,7 +172,7 @@
       "speaker_en": "",
       "jp": "赤毛も華やかなアンナは皆の目を惹いている。ただ私たちと同じ方向に歩いているだけなのに。",
       "jp_plain": "赤毛も華やかなアンナは皆の目を惹いている。ただ私たちと同じ方向に歩いているだけなのに。",
-      "en": "",
+      "en": "Anna, with her striking red hair, drew everyone's eyes even when she was merely walking in the same direction as us.",
       "tags": []
     },
     {
@@ -184,7 +184,7 @@
       "speaker_en": "",
       "jp": "「アンナさんは嫌いですか？\\n私、ちっちゃい頃からジンジャーマンを買って食べてたので、つい無駄遣いしちゃいます」",
       "jp_plain": "「アンナさんは嫌いですか？私、ちっちゃい頃からジンジャーマンを買って食べてたので、つい無駄遣いしちゃいます」",
-      "en": "",
+      "en": "\"Don't you like it, Anna? Ever since I was little I've bought gingerbread men to munch on, so I always end up splurging a bit.\"",
       "tags": []
     },
     {
@@ -196,7 +196,7 @@
       "speaker_en": "",
       "jp": "「浪費には気をつけなきゃいけない。堕落につながるわ。\\nリスト、随分長いのね……そんなに買うの？」",
       "jp_plain": "「浪費には気をつけなきゃいけない。堕落につながるわ。リスト、随分長いのね……そんなに買うの？」",
-      "en": "",
+      "en": "\"One must guard against extravagance. It leads to moral decay. Your list is awfully long... are you really buying all of that?\"",
       "tags": []
     },
     {
@@ -208,7 +208,7 @@
       "speaker_en": "",
       "jp": "「レイナさんや皆さんからの頼まれものなんです。\\n執事長さんやポイマン様からもあります」",
       "jp_plain": "「レイナさんや皆さんからの頼まれものなんです。執事長さんやポイマン様からもあります」",
-      "en": "",
+      "en": "\"They're requests from Miss Reina and the other maids, plus orders from the head butler and Lord Poiman.\"",
       "tags": []
     },
     {
@@ -220,7 +220,7 @@
       "speaker_en": "",
       "jp": "ポイマンの名が出た瞬間、アンナが少し首筋を強張らせた。",
       "jp_plain": "ポイマンの名が出た瞬間、アンナが少し首筋を強張らせた。",
-      "en": "",
+      "en": "The moment Poiman's name was mentioned, the nape of Anna's neck stiffened ever so slightly.",
       "tags": []
     },
     {
@@ -232,7 +232,7 @@
       "speaker_en": "",
       "jp": "「そんなの適当に逃げちゃいなさいよ。\\nでないと手間が増えて手に負えなくなる」",
       "jp_plain": "「そんなの適当に逃げちゃいなさいよ。でないと手間が増えて手に負えなくなる」",
-      "en": "",
+      "en": "\"You should just duck out of that sort of chore. Otherwise they'll keep piling more on until you can't handle it.\"",
       "tags": []
     },
     {
@@ -244,7 +244,7 @@
       "speaker_en": "",
       "jp": "メイが気だるげに囁いた。私たちより長く務める彼女は、馬車を降りるなりすぐにタバコに火をつけた。\\nたまに隠れて吸っていることを私は知っている。",
       "jp_plain": "メイが気だるげに囁いた。私たちより長く務める彼女は、馬車を降りるなりすぐにタバコに火をつけた。たまに隠れて吸っていることを私は知っている。",
-      "en": "",
+      "en": "May murmured languidly. Having served at the manor longer than we had, she had lit a cigarette the moment she stepped off the carriage. I knew she occasionally sneaked smokes on the sly.",
       "tags": []
     },
     {
@@ -256,7 +256,7 @@
       "speaker_en": "",
       "jp": "「主の頼まれごとから逃げるなんて考えられません。\\n皆さんもお困りだからでしょう？」",
       "jp_plain": "「主の頼まれごとから逃げるなんて考えられません。皆さんもお困りだからでしょう？」",
-      "en": "",
+      "en": "\"I could never imagine shirking an errand from our master. Besides, everyone is counting on us.\"",
       "tags": []
     },
     {
@@ -268,7 +268,7 @@
       "speaker_en": "",
       "jp": "「真面目ねー。やっぱり瑠璃川みたいな大層な名前だと、真面目にしてなきゃ目立っちゃう感じ？」",
       "jp_plain": "「真面目ねー。やっぱり瑠璃川みたいな大層な名前だと、真面目にしてなきゃ目立っちゃう感じ？」",
-      "en": "",
+      "en": "\"My, how earnest. I suppose when you carry a grand name like Rurikawa, you have to stay prim and proper or you'll stick out, hmm?\"",
       "tags": []
     },
     {
@@ -280,7 +280,7 @@
       "speaker_en": "",
       "jp": "私の心を一瞬刺しておいて、メイはひらひらと手を振った。",
       "jp_plain": "私の心を一瞬刺しておいて、メイはひらひらと手を振った。",
-      "en": "",
+      "en": "Having landed that passing jab at my heart, May waved a breezy hand.",
       "tags": []
     },
     {
@@ -292,7 +292,7 @@
       "speaker_en": "",
       "jp": "「ご主人様の御命令なんて、いやですぅって甘えとけばお許しくださるんじゃない？」",
       "jp_plain": "「ご主人様の御命令なんて、いやですぅって甘えとけばお許しくださるんじゃない？」",
-      "en": "",
+      "en": "\"If it's an order from Master, couldn't you just pout, say 'I don't wanna,' and coax him into letting you off?\"",
       "tags": []
     },
     {
@@ -304,7 +304,7 @@
       "speaker_en": "",
       "jp": "声に何かが匂った。私たちにだけ通じる、隠微な何か。",
       "jp_plain": "声に何かが匂った。私たちにだけ通じる、隠微な何か。",
-      "en": "",
+      "en": "There was a distinct undertone in her voice—something furtive and suggestive, meant only for those in the know.",
       "tags": []
     },
     {
@@ -316,7 +316,7 @@
       "speaker_en": "",
       "jp": "アンナが一瞬足を止めた。まるで遠ざかるように。",
       "jp_plain": "アンナが一瞬足を止めた。まるで遠ざかるように。",
-      "en": "",
+      "en": "Anna paused for a split second, as if putting distance between herself and the remark.",
       "tags": []
     },
     {
@@ -328,7 +328,7 @@
       "speaker_en": "",
       "jp": "「私はここで失礼するわ。二人とも頑張って」",
       "jp_plain": "「私はここで失礼するわ。二人とも頑張って」",
-      "en": "",
+      "en": "\"I shall take my leave here. Do your best, you two.\"",
       "tags": []
     },
     {
@@ -340,7 +340,7 @@
       "speaker_en": "",
       "jp": "美しい赤毛をなびかせ、道行く人の視線を浴びながら、アンナは私たちを追い抜き歩いていく。",
       "jp_plain": "美しい赤毛をなびかせ、道行く人の視線を浴びながら、アンナは私たちを追い抜き歩いていく。",
-      "en": "",
+      "en": "Her gorgeous red hair catching the breeze beneath the gazes of passersby, Anna strode past us and walked on.",
       "tags": []
     },
     {
@@ -352,7 +352,7 @@
       "speaker_en": "",
       "jp": "街の広場へ。そちらには美しい大聖堂がある。",
       "jp_plain": "街の広場へ。そちらには美しい大聖堂がある。",
-      "en": "",
+      "en": "Toward the town square, where a magnificent cathedral stood.",
       "tags": []
     },
     {
@@ -364,7 +364,7 @@
       "speaker_en": "",
       "jp": "「きをつけてー」",
       "jp_plain": "「きをつけてー」",
-      "en": "",
+      "en": "\"Be carefuuul!\"",
       "tags": []
     },
     {
@@ -376,7 +376,7 @@
       "speaker_en": "",
       "jp": "「あの子、ちっともまわりと馴染まないのよねえ。\\nいっつも教会で懺悔ばっかり。\\n何を神様に謝ることがあるのかしら」",
       "jp_plain": "「あの子、ちっともまわりと馴染まないのよねえ。いっつも教会で懺悔ばっかり。何を神様に謝ることがあるのかしら」",
-      "en": "",
+      "en": "\"That girl never fits in with anyone, does she? Always off confessing at church. What on earth could she have to apologize to God for?\"",
       "tags": []
     },
     {
@@ -388,7 +388,7 @@
       "speaker_en": "",
       "jp": "私に少し崩れたウィンクを送り、メイは離れていく。",
       "jp_plain": "私に少し崩れたウィンクを送り、メイは離れていく。",
-      "en": "",
+      "en": "Tossing me a slightly crooked wink, May turned to leave.",
       "tags": []
     },
     {
@@ -400,7 +400,7 @@
       "speaker_en": "",
       "jp": "「わたし無駄遣いしてくるわね。おつかい頑張って」",
       "jp_plain": "「わたし無駄遣いしてくるわね。おつかい頑張って」",
-      "en": "",
+      "en": "\"I'm off to go waste some money myself. Good luck with the errands.\"",
       "tags": []
     },
     {
@@ -412,7 +412,7 @@
       "speaker_en": "",
       "jp": "タバコを足元で踏み消して、表通りの方に去っていく。",
       "jp_plain": "タバコを足元で踏み消して、表通りの方に去っていく。",
-      "en": "",
+      "en": "She ground her cigarette out beneath her heel and strolled toward the main avenue.",
       "tags": []
     },
     {
@@ -424,7 +424,7 @@
       "speaker_en": "",
       "jp": "そちらには洒落た店が幾つもある。今の私に用はないけれど、いつか自分のための買い物をする場所として覚えておきたい。",
       "jp_plain": "そちらには洒落た店が幾つもある。今の私に用はないけれど、いつか自分のための買い物をする場所として覚えておきたい。",
-      "en": "",
+      "en": "A number of fashionable shops lined that street. I had no business there as I was now, yet I wanted to remember it for the day I might shop for myself again.",
       "tags": []
     },
     {
@@ -436,7 +436,7 @@
       "speaker_en": "",
       "jp": "二人きりになって、もう一度買い物のリストを改める。\\nアンナが言ったとおり、かなり長い。",
       "jp_plain": "二人きりになって、もう一度買い物のリストを改める。アンナが言ったとおり、かなり長い。",
-      "en": "",
+      "en": "Left on our own, we looked over the shopping list once more. Just as Anna had said, it was terribly long.",
       "tags": []
     },
     {
@@ -448,7 +448,7 @@
       "speaker_en": "",
       "jp": "「みんな、好きなだけ頼んでくれたわね……」",
       "jp_plain": "「みんな、好きなだけ頼んでくれたわね……」",
-      "en": "",
+      "en": "\"Everyone certainly asked for whatever caught their fancy...\"",
       "tags": []
     },
     {
@@ -460,7 +460,7 @@
       "speaker_en": "",
       "jp": "「いつもなら御用商人さんが持ってきますよね」",
       "jp_plain": "「いつもなら御用商人さんが持ってきますよね」",
-      "en": "",
+      "en": "\"Normally the purveyor delivers all of this, doesn't he?\"",
       "tags": []
     },
     {
@@ -472,7 +472,7 @@
       "speaker_en": "",
       "jp": "「いつもの人は身体を壊しているんですって。\\nだから足りなくなった分は私たちでなんとかね」",
       "jp_plain": "「いつもの人は身体を壊しているんですって。だから足りなくなった分は私たちでなんとかね」",
-      "en": "",
+      "en": "\"Apparently the usual purveyor fell ill. So we have to manage what we're short on ourselves.\"",
       "tags": []
     },
     {
@@ -484,7 +484,7 @@
       "speaker_en": "",
       "jp": "執事長さんが馬車を使う許可を出してくれている。\\n随分古ぼけて塗装も剥がれているけれど、みんなで乗り込むには充分だった。荷物を持って帰るにも。",
       "jp_plain": "執事長さんが馬車を使う許可を出してくれている。随分古ぼけて塗装も剥がれているけれど、みんなで乗り込むには充分だった。荷物を持って帰るにも。",
-      "en": "",
+      "en": "The head butler had granted us permission to use one of the carriages. It was quite battered and its paint was peeling, yet it was more than serviceable for carrying all of us—and hauling the goods back.",
       "tags": []
     },
     {
@@ -496,7 +496,7 @@
       "speaker_en": "",
       "jp": "以前乗ったポイマンの馬車は真新しかった。\\nこの程度がメイドには丁度いい……そんなポイマンの思想にも思えた。",
       "jp_plain": "以前乗ったポイマンの馬車は真新しかった。この程度がメイドには丁度いい……そんなポイマンの思想にも思えた。",
-      "en": "",
+      "en": "The carriage of Poiman's I had ridden in before had been gleaming and brand-new. Something like this is quite enough for maids... I could practically hear Poiman's philosophy in that contrast.",
       "tags": []
     },
     {
@@ -508,7 +508,7 @@
       "speaker_en": "",
       "jp": "「買い出しは楽しいお仕事だからいいんですけど……\\nお休みがつぶれたようでちょっとがっかりです」",
       "jp_plain": "「買い出しは楽しいお仕事だからいいんですけど……お休みがつぶれたようでちょっとがっかりです」",
-      "en": "",
+      "en": "\"Shopping is a fun chore, so I don't really mind... though it's a tiny bit disappointing to lose our day off.\"",
       "tags": []
     },
     {
@@ -520,7 +520,7 @@
       "speaker_en": "",
       "jp": "「久しぶりに外に出られて楽しいですけどね！\\nしかも椿先輩と！」",
       "jp_plain": "「久しぶりに外に出られて楽しいですけどね！しかも椿先輩と！」",
-      "en": "",
+      "en": "\"Still, it's so nice getting out of the manor for the first time in ages! And with you too, Miss Tsubaki!\"",
       "tags": []
     },
     {
@@ -532,7 +532,7 @@
       "speaker_en": "",
       "jp": "「楽しい気分、わかるわ。\\nメイドはお屋敷での仕事で一日が終わるものね」",
       "jp_plain": "「楽しい気分、わかるわ。メイドはお屋敷での仕事で一日が終わるものね」",
-      "en": "",
+      "en": "\"I understand how refreshing it feels. A maid's days begin and end with work inside the estate.\"",
       "tags": []
     },
     {
@@ -544,7 +544,7 @@
       "speaker_en": "",
       "jp": "「ああっ！　でもでも！\\nお屋敷の仕事が嫌ってわけじゃないですよ！」",
       "jp_plain": "「ああっ！　でもでも！お屋敷の仕事が嫌ってわけじゃないですよ！」",
-      "en": "",
+      "en": "\"Oh! N-No, wait! I don't hate working at the manor at all!\"",
       "tags": []
     },
     {
@@ -556,7 +556,7 @@
       "speaker_en": "",
       "jp": "「ただ……なんだか、楽しくて！　えへへ」",
       "jp_plain": "「ただ……なんだか、楽しくて！　えへへ」",
-      "en": "",
+      "en": "\"It's just... somehow, this is really fun! Ehehe.\"",
       "tags": []
     },
     {
@@ -568,7 +568,7 @@
       "speaker_en": "",
       "jp": "私も気分的には良い。ファッジでも買って分け合おうかと思えるくらい。",
       "jp_plain": "私も気分的には良い。ファッジでも買って分け合おうかと思えるくらい。",
-      "en": "",
+      "en": "My own spirits were lifted as well—enough that I even thought about buying some fudge to share.",
       "tags": []
     },
     {
@@ -580,7 +580,7 @@
       "speaker_en": "",
       "jp": "あの男から離れられる……唯一の時間なのだから。",
       "jp_plain": "あの男から離れられる……唯一の時間なのだから。",
-      "en": "",
+      "en": "After all, this was the only time I could get away from that man.",
       "tags": []
     },
     {
@@ -592,7 +592,7 @@
       "speaker_en": "",
       "jp": "「あ、椿先輩。ミンスパイなんですけど。\\nどこのパン屋さんでもいいんですか？」",
       "jp_plain": "「あ、椿先輩。ミンスパイなんですけど。どこのパン屋さんでもいいんですか？」",
-      "en": "",
+      "en": "\"Oh, Miss Tsubaki—about the mince pies. Will any bakery do?\"",
       "tags": []
     },
     {
@@ -604,7 +604,7 @@
       "speaker_en": "",
       "jp": "ミンスパイ。硬めのパイ生地の中にケンネ脂とドライフルーツが入っている。",
       "jp_plain": "ミンスパイ。硬めのパイ生地の中にケンネ脂とドライフルーツが入っている。",
-      "en": "",
+      "en": "Mince pies. Firm pastry shells filled with suet and dried fruit.",
       "tags": []
     },
     {
@@ -616,7 +616,7 @@
       "speaker_en": "",
       "jp": "『アーニッシュベーカリーでミンスパイを少し。\\n……君も食べてみなさい。一味違いますよ』",
       "jp_plain": "『アーニッシュベーカリーでミンスパイを少し。……君も食べてみなさい。一味違いますよ』",
-      "en": "",
+      "en": "\"Pick up a few mince pies at Arnish Bakery. ...Try one yourself; they have a flavor all their own.\"",
       "tags": []
     },
     {
@@ -628,7 +628,7 @@
       "speaker_en": "",
       "jp": "出がけにかけられたポイマンの声がふと耳に蘇った。\\nこんな時まであの男は私を放っておいてくれない。",
       "jp_plain": "出がけにかけられたポイマンの声がふと耳に蘇った。こんな時まであの男は私を放っておいてくれない。",
-      "en": "",
+      "en": "Poiman's voice, spoken as we were setting out, suddenly echoed back in my ear. Even at a time like this, that man refused to leave me in peace.",
       "tags": []
     },
     {
@@ -640,7 +640,7 @@
       "speaker_en": "",
       "jp": "「アーニッシュベーカリーが御指名よ。\\nお肉はさっき寄ったマイフェア」",
       "jp_plain": "「アーニッシュベーカリーが御指名よ。お肉はさっき寄ったマイフェア」",
-      "en": "",
+      "en": "\"He specifically requested Arnish Bakery. And for the meat, it was Mayfair, where we stopped just now.\"",
       "tags": []
     },
     {
@@ -652,7 +652,7 @@
       "speaker_en": "",
       "jp": "……あの男のことは考えたくない。\\nおつかいを終えたら忘れよう。",
       "jp_plain": "……あの男のことは考えたくない。おつかいを終えたら忘れよう。",
-      "en": "",
+      "en": "...I did not want to think about that man. Once the errand was done, I would put him out of my mind.",
       "tags": []
     },
     {
@@ -664,7 +664,7 @@
       "speaker_en": "",
       "jp": "「野菜、果物、調味料も、\\nそれぞれ買うお店が決まっているわ」",
       "jp_plain": "「野菜、果物、調味料も、それぞれ買うお店が決まっているわ」",
-      "en": "",
+      "en": "\"The vegetables, fruit, and seasonings each have their own designated shops as well.\"",
       "tags": []
     },
     {
@@ -676,7 +676,7 @@
       "speaker_en": "",
       "jp": "「全部のお店が決まってるなんて……\\n私、覚えきれるかなぁ」",
       "jp_plain": "「全部のお店が決まってるなんて……私、覚えきれるかなぁ」",
-      "en": "",
+      "en": "\"Every single item has a set shop...? I wonder if I'll ever memorize them all...\"",
       "tags": []
     },
     {
@@ -688,7 +688,7 @@
       "speaker_en": "",
       "jp": "「これから教えていくから大丈夫よ」",
       "jp_plain": "「これから教えていくから大丈夫よ」",
-      "en": "",
+      "en": "\"Don't worry, I'll teach you as we go.\"",
       "tags": []
     },
     {
@@ -700,7 +700,7 @@
       "speaker_en": "",
       "jp": "「一度に全て覚えきれるものでもないし、\\n忘れてしまったら、その都度聞いていいから」",
       "jp_plain": "「一度に全て覚えきれるものでもないし、忘れてしまったら、その都度聞いていいから」",
-      "en": "",
+      "en": "\"No one can memorize everything all at once. Whenever you forget, just ask me.\"",
       "tags": []
     },
     {
@@ -712,7 +712,7 @@
       "speaker_en": "",
       "jp": "「ありがとうございます！\\n私も覚えられるようにしっかりメモしますね！」",
       "jp_plain": "「ありがとうございます！私も覚えられるようにしっかりメモしますね！」",
-      "en": "",
+      "en": "\"Thank you so much! I'll take careful notes so I remember everything!\"",
       "tags": []
     },
     {
@@ -724,7 +724,7 @@
       "speaker_en": "",
       "jp": "私は頷いた。メモが一番安心だ。",
       "jp_plain": "私は頷いた。メモが一番安心だ。",
-      "en": "",
+      "en": "I nodded. Notes were always the most reliable safeguard.",
       "tags": []
     },
     {
@@ -736,7 +736,7 @@
       "speaker_en": "",
       "jp": "「でも、さっき買ったお肉……\\nすごい高くてびっくりしちゃいました」",
       "jp_plain": "「でも、さっき買ったお肉……すごい高くてびっくりしちゃいました」",
-      "en": "",
+      "en": "\"Still, the meat we bought earlier... I was shocked at how expensive it was!\"",
       "tags": []
     },
     {
@@ -748,7 +748,7 @@
       "speaker_en": "",
       "jp": "「高い？　あれくらい普通じゃないの？」",
       "jp_plain": "「高い？　あれくらい普通じゃないの？」",
-      "en": "",
+      "en": "\"Expensive? Wasn't that about the usual price?\"",
       "tags": []
     },
     {
@@ -760,7 +760,7 @@
       "speaker_en": "",
       "jp": "私は小首をかしげてしまった。\\nカレンは横に首をぷるぷると振った。",
       "jp_plain": "私は小首をかしげてしまった。カレンは横に首をぷるぷると振った。",
-      "en": "",
+      "en": "I tilted my head slightly in puzzlement, while Karen shook hers vigorously from side to side.",
       "tags": []
     },
     {
@@ -772,7 +772,7 @@
       "speaker_en": "",
       "jp": "「全然普通じゃないですよ！？\\nうちの近所の肉屋さんの倍以上です！」",
       "jp_plain": "「全然普通じゃないですよ！？うちの近所の肉屋さんの倍以上です！」",
-      "en": "",
+      "en": "\"Not usual at all! It was more than double what the butcher near my home charges!\"",
       "tags": []
     },
     {
@@ -784,7 +784,7 @@
       "speaker_en": "",
       "jp": "倍以上。\\n疎い私でもわかる。それは、高価い。",
       "jp_plain": "倍以上。疎い私でもわかる。それは、高価い。",
-      "en": "",
+      "en": "More than double. Even sheltered as I was, I understood that much. That was steep.",
       "tags": []
     },
     {
@@ -796,7 +796,7 @@
       "speaker_en": "",
       "jp": "「キッシュア、なんでこんなにお高いんだろう……\\nものにもよりますけど、お肉とお野菜はお高いです。\\nポイマン様御用のお店は特に」",
       "jp_plain": "「キッシュア、なんでこんなにお高いんだろう……ものにもよりますけど、お肉とお野菜はお高いです。ポイマン様御用のお店は特に」",
-      "en": "",
+      "en": "\"Why is everything in Kishua so expensive...? It depends on the item, I guess, but the meat and vegetables cost a fortune—especially at the shops Lord Poiman patronizes.\"",
       "tags": []
     },
     {
@@ -808,7 +808,7 @@
       "speaker_en": "",
       "jp": "「……お店でそんなに違うの。質はどうなの？」",
       "jp_plain": "「……お店でそんなに違うの。質はどうなの？」",
-      "en": "",
+      "en": "\"...Does it vary that much from shop to shop? What about the quality?\"",
       "tags": []
     },
     {
@@ -820,7 +820,7 @@
       "speaker_en": "",
       "jp": "「質……質は、そうですね、えへへ。\\nさっきのお店、脂とお肉の混ざり具合が、お肉多めでよさそうだった……かな？」",
       "jp_plain": "「質……質は、そうですね、えへへ。さっきのお店、脂とお肉の混ざり具合が、お肉多めでよさそうだった……かな？」",
-      "en": "",
+      "en": "\"Quality...? Well, let's see, ehehe... At that shop earlier, the ratio of fat to lean meat looked nice and meaty... maybe?\"",
       "tags": []
     },
     {
@@ -832,7 +832,7 @@
       "speaker_en": "",
       "jp": "急にしどろもどろになる。あまりお肉のことには詳しくないのだろう。\\n実は私もまったくわからない。",
       "jp_plain": "急にしどろもどろになる。あまりお肉のことには詳しくないのだろう。実は私もまったくわからない。",
-      "en": "",
+      "en": "She suddenly stumbled over her words. She probably didn't know much about cuts of meat. To tell the truth, neither did I.",
       "tags": []
     },
     {
@@ -844,7 +844,7 @@
       "speaker_en": "",
       "jp": "「もう一度見に行きましょう」",
       "jp_plain": "「もう一度見に行きましょう」",
-      "en": "",
+      "en": "\"Let's go have another look.\"",
       "tags": []
     },
     {
@@ -856,7 +856,7 @@
       "speaker_en": "",
       "jp": "なんだか楽しいし、気になってもきた。\\nもう一度肉屋のマイフェアをのぞいた。",
       "jp_plain": "なんだか楽しいし、気になってもきた。もう一度肉屋のマイフェアをのぞいた。",
-      "en": "",
+      "en": "I found myself both amused and genuinely curious. We stepped back to peer into Mayfair's butcher shop once more.",
       "tags": []
     },
     {
@@ -868,7 +868,7 @@
       "speaker_en": "",
       "jp": "「理由がわかったわ。\\nラムは海風を浴びた牧草を食べて育ったものなんですって。海は遠いでしょう」",
       "jp_plain": "「理由がわかったわ。ラムは海風を浴びた牧草を食べて育ったものなんですって。海は遠いでしょう」",
-      "en": "",
+      "en": "\"Now I see why. Apparently the lamb is raised on pastures kissed by sea breezes—and the sea is quite far from here.\"",
       "tags": []
     },
     {
@@ -880,7 +880,7 @@
       "speaker_en": "",
       "jp": "誕生日に、そういう肉を食べたことがある。\\n特別な風味があると聞かされた。",
       "jp_plain": "誕生日に、そういう肉を食べたことがある。特別な風味があると聞かされた。",
-      "en": "",
+      "en": "I had eaten meat like that once on my birthday. They had told me it possessed a distinctive flavor.",
       "tags": []
     },
     {
@@ -892,7 +892,7 @@
       "speaker_en": "",
       "jp": "「豚もバークシャー種をどんぐりで育てているそうよ。\\n脂身のくちどけがよくなるんですって」",
       "jp_plain": "「豚もバークシャー種をどんぐりで育てているそうよ。脂身のくちどけがよくなるんですって」",
-      "en": "",
+      "en": "\"And the pork is Berkshire, raised on acorns. They say it makes the fat melt on the tongue.\"",
       "tags": []
     },
     {
@@ -904,7 +904,7 @@
       "speaker_en": "",
       "jp": "家で食べていた肉も、似たようなものだったのだろうか。",
       "jp_plain": "家で食べていた肉も、似たようなものだったのだろうか。",
-      "en": "",
+      "en": "Were the meats served at my family's table similar to these?",
       "tags": []
     },
     {
@@ -916,7 +916,7 @@
       "speaker_en": "",
       "jp": "「やっぱり貴族って、すごいんですね……」",
       "jp_plain": "「やっぱり貴族って、すごいんですね……」",
-      "en": "",
+      "en": "\"Nobles really are on another level, aren't they...\"",
       "tags": []
     },
     {
@@ -928,7 +928,7 @@
       "speaker_en": "",
       "jp": "カレンに言われて、一瞬虚を突かれた。",
       "jp_plain": "カレンに言われて、一瞬虚を突かれた。",
-      "en": "",
+      "en": "Karen's remark caught me momentarily off guard.",
       "tags": []
     },
     {
@@ -940,7 +940,7 @@
       "speaker_en": "",
       "jp": "「育て方とか、品種とか、気にしたことなかったです。\\nそれよりお値段が気になっちゃったくらいで」",
       "jp_plain": "「育て方とか、品種とか、気にしたことなかったです。それよりお値段が気になっちゃったくらいで」",
-      "en": "",
+      "en": "\"I've never once thought about how livestock is raised or what breed it is. I was far too busy worrying about the price.\"",
       "tags": []
     },
     {
@@ -952,7 +952,7 @@
       "speaker_en": "",
       "jp": "瑠璃川家の屋敷で過ごしていた頃、シェフたちは値段よりもその質や由緒を気にしていたはず。",
       "jp_plain": "瑠璃川家の屋敷で過ごしていた頃、シェフたちは値段よりもその質や由緒を気にしていたはず。",
-      "en": "",
+      "en": "Back at the Rurikawa estate, our chefs would have cared far more about provenance and quality than price.",
       "tags": []
     },
     {
@@ -964,7 +964,7 @@
       "speaker_en": "",
       "jp": "これが貴族と庶民の価値観の違いなのかもしれない。",
       "jp_plain": "これが貴族と庶民の価値観の違いなのかもしれない。",
-      "en": "",
+      "en": "Perhaps this was the difference between aristocratic values and those of ordinary folk.",
       "tags": []
     },
     {
@@ -976,7 +976,7 @@
       "speaker_en": "",
       "jp": "「あら？　あなたたち、ポイマン家の使用人さん？」",
       "jp_plain": "「あら？　あなたたち、ポイマン家の使用人さん？」",
-      "en": "",
+      "en": "\"Oh my? Are you two servants from House Poiman?\"",
       "tags": []
     },
     {
@@ -988,7 +988,7 @@
       "speaker_en": "",
       "jp": "「え、ええ……そうですが」",
       "jp_plain": "「え、ええ……そうですが」",
-      "en": "",
+      "en": "\"Y-Yes... we are.\"",
       "tags": []
     },
     {
@@ -1000,7 +1000,7 @@
       "speaker_en": "",
       "jp": "そんなことを考えていると、道端に布を広げてリンゴの屋台をやっている女性に声をかけられる。",
       "jp_plain": "そんなことを考えていると、道端に布を広げてリンゴの屋台をやっている女性に声をかけられる。",
-      "en": "",
+      "en": "While I was lost in that thought, a woman tending a roadside apple stall spread on a cloth called out to us.",
       "tags": []
     },
     {
@@ -1012,7 +1012,7 @@
       "speaker_en": "",
       "jp": "何か用事だろうか？",
       "jp_plain": "何か用事だろうか？",
-      "en": "",
+      "en": "Did she need something?",
       "tags": []
     },
     {
@@ -1024,7 +1024,7 @@
       "speaker_en": "",
       "jp": "「ポイマン様に会ったら、お礼を言っといてもらえる？\\n水道を引いてくださってほんと助かってる、って」",
       "jp_plain": "「ポイマン様に会ったら、お礼を言っといてもらえる？水道を引いてくださってほんと助かってる、って」",
-      "en": "",
+      "en": "\"When you see Lord Poiman, could you pass along my thanks? Tell him we're ever so grateful he had the water pipes laid.\"",
       "tags": []
     },
     {
@@ -1036,7 +1036,7 @@
       "speaker_en": "",
       "jp": "「はいっ、お伝えしておきますね！」",
       "jp_plain": "「はいっ、お伝えしておきますね！」",
-      "en": "",
+      "en": "\"Of course! We'll be sure to tell him!\"",
       "tags": []
     },
     {
@@ -1048,7 +1048,7 @@
       "speaker_en": "",
       "jp": "なんだろう……どこに行ってもポイマンが褒められるのに己の無力さと苛立ちを感じてしまう。\\nそれで、要らない口を利いてしまった。",
       "jp_plain": "なんだろう……どこに行ってもポイマンが褒められるのに己の無力さと苛立ちを感じてしまう。それで、要らない口を利いてしまった。",
-      "en": "",
+      "en": "What was this feeling...? Hearing Poiman praised everywhere we went stirred up a sharp helplessness and irritation inside me. Before I knew it, I let slip an unnecessary remark.",
       "tags": []
     },
     {
@@ -1060,7 +1060,7 @@
       "speaker_en": "",
       "jp": "「あの。……物価、高くありませんか？\\n特にお肉なのですが」",
       "jp_plain": "「あの。……物価、高くありませんか？特にお肉なのですが」",
-      "en": "",
+      "en": "\"Excuse me... don't you find prices rather high here? Especially for meat.\"",
       "tags": []
     },
     {
@@ -1072,7 +1072,7 @@
       "speaker_en": "",
       "jp": "一瞬、女性はきょとんとし、笑った。",
       "jp_plain": "一瞬、女性はきょとんとし、笑った。",
-      "en": "",
+      "en": "For a moment the woman blinked in surprise, then broke into a laugh.",
       "tags": []
     },
     {
@@ -1084,7 +1084,7 @@
       "speaker_en": "",
       "jp": "「あー、お高いわね、マイフェアのお肉。\\nちゃんとお安い店もあるわよ、そこの角！\\n農園の落ちたリンゴで育った豚も乙なもんよ」",
       "jp_plain": "「あー、お高いわね、マイフェアのお肉。ちゃんとお安い店もあるわよ、そこの角！農園の落ちたリンゴで育った豚も乙なもんよ」",
-      "en": "",
+      "en": "\"Aha, Mayfair's meat sure is pricey! There are plenty of affordable shops too—right around that corner! Pork raised on windfall apples from the orchards has a lovely flavor of its own.\"",
       "tags": []
     },
     {
@@ -1096,7 +1096,7 @@
       "speaker_en": "",
       "jp": "「リンゴ食べた豚……どんな味するんだろう……」",
       "jp_plain": "「リンゴ食べた豚……どんな味するんだろう……」",
-      "en": "",
+      "en": "\"Pigs fed on apples... I wonder what they taste like...\"",
       "tags": []
     },
     {
@@ -1108,7 +1108,7 @@
       "speaker_en": "",
       "jp": "リンゴでソースを作って豚肉にかけると、美味しい。\\n生きている時からそんな味になるのだろうか。",
       "jp_plain": "リンゴでソースを作って豚肉にかけると、美味しい。生きている時からそんな味になるのだろうか。",
-      "en": "",
+      "en": "Pork drizzled with apple sauce was delicious. Did the meat actually carry that flavor while the pig was still alive?",
       "tags": []
     },
     {
@@ -1120,7 +1120,7 @@
       "speaker_en": "",
       "jp": "「お肉だけでなく。\\nキッシュアでは、なんでも高価な気がするのですが」",
       "jp_plain": "「お肉だけでなく。キッシュアでは、なんでも高価な気がするのですが」",
-      "en": "",
+      "en": "\"Not just meat. It feels as though everything in Kishua is expensive.\"",
       "tags": []
     },
     {
@@ -1132,7 +1132,7 @@
       "speaker_en": "",
       "jp": "「この街じゃしょうがない。\\n遠くから運ばれてきたものは運ぶお代がかかるし。\\n景気がいいからこれでも売れるのよ」",
       "jp_plain": "「この街じゃしょうがない。遠くから運ばれてきたものは運ぶお代がかかるし。景気がいいからこれでも売れるのよ」",
-      "en": "",
+      "en": "\"Can't be helped in this town. Anything hauled in from afar costs money to transport, and business is booming, so folks buy it even at those prices.\"",
       "tags": []
     },
     {
@@ -1144,7 +1144,7 @@
       "speaker_en": "",
       "jp": "「そのかわり、ここで売ってるものは粒ぞろい。\\nうんと遠くの国から来たものもあるでしょう？」",
       "jp_plain": "「そのかわり、ここで売ってるものは粒ぞろい。うんと遠くの国から来たものもあるでしょう？」",
-      "en": "",
+      "en": "\"In return, everything sold here is top-notch. You've seen goods from faraway lands too, haven't you?\"",
       "tags": []
     },
     {
@@ -1156,7 +1156,7 @@
       "speaker_en": "",
       "jp": "「……そう、ですね。珍しいものが多いです」",
       "jp_plain": "「……そう、ですね。珍しいものが多いです」",
-      "en": "",
+      "en": "\"...Yes, indeed. There are many rare items.\"",
       "tags": []
     },
     {
@@ -1168,7 +1168,7 @@
       "speaker_en": "",
       "jp": "「ですよね、つい買いたくなっちゃうものばっかり」",
       "jp_plain": "「ですよね、つい買いたくなっちゃうものばっかり」",
-      "en": "",
+      "en": "\"Right? So many things that make you want to buy them on impulse!\"",
       "tags": []
     },
     {
@@ -1180,7 +1180,7 @@
       "speaker_en": "",
       "jp": "道端のお店にも、変わったスパイスや初めて見るような工芸品が並んでいる。",
       "jp_plain": "道端のお店にも、変わったスパイスや初めて見るような工芸品が並んでいる。",
-      "en": "",
+      "en": "Even the roadside stalls displayed unusual spices and curious handicrafts I had never seen before.",
       "tags": []
     },
     {
@@ -1192,7 +1192,7 @@
       "speaker_en": "",
       "jp": "「珍しくても無駄遣いは禁物！\\nお嬢ちゃんたちも気をつけないとね！」",
       "jp_plain": "「珍しくても無駄遣いは禁物！お嬢ちゃんたちも気をつけないとね！」",
-      "en": "",
+      "en": "\"Rare or not, mind you don't waste your coin! You young ladies watch yourselves too, now!\"",
       "tags": []
     },
     {
@@ -1204,7 +1204,7 @@
       "speaker_en": "",
       "jp": "笑顔でポイマンを慕い、私たちにも気さくな女性。",
       "jp_plain": "笑顔でポイマンを慕い、私たちにも気さくな女性。",
-      "en": "",
+      "en": "She spoke fondly of Poiman with a bright smile, and treated us with easy warmth.",
       "tags": []
     },
     {
@@ -1216,7 +1216,7 @@
       "speaker_en": "",
       "jp": "この街の人たちは、みんな私たち……\\n屋敷で働く使用人さえ信頼してくれる。",
       "jp_plain": "この街の人たちは、みんな私たち……屋敷で働く使用人さえ信頼してくれる。",
-      "en": "",
+      "en": "Everyone in this town trusted even us—the servants who worked at the manor.",
       "tags": []
     },
     {
@@ -1228,7 +1228,7 @@
       "speaker_en": "",
       "jp": "でも、この街の人たちは知らない。",
       "jp_plain": "でも、この街の人たちは知らない。",
-      "en": "",
+      "en": "Yet the people of this town did not know.",
       "tags": []
     },
     {
@@ -1240,7 +1240,7 @@
       "speaker_en": "",
       "jp": "ポイマンの……あの男の本当の顔を。\\n夜ごと私に何をするかを……。",
       "jp_plain": "ポイマンの……あの男の本当の顔を。夜ごと私に何をするかを……。",
-      "en": "",
+      "en": "They did not know Poiman's true face... nor what that man did to me night after night...",
       "tags": []
     },
     {
@@ -1252,7 +1252,7 @@
       "speaker_en": "",
       "jp": "「あ、そうだ。朝採れたばかりの\\nリンゴがあるんだけど、食べてくれる？」",
       "jp_plain": "「あ、そうだ。朝採れたばかりのリンゴがあるんだけど、食べてくれる？」",
-      "en": "",
+      "en": "\"Oh, that's right! I've got apples picked fresh this morning. Won't you try some?\"",
       "tags": []
     },
     {
@@ -1264,7 +1264,7 @@
       "speaker_en": "",
       "jp": "自分の前の商品を示した。\\nどれも赤黒いほど熟れていた。",
       "jp_plain": "自分の前の商品を示した。どれも赤黒いほど熟れていた。",
-      "en": "",
+      "en": "She gestured toward the fruit arrayed before her. Every one of them was ripe to a deep, glossy crimson.",
       "tags": []
     },
     {
@@ -1276,7 +1276,7 @@
       "speaker_en": "",
       "jp": "「ポイマン様に直接お礼はできないけど、\\nせめてあんたたちにはお礼をさせてちょうだい。\\nほら、かわいこちゃん」",
       "jp_plain": "「ポイマン様に直接お礼はできないけど、せめてあんたたちにはお礼をさせてちょうだい。ほら、かわいこちゃん」",
-      "en": "",
+      "en": "\"I can't thank Lord Poiman in person, so at least let me thank you girls. Here you go, sweetheart.\"",
       "tags": []
     },
     {
@@ -1288,7 +1288,7 @@
       "speaker_en": "",
       "jp": "「わぁ～！　おいしそう！　本当にいいんですか？」",
       "jp_plain": "「わぁ～！　おいしそう！　本当にいいんですか？」",
-      "en": "",
+      "en": "\"Whoa! They look delicious! Are you really sure?\"",
       "tags": []
     },
     {
@@ -1300,7 +1300,7 @@
       "speaker_en": "",
       "jp": "「うちのリンゴは、この街一番。\\nよかったら、シェフの方にもお勧めしてみてよ」",
       "jp_plain": "「うちのリンゴは、この街一番。よかったら、シェフの方にもお勧めしてみてよ」",
-      "en": "",
+      "en": "\"My apples are the finest in town. If you'd be so kind, put in a good word with your chef too!\"",
       "tags": []
     },
     {
@@ -1312,7 +1312,7 @@
       "speaker_en": "",
       "jp": "「おばさん、ひょっとして……リンゴの宣伝ですか？」",
       "jp_plain": "「おばさん、ひょっとして……リンゴの宣伝ですか？」",
-      "en": "",
+      "en": "\"Wait a second, ma'am... are you advertising your apples?\"",
       "tags": []
     },
     {
@@ -1324,7 +1324,7 @@
       "speaker_en": "",
       "jp": "「あっはっは、そうとも言う！\\nほら、そっちの美人さんも遠慮しないで持っていって」",
       "jp_plain": "「あっはっは、そうとも言う！ほら、そっちの美人さんも遠慮しないで持っていって」",
-      "en": "",
+      "en": "\"Ahaha, you could say that! Go on, you too, pretty lady—don't be shy, take one.\"",
       "tags": []
     },
     {
@@ -1336,7 +1336,7 @@
       "speaker_en": "",
       "jp": "カレンがリンゴを取って、私に渡してくれた。",
       "jp_plain": "カレンがリンゴを取って、私に渡してくれた。",
-      "en": "",
+      "en": "Karen picked out an apple and handed it to me.",
       "tags": []
     },
     {
@@ -1348,7 +1348,7 @@
       "speaker_en": "",
       "jp": "「……ありがとうございます」",
       "jp_plain": "「……ありがとうございます」",
-      "en": "",
+      "en": "\"...Thank you very much.\"",
       "tags": []
     },
     {
@@ -1360,7 +1360,7 @@
       "speaker_en": "",
       "jp": "いただいたリンゴを早速袖で拭くカレンとは対照的に、\\n私はぎこちない笑顔になってしまう。",
       "jp_plain": "いただいたリンゴを早速袖で拭くカレンとは対照的に、私はぎこちない笑顔になってしまう。",
-      "en": "",
+      "en": "In stark contrast to Karen, who immediately began polishing her gifted apple on her sleeve, all I could manage was a stiff smile.",
       "tags": []
     },
     {
@@ -1372,7 +1372,7 @@
       "speaker_en": "",
       "jp": "この人は善意で接してくれる。",
       "jp_plain": "この人は善意で接してくれる。",
-      "en": "",
+      "en": "This woman was offering us genuine goodwill.",
       "tags": []
     },
     {
@@ -1384,7 +1384,7 @@
       "speaker_en": "",
       "jp": "その気持ちがとても嬉しい。私もそうありたい。",
       "jp_plain": "その気持ちがとても嬉しい。私もそうありたい。",
-      "en": "",
+      "en": "That kindness made me truly happy. I wished I could be the same.",
       "tags": []
     },
     {
@@ -1396,7 +1396,7 @@
       "speaker_en": "",
       "jp": "でも。",
       "jp_plain": "でも。",
-      "en": "",
+      "en": "And yet.",
       "tags": []
     },
     {
@@ -1408,7 +1408,7 @@
       "speaker_en": "",
       "jp": "「それじゃ、ポイマン様によろしくね」",
       "jp_plain": "「それじゃ、ポイマン様によろしくね」",
-      "en": "",
+      "en": "\"Give my best regards to Lord Poiman, now.\"",
       "tags": []
     },
     {
@@ -1420,7 +1420,7 @@
       "speaker_en": "",
       "jp": "「はいっ」",
       "jp_plain": "「はいっ」",
-      "en": "",
+      "en": "\"Yes, ma'am!\"",
       "tags": []
     },
     {
@@ -1432,7 +1432,7 @@
       "speaker_en": "",
       "jp": "その善意を素直に受け止められない自分がいた。",
       "jp_plain": "その善意を素直に受け止められない自分がいた。",
-      "en": "",
+      "en": "A part of me could not simply accept that goodwill at face value.",
       "tags": []
     },
     {
@@ -1444,7 +1444,7 @@
       "speaker_en": "",
       "jp": "あの男の本当の顔を……知っているから。",
       "jp_plain": "あの男の本当の顔を……知っているから。",
-      "en": "",
+      "en": "Because I knew... that man's true face.",
       "tags": []
     },
     {
@@ -1456,7 +1456,7 @@
       "speaker_en": "",
       "jp": "「リンゴかぁ……なんだか懐かしいな」",
       "jp_plain": "「リンゴかぁ……なんだか懐かしいな」",
-      "en": "",
+      "en": "\"Apples, huh... somehow it makes me nostalgic.\"",
       "tags": []
     },
     {
@@ -1468,7 +1468,7 @@
       "speaker_en": "",
       "jp": "リンゴをきゅっきゅと拭きながら、カレンがうっとりした目をする。",
       "jp_plain": "リンゴをきゅっきゅと拭きながら、カレンがうっとりした目をする。",
-      "en": "",
+      "en": "Rubbing her apple until it squeaked, Karen wore a dreamy look in her eyes.",
       "tags": []
     },
     {
@@ -1480,7 +1480,7 @@
       "speaker_en": "",
       "jp": "「何か思い入れでもあるの？」",
       "jp_plain": "「何か思い入れでもあるの？」",
-      "en": "",
+      "en": "\"Do you have a special memory tied to them?\"",
       "tags": []
     },
     {
@@ -1492,7 +1492,7 @@
       "speaker_en": "",
       "jp": "「リンゴって、私とポイマン様が出会った\\nきっかけでもあるんです」",
       "jp_plain": "「リンゴって、私とポイマン様が出会ったきっかけでもあるんです」",
-      "en": "",
+      "en": "\"Apples are actually how I first met Lord Poiman.\"",
       "tags": []
     },
     {
@@ -1504,7 +1504,7 @@
       "speaker_en": "",
       "jp": "「私の両親、\\n地元で商店を営んでるんですけど」",
       "jp_plain": "「私の両親、地元で商店を営んでるんですけど」",
-      "en": "",
+      "en": "\"My parents run a little shop back in my hometown.\"",
       "tags": []
     },
     {
@@ -1516,7 +1516,7 @@
       "speaker_en": "",
       "jp": "「小さい頃から私も、お店の手伝いをしてて、\\n偶然ポイマン様が立ち寄ってくれたんです」",
       "jp_plain": "「小さい頃から私も、お店の手伝いをしてて、偶然ポイマン様が立ち寄ってくれたんです」",
-      "en": "",
+      "en": "\"I used to help out at the shop since I was small, and one day Lord Poiman happened to stop by.\"",
       "tags": []
     },
     {
@@ -1528,7 +1528,7 @@
       "speaker_en": "",
       "jp": "「その時にリンゴを渡したら、お屋敷に招待してくれて」",
       "jp_plain": "「その時にリンゴを渡したら、お屋敷に招待してくれて」",
-      "en": "",
+      "en": "\"I handed him an apple then, and he invited me to visit the manor.\"",
       "tags": []
     },
     {
@@ -1540,7 +1540,7 @@
       "speaker_en": "",
       "jp": "「そこでメイドっていう仕事を初めて見て……\\n私、感動しちゃったんです」",
       "jp_plain": "「そこでメイドっていう仕事を初めて見て……私、感動しちゃったんです」",
-      "en": "",
+      "en": "\"That was the first time I ever saw maids at work... and it just blew me away.\"",
       "tags": []
     },
     {
@@ -1552,7 +1552,7 @@
       "speaker_en": "",
       "jp": "「メイドさんって品があって、カッコいいじゃないですか！　着ているものもパリッとしておしゃれだし！\\nそれで私もなりたい！　って思っちゃって」",
       "jp_plain": "「メイドさんって品があって、カッコいいじゃないですか！　着ているものもパリッとしておしゃれだし！それで私もなりたい！　って思っちゃって」",
-      "en": "",
+      "en": "\"Maids are so refined and stylish, aren't they? Their uniforms are so crisp and smart! Right then and there, I thought, 'I want to become one too!'\"",
       "tags": []
     },
     {
@@ -1564,7 +1564,7 @@
       "speaker_en": "",
       "jp": "「そしたらポイマン様に『私の屋敷で働いてみるかい？』\\nって誘われたんです」",
       "jp_plain": "「そしたらポイマン様に『私の屋敷で働いてみるかい？』って誘われたんです」",
-      "en": "",
+      "en": "\"And then Lord Poiman asked me, 'Would you like to try working at my manor?'\"",
       "tags": []
     },
     {
@@ -1576,7 +1576,7 @@
       "speaker_en": "",
       "jp": "「……そうだったのね」",
       "jp_plain": "「……そうだったのね」",
-      "en": "",
+      "en": "\"...So that's how it happened.\"",
       "tags": []
     },
     {
@@ -1588,7 +1588,7 @@
       "speaker_en": "",
       "jp": "自慢話のように楽しそうに語るカレン。",
       "jp_plain": "自慢話のように楽しそうに語るカレン。",
-      "en": "",
+      "en": "Karen recounted the story cheerfully, almost like a prized boast.",
       "tags": []
     },
     {
@@ -1600,7 +1600,7 @@
       "speaker_en": "",
       "jp": "そういえば屋敷で働き始めたばかりの頃。",
       "jp_plain": "そういえば屋敷で働き始めたばかりの頃。",
-      "en": "",
+      "en": "Come to think of it, when I had first started working at the manor,",
       "tags": []
     },
     {
@@ -1612,7 +1612,7 @@
       "speaker_en": "",
       "jp": "ポイマンに招待され、遊びに来た少女がいたと\\nメイドたちの間で話があった。",
       "jp_plain": "ポイマンに招待され、遊びに来た少女がいたとメイドたちの間で話があった。",
-      "en": "",
+      "en": "The other maids had talked about a young girl whom Poiman had invited to visit.",
       "tags": []
     },
     {
@@ -1624,7 +1624,7 @@
       "speaker_en": "",
       "jp": "まさか、その少女がカレンだったなんて。",
       "jp_plain": "まさか、その少女がカレンだったなんて。",
-      "en": "",
+      "en": "To think that girl had been Karen.",
       "tags": []
     },
     {
@@ -1636,7 +1636,7 @@
       "speaker_en": "",
       "jp": "「ああっ！　すみません！　私の話ばっかり……！」",
       "jp_plain": "「ああっ！　すみません！　私の話ばっかり……！」",
-      "en": "",
+      "en": "\"Oh! I'm sorry! Here I am going on and on about myself...!\"",
       "tags": []
     },
     {
@@ -1648,7 +1648,7 @@
       "speaker_en": "",
       "jp": "「まだ買い物残ってますもんね！\\n早く終わらせちゃいましょう！」",
       "jp_plain": "「まだ買い物残ってますもんね！早く終わらせちゃいましょう！」",
-      "en": "",
+      "en": "\"We still have shopping left to do! Let's finish up quickly!\"",
       "tags": []
     },
     {
@@ -1660,7 +1660,7 @@
       "speaker_en": "",
       "jp": "「終わって時間が余ってたら、自由時間ですよ！\\nみんなみたいに遊びましょう！」",
       "jp_plain": "「終わって時間が余ってたら、自由時間ですよ！みんなみたいに遊びましょう！」",
-      "en": "",
+      "en": "\"If we have time left over after we're done, we get free time! Let's enjoy ourselves like everyone else!\"",
       "tags": []
     },
     {
@@ -1672,7 +1672,7 @@
       "speaker_en": "",
       "jp": "「……そうね」",
       "jp_plain": "「……そうね」",
-      "en": "",
+      "en": "\"...Yes, let's.\"",
       "tags": []
     },
     {
@@ -1684,7 +1684,7 @@
       "speaker_en": "",
       "jp": "駆け出したカレンを追うように、\\n私も歩みを進める。",
       "jp_plain": "駆け出したカレンを追うように、私も歩みを進める。",
-      "en": "",
+      "en": "I quickened my pace to follow Karen as she bounded ahead.",
       "tags": []
     },
     {
@@ -1696,7 +1696,7 @@
       "speaker_en": "",
       "jp": "一体何を考えてポイマンはカレンを雇ったのか。",
       "jp_plain": "一体何を考えてポイマンはカレンを雇ったのか。",
-      "en": "",
+      "en": "Just what had Poiman been thinking when he hired Karen?",
       "tags": []
     },
     {
@@ -1708,7 +1708,7 @@
       "speaker_en": "",
       "jp": "「…………」",
       "jp_plain": "「…………」",
-      "en": "",
+      "en": "\"......\"",
       "tags": []
     },
     {
@@ -1720,7 +1720,7 @@
       "speaker_en": "",
       "jp": "つやつやになったリンゴに歯を立てる無邪気な子。\\n願わくば、私の想像通りにならないでほしい。",
       "jp_plain": "つやつやになったリンゴに歯を立てる無邪気な子。願わくば、私の想像通りにならないでほしい。",
-      "en": "",
+      "en": "An innocent girl sinking her teeth into a gleaming apple. I prayed with all my heart that things would not turn out the way I feared.",
       "tags": []
     },
     {
@@ -1732,7 +1732,7 @@
       "speaker_en": "",
       "jp": "「あ、椿先輩！\\nこのリンゴとってもおいしいですよ！」",
       "jp_plain": "「あ、椿先輩！このリンゴとってもおいしいですよ！」",
-      "en": "",
+      "en": "\"Oh, Miss Tsubaki! This apple is so delicious!\"",
       "tags": []
     },
     {
@@ -1744,7 +1744,7 @@
       "speaker_en": "",
       "jp": "カレンが笑顔をこぼすと、リンゴの鮮烈な香りが溢れた。なんて美味しそうに食べるのだろう。",
       "jp_plain": "カレンが笑顔をこぼすと、リンゴの鮮烈な香りが溢れた。なんて美味しそうに食べるのだろう。",
-      "en": "",
+      "en": "As Karen broke into a smile, the crisp, vivid aroma of fresh apple wafted through the air. How wonderfully appetizing she made it look.",
       "tags": []
     },
     {
@@ -1756,7 +1756,7 @@
       "speaker_en": "",
       "jp": "「カレン。歩きながら食べるなんて、行儀がよくないわ」",
       "jp_plain": "「カレン。歩きながら食べるなんて、行儀がよくないわ」",
-      "en": "",
+      "en": "\"Karen, eating while walking is terribly bad manners.\"",
       "tags": []
     },
     {
@@ -1768,7 +1768,7 @@
       "speaker_en": "",
       "jp": "「せっかくもらったんですから、\\nちょっとくらいいいじゃないですか」",
       "jp_plain": "「せっかくもらったんですから、ちょっとくらいいいじゃないですか」",
-      "en": "",
+      "en": "\"She was kind enough to give them to us, so a little bite won't hurt, will it?\"",
       "tags": []
     },
     {
@@ -1780,7 +1780,7 @@
       "speaker_en": "",
       "jp": "「ほら？　椿先輩も」",
       "jp_plain": "「ほら？　椿先輩も」",
-      "en": "",
+      "en": "\"Come on, Miss Tsubaki, try yours too!\"",
       "tags": []
     },
     {
@@ -1792,7 +1792,7 @@
       "speaker_en": "",
       "jp": "「（…………歩きながら？　かじるの？）」",
       "jp_plain": "「（…………歩きながら？　かじるの？）」",
-      "en": "",
+      "en": "(......While walking? Just bite straight into it?)",
       "tags": []
     },
     {
@@ -1804,7 +1804,7 @@
       "speaker_en": "",
       "jp": "あまりのはしたなさに、ためらってしまう。\\n背中を押すのは、カレンの期待の眼差し。",
       "jp_plain": "あまりのはしたなさに、ためらってしまう。背中を押すのは、カレンの期待の眼差し。",
-      "en": "",
+      "en": "Such unladylike behavior made me hesitate. What nudged me forward was Karen's expectant gaze.",
       "tags": []
     },
     {
@@ -1816,7 +1816,7 @@
       "speaker_en": "",
       "jp": "目をキラキラ輝かせ、私がリンゴを味わうのを待っている。",
       "jp_plain": "目をキラキラ輝かせ、私がリンゴを味わうのを待っている。",
-      "en": "",
+      "en": "Her eyes sparkling, she waited eagerly for me to taste the apple.",
       "tags": []
     },
     {
@@ -1828,7 +1828,7 @@
       "speaker_en": "",
       "jp": "躊躇いながらリンゴを見た。\\n赤く輝く表面に唇を当て、噛んだ。",
       "jp_plain": "躊躇いながらリンゴを見た。赤く輝く表面に唇を当て、噛んだ。",
-      "en": "",
+      "en": "With lingering hesitation, I looked down at the fruit. Then I pressed my lips to its shiny red skin and took a bite.",
       "tags": []
     },
     {
@@ -1840,7 +1840,7 @@
       "speaker_en": "",
       "jp": "「どうです？　おいしいですよね？」",
       "jp_plain": "「どうです？　おいしいですよね？」",
-      "en": "",
+      "en": "\"Well? Isn't it delicious?\"",
       "tags": []
     },
     {
@@ -1852,7 +1852,7 @@
       "speaker_en": "",
       "jp": "さくりと心地よい歯ごたえの後、素敵な果汁が溢れた。\\n美味しい。こんなに美味しい果物は初めてかも。",
       "jp_plain": "さくりと心地よい歯ごたえの後、素敵な果汁が溢れた。美味しい。こんなに美味しい果物は初めてかも。",
-      "en": "",
+      "en": "After a crisp, pleasing crunch, sweet juice flooded my mouth. It was delicious—perhaps the finest piece of fruit I had ever tasted.",
       "tags": []
     },
     {
@@ -1864,7 +1864,7 @@
       "speaker_en": "",
       "jp": "「……ええ、とっても美味しい」",
       "jp_plain": "「……ええ、とっても美味しい」",
-      "en": "",
+      "en": "\"...Yes, it's truly delicious.\"",
       "tags": []
     },
     {
@@ -1876,7 +1876,7 @@
       "speaker_en": "",
       "jp": "「よかった！　このお店、覚えときましょうね！」",
       "jp_plain": "「よかった！　このお店、覚えときましょうね！」",
-      "en": "",
+      "en": "\"I'm so glad! Let's be sure to remember this stall!\"",
       "tags": []
     },
     {
@@ -1888,7 +1888,7 @@
       "speaker_en": "",
       "jp": "「外出の楽しみが増えるわね。\\nところでカレン、あなたにマナーを教えたいのだけれど」",
       "jp_plain": "「外出の楽しみが増えるわね。ところでカレン、あなたにマナーを教えたいのだけれど」",
-      "en": "",
+      "en": "\"It gives us something else to look forward to on outings. By the way, Karen, I would like to teach you some proper etiquette.\"",
       "tags": []
     },
     {
@@ -1900,7 +1900,7 @@
       "speaker_en": "",
       "jp": "「え、えええー！\\nそれって、椿先輩が教えてくれる、ってことですか！」",
       "jp_plain": "「え、えええー！それって、椿先輩が教えてくれる、ってことですか！」",
-      "en": "",
+      "en": "\"Wh-Whaaat?! You mean you'll teach me personally, Miss Tsubaki?!\"",
       "tags": []
     },
     {
@@ -1912,7 +1912,7 @@
       "speaker_en": "",
       "jp": "「そうよ。まずは食べ歩きはしないこと。\\n立ち止まって食べましょう。むせたら危ないわ」",
       "jp_plain": "「そうよ。まずは食べ歩きはしないこと。立ち止まって食べましょう。むせたら危ないわ」",
-      "en": "",
+      "en": "\"Yes. First of all, never eat while walking. Stand still to eat—you could choke, and that's dangerous.\"",
       "tags": []
     },
     {
@@ -1924,7 +1924,7 @@
       "speaker_en": "",
       "jp": "「あ、はい！」",
       "jp_plain": "「あ、はい！」",
-      "en": "",
+      "en": "\"Oh—yes, ma'am!\"",
       "tags": []
     },
     {
@@ -1936,7 +1936,7 @@
       "speaker_en": "",
       "jp": "カレンは素直に道の端に寄り、荷車や道行く人の邪魔にならないようにしながら食べた……。",
       "jp_plain": "カレンは素直に道の端に寄り、荷車や道行く人の邪魔にならないようにしながら食べた……。",
-      "en": "",
+      "en": "Karen obediently stepped to the edge of the street, keeping out of the way of carts and passersby as she ate...",
       "tags": []
     },
     {
@@ -1948,7 +1948,7 @@
       "speaker_en": "",
       "jp": "リンゴは甘さと酸味が絶妙だった。\\n主の食卓を飾れるほどの瑞々しさと香り。",
       "jp_plain": "リンゴは甘さと酸味が絶妙だった。主の食卓を飾れるほどの瑞々しさと香り。",
-      "en": "",
+      "en": "The apple struck an exquisite balance of sweetness and tartness, fresh and fragrant enough to grace a nobleman's table.",
       "tags": []
     },
     {
@@ -1960,7 +1960,7 @@
       "speaker_en": "",
       "jp": "「……美味しい……」",
       "jp_plain": "「……美味しい……」",
-      "en": "",
+      "en": "\"...Delicious...\"",
       "tags": []
     },
     {
@@ -1972,7 +1972,7 @@
       "speaker_en": "",
       "jp": "ふと、あの女性の店を振り返る。\\n私たちを見た客が、少しずつ集まってリンゴを求めていた。",
       "jp_plain": "ふと、あの女性の店を振り返る。私たちを見た客が、少しずつ集まってリンゴを求めていた。",
-      "en": "",
+      "en": "I glanced back toward the woman's stall. Customers who had seen us eating were gradually gathering around to buy her apples.",
       "tags": []
     },
     {
@@ -1984,7 +1984,7 @@
       "speaker_en": "",
       "jp": "私たちは、いい客寄せになったらしい。\\n女性は私の視線に気づいてウィンクした。",
       "jp_plain": "私たちは、いい客寄せになったらしい。女性は私の視線に気づいてウィンクした。",
-      "en": "",
+      "en": "It seemed we had made rather effective advertisements. Catching my eye, the woman tossed me a wink.",
       "tags": []
     },
     {
@@ -1996,7 +1996,7 @@
       "speaker_en": "",
       "jp": "これが、これから私の生きる世界なのだ……\\n強くないと、生きてはいけない。",
       "jp_plain": "これが、これから私の生きる世界なのだ……強くないと、生きてはいけない。",
-      "en": "",
+      "en": "So this was the world I was to live in from now on... Unless I grew strong, I would not survive it.",
       "tags": []
     },
     {
@@ -2008,7 +2008,7 @@
       "speaker_en": "",
       "jp": "……リンゴの味は、ほんの少し面白く、\\n同じだけ苦い。",
       "jp_plain": "……リンゴの味は、ほんの少し面白く、同じだけ苦い。",
-      "en": "",
+      "en": "...The taste of the apple was just a touch amusing, and equally bitter.",
       "tags": []
     }
   ]

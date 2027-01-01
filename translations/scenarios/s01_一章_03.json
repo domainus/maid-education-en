@@ -4,7 +4,7 @@
   "source_bin_rel": "_hxv4_hash/0FD3480DDD67B91E/00000119_5101F5DFDF766AC67AEC468FE25FA1D15EB85E8E457871DCA9E1E74FD42F5075.bin",
   "source_json_rel": "_hxv4_hash/0FD3480DDD67B91E/00000119_5101F5DFDF766AC67AEC468FE25FA1D15EB85E8E457871DCA9E1E74FD42F5075.bin.json",
   "scene_title_jp": "一章",
-  "scene_title_en": "",
+  "scene_title_en": "Chapter 1",
   "line_count": 85,
   "entries": [
     {
@@ -16,7 +16,7 @@
       "speaker_en": "",
       "jp": "温かな熱が頬に触れた。",
       "jp_plain": "温かな熱が頬に触れた。",
-      "en": "",
+      "en": "A gentle warmth brushed against my cheek.",
       "tags": []
     },
     {
@@ -28,7 +28,7 @@
       "speaker_en": "",
       "jp": "頬だけでない、瞼や額、顔全体に%p-1;%fＭＳ ゴシック;――%p;%fuser;。",
       "jp_plain": "頬だけでない、瞼や額、顔全体に――。",
-      "en": "",
+      "en": "Not only my cheek—my eyelids, my forehead, my entire face—",
       "tags": [
         "%p-1;",
         "%fＭＳ ゴシック;",
@@ -45,7 +45,7 @@
       "speaker_en": "",
       "jp": "「（んっ……眩しい%p-1;%fＭＳ ゴシック;――%p;%fuser;）」",
       "jp_plain": "「（んっ……眩しい――）」",
-      "en": "",
+      "en": "(Mmh... so bright—)",
       "tags": [
         "%p-1;",
         "%fＭＳ ゴシック;",
@@ -62,7 +62,7 @@
       "speaker_en": "",
       "jp": "「……」",
       "jp_plain": "「……」",
-      "en": "",
+      "en": "\"......\"",
       "tags": []
     },
     {
@@ -74,7 +74,7 @@
       "speaker_en": "",
       "jp": "窓から差し込む柔らかな日差しが、\\n部屋を光で満たしていた。",
       "jp_plain": "窓から差し込む柔らかな日差しが、部屋を光で満たしていた。",
-      "en": "",
+      "en": "Soft sunlight pouring through the window filled the room with light.",
       "tags": []
     },
     {
@@ -86,7 +86,7 @@
       "speaker_en": "",
       "jp": "光景を目に、反射的に時計を見る。",
       "jp_plain": "光景を目に、反射的に時計を見る。",
-      "en": "",
+      "en": "Taking in the scene, my eyes snapped reflexively to the clock.",
       "tags": []
     },
     {
@@ -98,7 +98,7 @@
       "speaker_en": "",
       "jp": "「嘘……。朝食の時間どころか、仕事が！」",
       "jp_plain": "「嘘……。朝食の時間どころか、仕事が！」",
-      "en": "",
+      "en": "\"No...! Not just breakfast—work has already started!\"",
       "tags": []
     },
     {
@@ -110,7 +110,7 @@
       "speaker_en": "",
       "jp": "昨日、ポイマンにメイド教育をされたこと。\\nまた、夜遅くに目を覚まし、浴室を利用したことで、\\n眠りが深くなったんだろう。",
       "jp_plain": "昨日、ポイマンにメイド教育をされたこと。また、夜遅くに目を覚まし、浴室を利用したことで、眠りが深くなったんだろう。",
-      "en": "",
+      "en": "Between Poiman's Maid Education yesterday and waking late at night to use the bath, I must have slept far too deeply.",
       "tags": []
     },
     {
@@ -122,7 +122,7 @@
       "speaker_en": "",
       "jp": "いくら疲れていたからとはいえ、寝坊するなんて……。",
       "jp_plain": "いくら疲れていたからとはいえ、寝坊するなんて……。",
-      "en": "",
+      "en": "No matter how exhausted I had been, to oversleep like this...",
       "tags": []
     },
     {
@@ -134,7 +134,7 @@
       "speaker_en": "",
       "jp": "とにかく、今すぐ着替えて、ポイマンに謝らないと。",
       "jp_plain": "とにかく、今すぐ着替えて、ポイマンに謝らないと。",
-      "en": "",
+      "en": "At any rate, I had to change immediately and apologize to Poiman.",
       "tags": []
     },
     {
@@ -146,7 +146,7 @@
       "speaker_en": "",
       "jp": "ベッドから起き上がり、すぐさまワードローブから服を取り出す。",
       "jp_plain": "ベッドから起き上がり、すぐさまワードローブから服を取り出す。",
-      "en": "",
+      "en": "Springing out of bed, I pulled my uniform straight from the wardrobe.",
       "tags": []
     },
     {
@@ -158,7 +158,7 @@
       "speaker_en": "",
       "jp": "ポイマンに教育を受け、屈しないと誓いを立てたばかりというのに\\nこんな失態を犯した事実を報告に行かないといけないなんて……。",
       "jp_plain": "ポイマンに教育を受け、屈しないと誓いを立てたばかりというのにこんな失態を犯した事実を報告に行かないといけないなんて……。",
-      "en": "",
+      "en": "I had only just sworn never to bend after undergoing Poiman's education, and now I had to go report such an embarrassing blunder...",
       "tags": []
     },
     {
@@ -170,7 +170,7 @@
       "speaker_en": "",
       "jp": "一生の不覚だわ。",
       "jp_plain": "一生の不覚だわ。",
-      "en": "",
+      "en": "The lapse of a lifetime.",
       "tags": []
     },
     {
@@ -182,7 +182,7 @@
       "speaker_en": "",
       "jp": "髪、ワンピースもエプロンもよれなく綺麗に整っている。\\n頭のブリムもずれてない。",
       "jp_plain": "髪、ワンピースもエプロンもよれなく綺麗に整っている。頭のブリムもずれてない。",
-      "en": "",
+      "en": "My hair, my dress, and my apron were all neat and unwrinkled. The lace brim atop my head sat straight as well.",
       "tags": []
     },
     {
@@ -194,7 +194,7 @@
       "speaker_en": "",
       "jp": "瞼も、腫れてなくてよかった。\\n寝坊の原因になってしまったけど、\\nやっぱり昨日のうちにお風呂に入ってよかった。",
       "jp_plain": "瞼も、腫れてなくてよかった。寝坊の原因になってしまったけど、やっぱり昨日のうちにお風呂に入ってよかった。",
-      "en": "",
+      "en": "Thank goodness my eyelids weren't swollen either. Taking a bath last night may have caused me to oversleep, yet I was glad I had done it all the same.",
       "tags": []
     },
     {
@@ -206,7 +206,7 @@
       "speaker_en": "",
       "jp": "そうでなければ、きっと、瞼を腫らしたまま仕事に出ないといけなかっただろう。",
       "jp_plain": "そうでなければ、きっと、瞼を腫らしたまま仕事に出ないといけなかっただろう。",
-      "en": "",
+      "en": "Otherwise I would surely have been forced to report for duty with puffy, red-rimmed eyes.",
       "tags": []
     },
     {
@@ -218,7 +218,7 @@
       "speaker_en": "",
       "jp": "ポイマンに、ううん、誰であろうと\\n私が泣いたことを知られたくなかった。",
       "jp_plain": "ポイマンに、ううん、誰であろうと私が泣いたことを知られたくなかった。",
-      "en": "",
+      "en": "To Poiman—no, to anyone at all—I refused to let them know I had cried.",
       "tags": []
     },
     {
@@ -230,7 +230,7 @@
       "speaker_en": "",
       "jp": "鏡で全身を確認し、速やかに部屋を出ていこうとした時だ。",
       "jp_plain": "鏡で全身を確認し、速やかに部屋を出ていこうとした時だ。",
-      "en": "",
+      "en": "Just as I checked myself from head to toe in the mirror and made to hurry out of the room—",
       "tags": []
     },
     {
@@ -242,7 +242,7 @@
       "speaker_en": "",
       "jp": "「瑠璃川さん、起きている？」",
       "jp_plain": "「瑠璃川さん、起きている？」",
-      "en": "",
+      "en": "\"Miss Rurikawa, are you awake?\"",
       "tags": []
     },
     {
@@ -254,7 +254,7 @@
       "speaker_en": "",
       "jp": "%p-1;%fＭＳ ゴシック;――%p;%fuser;どうしてレイナがここに？\\nわざわざ部屋にまで訪ねてくるなんて、珍しい。",
       "jp_plain": "――どうしてレイナがここに？わざわざ部屋にまで訪ねてくるなんて、珍しい。",
-      "en": "",
+      "en": "—Why was Reina here? It was rare for her to come all the way to my room.",
       "tags": [
         "%p-1;",
         "%fＭＳ ゴシック;",
@@ -271,7 +271,7 @@
       "speaker_en": "",
       "jp": "昨日のことがあり、朝食の時間にいなかったから、\\n心配して様子を確認しにきたのだろうか。",
       "jp_plain": "昨日のことがあり、朝食の時間にいなかったから、心配して様子を確認しにきたのだろうか。",
-      "en": "",
+      "en": "Given what happened yesterday and my absence at breakfast, had she come out of concern to check on me?",
       "tags": []
     },
     {
@@ -283,7 +283,7 @@
       "speaker_en": "",
       "jp": "「起きています。どうぞ」",
       "jp_plain": "「起きています。どうぞ」",
-      "en": "",
+      "en": "\"I am awake. Please come in.\"",
       "tags": []
     },
     {
@@ -295,7 +295,7 @@
       "speaker_en": "",
       "jp": "扉を開き、レイナを招く。",
       "jp_plain": "扉を開き、レイナを招く。",
-      "en": "",
+      "en": "I opened the door and invited Reina inside.",
       "tags": []
     },
     {
@@ -307,7 +307,7 @@
       "speaker_en": "",
       "jp": "レイナは一度だけ私の顔を見つめ、\\n黙って部屋に入った。",
       "jp_plain": "レイナは一度だけ私の顔を見つめ、黙って部屋に入った。",
-      "en": "",
+      "en": "Reina studied my face once, then stepped quietly into the room.",
       "tags": []
     },
     {
@@ -319,7 +319,7 @@
       "speaker_en": "",
       "jp": "「おはよう、瑠璃川さん。\\n随分と遅い起床のようだけど、まだ、体調はよくないのかしら？」",
       "jp_plain": "「おはよう、瑠璃川さん。随分と遅い起床のようだけど、まだ、体調はよくないのかしら？」",
-      "en": "",
+      "en": "\"Good morning, Miss Rurikawa. You seem to have slept rather late—are you still feeling unwell?\"",
       "tags": []
     },
     {
@@ -331,7 +331,7 @@
       "speaker_en": "",
       "jp": "「お気遣いありがとうございます。\\n体調のほうは大丈夫です」",
       "jp_plain": "「お気遣いありがとうございます。体調のほうは大丈夫です」",
-      "en": "",
+      "en": "\"Thank you for your concern. I am feeling quite well.\"",
       "tags": []
     },
     {
@@ -343,7 +343,7 @@
       "speaker_en": "",
       "jp": "「顔色は……悪くなさそうね。\\n昨日は無理をしてたから、辛くて寝込んでると思った」",
       "jp_plain": "「顔色は……悪くなさそうね。昨日は無理をしてたから、辛くて寝込んでると思った」",
-      "en": "",
+      "en": "\"Your color doesn't look bad at all. Since you pushed yourself so hard yesterday, I thought you might be laid up in bed.\"",
       "tags": []
     },
     {
@@ -355,7 +355,7 @@
       "speaker_en": "",
       "jp": "相変わらずの無表情だが、私の様子を伺うように\\nじっと私を見つめてくる。",
       "jp_plain": "相変わらずの無表情だが、私の様子を伺うようにじっと私を見つめてくる。",
-      "en": "",
+      "en": "Expressionless as ever, she fixed me with a steady gaze as though gauging my condition.",
       "tags": []
     },
     {
@@ -367,7 +367,7 @@
       "speaker_en": "",
       "jp": "どうやら、私を気にかけてくれているようだ。",
       "jp_plain": "どうやら、私を気にかけてくれているようだ。",
-      "en": "",
+      "en": "It seemed she truly was looking out for me.",
       "tags": []
     },
     {
@@ -379,7 +379,7 @@
       "speaker_en": "",
       "jp": "「いえ、大丈夫です。\\n寝坊は……私の不注意です。ご迷惑をおかけしました」",
       "jp_plain": "「いえ、大丈夫です。寝坊は……私の不注意です。ご迷惑をおかけしました」",
-      "en": "",
+      "en": "\"No, I am quite all right. Oversleeping was... sheer carelessness on my part. I sincerely apologize for the trouble.\"",
       "tags": []
     },
     {
@@ -391,7 +391,7 @@
       "speaker_en": "",
       "jp": "いくら、前日にポイマンに教育されたとはいえ、\\n寝坊をしたのは私の落ち度だ。",
       "jp_plain": "いくら、前日にポイマンに教育されたとはいえ、寝坊をしたのは私の落ち度だ。",
-      "en": "",
+      "en": "Even if Poiman had subjected me to his 'education' the day before, oversleeping was my own fault.",
       "tags": []
     },
     {
@@ -403,7 +403,7 @@
       "speaker_en": "",
       "jp": "言い訳なんて出来ない。",
       "jp_plain": "言い訳なんて出来ない。",
-      "en": "",
+      "en": "I could make no excuses.",
       "tags": []
     },
     {
@@ -415,7 +415,7 @@
       "speaker_en": "",
       "jp": "「いいのよ。あなたが寝込んでないなら、よかった」",
       "jp_plain": "「いいのよ。あなたが寝込んでないなら、よかった」",
-      "en": "",
+      "en": "\"Think nothing of it. I'm just glad you aren't sick in bed.\"",
       "tags": []
     },
     {
@@ -427,7 +427,7 @@
       "speaker_en": "",
       "jp": "「着替えも済んでいるようだし、働く意思はあるようね。\\nミルクティー、飲んでくれたのね」",
       "jp_plain": "「着替えも済んでいるようだし、働く意思はあるようね。ミルクティー、飲んでくれたのね」",
-      "en": "",
+      "en": "\"You're already dressed, so clearly you mean to work. And I see you drank the milk tea.\"",
       "tags": []
     },
     {
@@ -439,7 +439,7 @@
       "speaker_en": "",
       "jp": "「勿論です。\\nお茶をありがとうございました。美味しかったです」",
       "jp_plain": "「勿論です。お茶をありがとうございました。美味しかったです」",
-      "en": "",
+      "en": "\"Of course. Thank you very much for the tea—it was delicious.\"",
       "tags": []
     },
     {
@@ -451,7 +451,7 @@
       "speaker_en": "",
       "jp": "視線の先、枕元の鏡台に、空のカップが残っている。\\nレイナが届けさせてくれたものだった。\\n暖かさと味わいが、ささくれた心を慰めてくれていた。",
       "jp_plain": "視線の先、枕元の鏡台に、空のカップが残っている。レイナが届けさせてくれたものだった。暖かさと味わいが、ささくれた心を慰めてくれていた。",
-      "en": "",
+      "en": "Where her gaze fell, an empty cup sat on the vanity beside my bed—the one Reina had sent up. Its warmth and flavor had soothed my frayed spirit.",
       "tags": []
     },
     {
@@ -463,7 +463,7 @@
       "speaker_en": "",
       "jp": "「安心した」",
       "jp_plain": "「安心した」",
-      "en": "",
+      "en": "\"That's a relief.\"",
       "tags": []
     },
     {
@@ -475,7 +475,7 @@
       "speaker_en": "",
       "jp": "「寝坊の件は、あなたが朝食の時間にいなかった時点で、\\nポイマン様に報告済」",
       "jp_plain": "「寝坊の件は、あなたが朝食の時間にいなかった時点で、ポイマン様に報告済」",
-      "en": "",
+      "en": "\"As for your oversleeping, I already reported it to Lord Poiman when you didn't appear at breakfast.\"",
       "tags": []
     },
     {
@@ -487,7 +487,7 @@
       "speaker_en": "",
       "jp": "「今回は……ポイマン様からの計らいで、\\n特別にお咎めなしとのことよ」",
       "jp_plain": "「今回は……ポイマン様からの計らいで、特別にお咎めなしとのことよ」",
-      "en": "",
+      "en": "\"This time... by Lord Poiman's special consideration, it is to be overlooked without reprimand.\"",
       "tags": []
     },
     {
@@ -499,7 +499,7 @@
       "speaker_en": "",
       "jp": "「次から気を付けるように」",
       "jp_plain": "「次から気を付けるように」",
-      "en": "",
+      "en": "\"See that you are more careful from now on.\"",
       "tags": []
     },
     {
@@ -511,7 +511,7 @@
       "speaker_en": "",
       "jp": "「はい。\\n皆様にご心配ご迷惑をおかけしたこと、\\nお詫びいたします」",
       "jp_plain": "「はい。皆様にご心配ご迷惑をおかけしたこと、お詫びいたします」",
-      "en": "",
+      "en": "\"Yes. I deeply apologize for causing everyone worry and inconvenience.\"",
       "tags": []
     },
     {
@@ -523,7 +523,7 @@
       "speaker_en": "",
       "jp": "レイナという人の言葉を聞いていると、貴族令嬢としてではなく、仕事をするメイドとして、人間として背筋が伸びてしまう。",
       "jp_plain": "レイナという人の言葉を聞いていると、貴族令嬢としてではなく、仕事をするメイドとして、人間として背筋が伸びてしまう。",
-      "en": "",
+      "en": "Listening to Reina speak made my posture straighten naturally—not as a noblewoman, but as a working maid and a human being.",
       "tags": []
     },
     {
@@ -535,7 +535,7 @@
       "speaker_en": "",
       "jp": "そういえば、他のメイドたちに話をしているのを見たことがあるけれど、みんなこの人が来ると居住まいをただす。",
       "jp_plain": "そういえば、他のメイドたちに話をしているのを見たことがあるけれど、みんなこの人が来ると居住まいをただす。",
-      "en": "",
+      "en": "Come to think of it, whenever I had seen her speaking with the other maids, every one of them straightened up the instant she approached.",
       "tags": []
     },
     {
@@ -547,7 +547,7 @@
       "speaker_en": "",
       "jp": "「本題はここから。\\n今日から働く新しいメイドの子の案内をお願いしたいの」",
       "jp_plain": "「本題はここから。今日から働く新しいメイドの子の案内をお願いしたいの」",
-      "en": "",
+      "en": "\"Now for the main business. I would like you to show around a new maid who begins work today.\"",
       "tags": []
     },
     {
@@ -559,7 +559,7 @@
       "speaker_en": "",
       "jp": "「本来なら私が案内をするはずだったけど……\\nこの後、私はポイマン様に用事を頼まれているの」",
       "jp_plain": "「本来なら私が案内をするはずだったけど……この後、私はポイマン様に用事を頼まれているの」",
-      "en": "",
+      "en": "\"Ordinarily I would handle the tour myself, but... Lord Poiman has summoned me for an errand shortly.\"",
       "tags": []
     },
     {
@@ -571,7 +571,7 @@
       "speaker_en": "",
       "jp": "用事という言葉に、耳は自然と反応してしまう。",
       "jp_plain": "用事という言葉に、耳は自然と反応してしまう。",
-      "en": "",
+      "en": "At the word 'errand,' my ears twitched involuntarily.",
       "tags": []
     },
     {
@@ -583,7 +583,7 @@
       "speaker_en": "",
       "jp": "昨日の出来事、ポイマンにされた教育が現実だったとを、\\n嫌でも実感した。",
       "jp_plain": "昨日の出来事、ポイマンにされた教育が現実だったとを、嫌でも実感した。",
-      "en": "",
+      "en": "It drove home all over again that yesterday's events—Poiman's 'education'—had been brutally real.",
       "tags": []
     },
     {
@@ -595,7 +595,7 @@
       "speaker_en": "",
       "jp": "レイナはこれから、私と同じ目にあうのだろうか。",
       "jp_plain": "レイナはこれから、私と同じ目にあうのだろうか。",
-      "en": "",
+      "en": "Was Reina about to go through the exact same thing I had?",
       "tags": []
     },
     {
@@ -607,7 +607,7 @@
       "speaker_en": "",
       "jp": "あんなことを今から%p-1;%fＭＳ ゴシック;――%p;%fuser;。",
       "jp_plain": "あんなことを今から――。",
-      "en": "",
+      "en": "Something like that, starting right now—",
       "tags": [
         "%p-1;",
         "%fＭＳ ゴシック;",
@@ -624,7 +624,7 @@
       "speaker_en": "",
       "jp": "「これはポイマン様からの指示でもあるの。\\nあなたにお願いして大丈夫かしら？」",
       "jp_plain": "「これはポイマン様からの指示でもあるの。あなたにお願いして大丈夫かしら？」",
-      "en": "",
+      "en": "\"This is also on Lord Poiman's orders. Can I leave it to you?\"",
       "tags": []
     },
     {
@@ -636,7 +636,7 @@
       "speaker_en": "",
       "jp": "「大丈夫です」",
       "jp_plain": "「大丈夫です」",
-      "en": "",
+      "en": "\"Certainly. Leave it to me.\"",
       "tags": []
     },
     {
@@ -648,7 +648,7 @@
       "speaker_en": "",
       "jp": "「そう。あなたもここに来て日が浅いけど、\\n案内で聞きたいことがあるなら今のうちに聞いて」",
       "jp_plain": "「そう。あなたもここに来て日が浅いけど、案内で聞きたいことがあるなら今のうちに聞いて」",
-      "en": "",
+      "en": "\"Good. You haven't been here very long yourself, so if you have any questions about the tour, ask now.\"",
       "tags": []
     },
     {
@@ -660,7 +660,7 @@
       "speaker_en": "",
       "jp": "「レイナさんが案内してくれたようにすればいいのですよね？　\\nそれでしたら、大丈夫です」",
       "jp_plain": "「レイナさんが案内してくれたようにすればいいのですよね？　それでしたら、大丈夫です」",
-      "en": "",
+      "en": "\"I simply need to guide her the same way you guided me, correct? In that case, I will manage just fine.\"",
       "tags": []
     },
     {
@@ -672,7 +672,7 @@
       "speaker_en": "",
       "jp": "「……そう。なら、早速お願いするわ」",
       "jp_plain": "「……そう。なら、早速お願いするわ」",
-      "en": "",
+      "en": "\"...I see. Then I'll leave her in your hands right away.\"",
       "tags": []
     },
     {
@@ -684,7 +684,7 @@
       "speaker_en": "",
       "jp": "気のせいだろうか。\\nふと、レイナの目つきが鋭くなった気がした。",
       "jp_plain": "気のせいだろうか。ふと、レイナの目つきが鋭くなった気がした。",
-      "en": "",
+      "en": "Was it my imagination? For a split second, Reina's eyes seemed to sharpen.",
       "tags": []
     },
     {
@@ -696,7 +696,7 @@
       "speaker_en": "",
       "jp": "もう一度確かめようとするが、レイナは踵を返し、\\n扉へと向かってしまい、顔を見ることが出来なかった。",
       "jp_plain": "もう一度確かめようとするが、レイナは踵を返し、扉へと向かってしまい、顔を見ることが出来なかった。",
-      "en": "",
+      "en": "I tried to look again, yet Reina had already pivoted on her heel toward the door, hiding her face from view.",
       "tags": []
     },
     {
@@ -708,7 +708,7 @@
       "speaker_en": "",
       "jp": "「新しい子を部屋まで連れてきたから、呼んでくる。\\n少し待ってて」",
       "jp_plain": "「新しい子を部屋まで連れてきたから、呼んでくる。少し待ってて」",
-      "en": "",
+      "en": "\"I brought the new girl right up to your room, so I'll call her in. Wait just a moment.\"",
       "tags": []
     },
     {
@@ -720,7 +720,7 @@
       "speaker_en": "",
       "jp": "「いらっしゃい、カレンさん」",
       "jp_plain": "「いらっしゃい、カレンさん」",
-      "en": "",
+      "en": "\"Come in, Miss Karen.\"",
       "tags": []
     },
     {
@@ -732,7 +732,7 @@
       "speaker_en": "",
       "jp": "「は、はい。失礼します！」",
       "jp_plain": "「は、はい。失礼します！」",
-      "en": "",
+      "en": "\"Y-Yes! Excuse me!\"",
       "tags": []
     },
     {
@@ -744,7 +744,7 @@
       "speaker_en": "",
       "jp": "部屋に入ってきた子は、すでにメイド服に着替えており、\\n緊張したようにぎこちなく歩いてくる。",
       "jp_plain": "部屋に入ってきた子は、すでにメイド服に着替えており、緊張したようにぎこちなく歩いてくる。",
-      "en": "",
+      "en": "The girl who stepped inside was already dressed in a maid uniform, walking stiffly with obvious nerves.",
       "tags": []
     },
     {
@@ -756,7 +756,7 @@
       "speaker_en": "",
       "jp": "「（カレン……不安そうな子ね……）」",
       "jp_plain": "「（カレン……不安そうな子ね……）」",
-      "en": "",
+      "en": "(Karen... what an anxious-looking girl...)",
       "tags": []
     },
     {
@@ -768,7 +768,7 @@
       "speaker_en": "",
       "jp": "立ち姿の背筋は伸びきらず、膝は微かに寄り合って不安そうな様子に拍車をかけていた。",
       "jp_plain": "立ち姿の背筋は伸びきらず、膝は微かに寄り合って不安そうな様子に拍車をかけていた。",
-      "en": "",
+      "en": "Her posture was slightly hunched, knees angled faintly inward, only underscoring her nervousness.",
       "tags": []
     },
     {
@@ -780,7 +780,7 @@
       "speaker_en": "",
       "jp": "小柄で柔らかくて少し癖のある長い髪をふわふわと揺らし、\\nレイナの後ろを追う姿は親を追う子犬か、生まれたばかりの子羊を思わせた。",
       "jp_plain": "小柄で柔らかくて少し癖のある長い髪をふわふわと揺らし、レイナの後ろを追う姿は親を追う子犬か、生まれたばかりの子羊を思わせた。",
-      "en": "",
+      "en": "Petite, with long, soft, slightly wavy hair bouncing around her as she trailed behind Reina, she reminded me of a puppy chasing its mother—or a newborn lamb.",
       "tags": []
     },
     {
@@ -792,7 +792,7 @@
       "speaker_en": "",
       "jp": "「瑠璃川さん、こちらが新入りのカレンさん」",
       "jp_plain": "「瑠璃川さん、こちらが新入りのカレンさん」",
-      "en": "",
+      "en": "\"Miss Rurikawa, this is our newest maid, Miss Karen.\"",
       "tags": []
     },
     {
@@ -804,7 +804,7 @@
       "speaker_en": "",
       "jp": "「は、初めまして。カレンと申します。\\n今日からお世話になりましゅ」",
       "jp_plain": "「は、初めまして。カレンと申します。今日からお世話になりましゅ」",
-      "en": "",
+      "en": "\"P-Pleased to meet you! My name is Karen. I look forward to your guidansh!\"",
       "tags": []
     },
     {
@@ -816,7 +816,7 @@
       "speaker_en": "",
       "jp": "「……」",
       "jp_plain": "「……」",
-      "en": "",
+      "en": "\"......\"",
       "tags": []
     },
     {
@@ -828,7 +828,7 @@
       "speaker_en": "",
       "jp": "「っ%p-1;%fＭＳ ゴシック;――%p;%fuser;すみません」",
       "jp_plain": "「っ――すみません」",
-      "en": "",
+      "en": "\"Ah—I'm so sorry!\"",
       "tags": [
         "%p-1;",
         "%fＭＳ ゴシック;",
@@ -845,7 +845,7 @@
       "speaker_en": "",
       "jp": "「ゆっくりでいいのよ。焦らないで」",
       "jp_plain": "「ゆっくりでいいのよ。焦らないで」",
-      "en": "",
+      "en": "\"Take your time. There's no need to rush.\"",
       "tags": []
     },
     {
@@ -857,7 +857,7 @@
       "speaker_en": "",
       "jp": "勢いよくお辞儀をあげると同時に、彼女と目があった。",
       "jp_plain": "勢いよくお辞儀をあげると同時に、彼女と目があった。",
-      "en": "",
+      "en": "As she snapped upright from her vigorous bow, our eyes met.",
       "tags": []
     },
     {
@@ -869,7 +869,7 @@
       "speaker_en": "",
       "jp": "緊張のあまり噛んでしまったのが、余程恥ずかしかったのか。\\nカレンは顔を真っ赤にし涙目になっていた。",
       "jp_plain": "緊張のあまり噛んでしまったのが、余程恥ずかしかったのか。カレンは顔を真っ赤にし涙目になっていた。",
-      "en": "",
+      "en": "Overcome with embarrassment at biting her tongue out of nerves, Karen flushed bright red, tears welling in her eyes.",
       "tags": []
     },
     {
@@ -881,7 +881,7 @@
       "speaker_en": "",
       "jp": "「ご挨拶やりなおしていいですか？」",
       "jp_plain": "「ご挨拶やりなおしていいですか？」",
-      "en": "",
+      "en": "\"M-May I redo my greeting?\"",
       "tags": []
     },
     {
@@ -893,7 +893,7 @@
       "speaker_en": "",
       "jp": "「大丈夫。あなたがカレンで、真面目ないい子だということはよくわかりました」",
       "jp_plain": "「大丈夫。あなたがカレンで、真面目ないい子だということはよくわかりました」",
-      "en": "",
+      "en": "\"There's no need. We already understand quite well that you are Karen, and a conscientious, good-hearted girl.\"",
       "tags": []
     },
     {
@@ -905,7 +905,7 @@
       "speaker_en": "",
       "jp": "カレンには申し訳ないが羞恥を隠すことなく顔に出す姿に、\\nつい和んでしまった。あどけなくて素直な子だ。",
       "jp_plain": "カレンには申し訳ないが羞恥を隠すことなく顔に出す姿に、つい和んでしまった。あどけなくて素直な子だ。",
-      "en": "",
+      "en": "I felt slightly guilty toward Karen, yet seeing her wear her embarrassment so openly on her face couldn't help but soften my mood. What an innocent, candid girl.",
       "tags": []
     },
     {
@@ -917,7 +917,7 @@
       "speaker_en": "",
       "jp": "こんな子が、本当にポイマンの屋敷で働けるのだろうか。",
       "jp_plain": "こんな子が、本当にポイマンの屋敷で働けるのだろうか。",
-      "en": "",
+      "en": "Could a girl like this truly endure working at Poiman's manor?",
       "tags": []
     },
     {
@@ -929,7 +929,7 @@
       "speaker_en": "",
       "jp": "それとも、私みたいにここで働かないといけない理由が\\nあるのだろうか。",
       "jp_plain": "それとも、私みたいにここで働かないといけない理由があるのだろうか。",
-      "en": "",
+      "en": "Or did she, like me, have circumstances that left her no choice but to work here?",
       "tags": []
     },
     {
@@ -941,7 +941,7 @@
       "speaker_en": "",
       "jp": "「大丈夫よ。初めまして、瑠璃川椿です。\\nこちらこそよろしくお願いします」",
       "jp_plain": "「大丈夫よ。初めまして、瑠璃川椿です。こちらこそよろしくお願いします」",
-      "en": "",
+      "en": "\"It's quite all right. Pleased to meet you—I am Tsubaki Rurikawa. I look forward to working with you.\"",
       "tags": []
     },
     {
@@ -953,7 +953,7 @@
       "speaker_en": "",
       "jp": "一瞬、カレンの瞳がきらりと輝いて私を見た。\\n何か興味を引くものが、私の名にあったらしい。",
       "jp_plain": "一瞬、カレンの瞳がきらりと輝いて私を見た。何か興味を引くものが、私の名にあったらしい。",
-      "en": "",
+      "en": "For a brief instant, Karen's eyes lit up as she looked at me. Something about my name seemed to have caught her interest.",
       "tags": []
     },
     {
@@ -965,7 +965,7 @@
       "speaker_en": "",
       "jp": "「瑠璃川さん、\\nカレンさんはあなたと同じ部屋で暮らしてもらいます」",
       "jp_plain": "「瑠璃川さん、カレンさんはあなたと同じ部屋で暮らしてもらいます」",
-      "en": "",
+      "en": "\"Miss Rurikawa, Miss Karen will be sharing this room with you.\"",
       "tags": []
     },
     {
@@ -977,7 +977,7 @@
       "speaker_en": "",
       "jp": "「これから同じ部屋で生活する先輩として、\\n彼女を手助けしてあげて」",
       "jp_plain": "「これから同じ部屋で生活する先輩として、彼女を手助けしてあげて」",
-      "en": "",
+      "en": "\"As her senior and roommate from today onward, please help her settle in.\"",
       "tags": []
     },
     {
@@ -989,7 +989,7 @@
       "speaker_en": "",
       "jp": "「分かりました。よろしくね、カレンさん」",
       "jp_plain": "「分かりました。よろしくね、カレンさん」",
-      "en": "",
+      "en": "\"Understood. Welcome to the room, Miss Karen.\"",
       "tags": []
     },
     {
@@ -1001,7 +1001,7 @@
       "speaker_en": "",
       "jp": "「それじゃあ、私は先に行くわ。あとはお願いね」",
       "jp_plain": "「それじゃあ、私は先に行くわ。あとはお願いね」",
-      "en": "",
+      "en": "\"Well then, I'll be going ahead. I'll leave the rest to you.\"",
       "tags": []
     },
     {
@@ -1013,7 +1013,7 @@
       "speaker_en": "",
       "jp": "「はい」",
       "jp_plain": "「はい」",
-      "en": "",
+      "en": "\"Yes.\"",
       "tags": []
     },
     {
@@ -1025,7 +1025,7 @@
       "speaker_en": "",
       "jp": "レイナは用事を話を終えると、すぐに部屋を出て行った。",
       "jp_plain": "レイナは用事を話を終えると、すぐに部屋を出て行った。",
-      "en": "",
+      "en": "Having finished conveying her instructions, Reina left the room immediately.",
       "tags": []
     },
     {
@@ -1037,7 +1037,7 @@
       "speaker_en": "",
       "jp": "「それでは、カレンさん、屋敷の案内をしますので、\\nひとまず荷物を置いてください」",
       "jp_plain": "「それでは、カレンさん、屋敷の案内をしますので、ひとまず荷物を置いてください」",
-      "en": "",
+      "en": "\"Now then, Miss Karen, I shall show you around the manor. Go ahead and set your luggage down first.\"",
       "tags": []
     },
     {
@@ -1049,7 +1049,7 @@
       "speaker_en": "",
       "jp": "「は、はい」",
       "jp_plain": "「は、はい」",
-      "en": "",
+      "en": "\"Y-Yes, ma'am!\"",
       "tags": []
     }
   ]

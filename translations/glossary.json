@@ -5,10 +5,11 @@
     "short_title_en": "Maid Education",
     "style_notes": [
       "Aristocratic European/Victorian manor atmosphere; preserve Tsubaki's refined, composed noblewoman narration.",
-      "Poiman speaks with calm, cultured formality (addresses Tsubaki as 'Miss Rurikawa').",
-      "Maids address Poiman as 'Master' (ご主人様) or 'Lord Poiman' / 'Master Poiman' (ポイマン様) depending on context.",
-      "Convert Japanese quotation marks 「」 to standard English double quotes \"\", inner thoughts 「（...）」 to italics or parenthetical thoughts, and Japanese em-dash switches (%p-1;%fＭＳ ゴシック;――%p;%fuser;) to clean em-dashes (—).",
-      "Preserve %d; pause tags if present. Let KiriKiri native word-wrapping handle line breaks; only keep \\n for intentional dramatic pauses or multi-line beats."
+      "Poiman speaks with calm, cultured formality (addresses Tsubaki as 'Miss Rurikawa' or 'Miss Tsubaki').",
+      "Maids address Poiman as 'Master' (ご主人様) or 'Lord Poiman' (ポイマン様) depending on context.",
+      "Convert Japanese quotation marks 「」 to standard English double quotes \"\", inner thoughts 「（...）」 to parenthetical thoughts (...), and Japanese em-dash switches (%p-1;%fＭＳ ゴシック;――%p;%fuser;) to clean em-dashes (—).",
+      "Preserve %d; pause tags if present. Let KiriKiri native word-wrapping handle line breaks; only keep \\n for intentional dramatic pauses or multi-line beats.",
+      "Keep translations natural, vivid, and faithful to the original Japanese visual novel tone across both story and adult H-scenes."
     ]
   },
   "chapter_titles": {
@@ -28,8 +29,8 @@
     "マリー": "Marie",
     "メイ": "May",
     "ジェーン": "Jane",
-    "ライゼン": "Reizen",
-    "バルト": "Bart",
+    "ライゼン": "Lord Reizen",
+    "バルト": "Lord Bart",
     "ブラウン老人": "Old Man Brown",
     "貴族Ａ": "Nobleman A",
     "貴族Ｂ": "Nobleman B",
@@ -69,8 +70,15 @@
     "瑠璃川君": "Miss Rurikawa",
     "ご主人様": "Master",
     "ポイマン様": "Lord Poiman",
+    "ライゼン卿": "Lord Reizen",
+    "バルト卿": "Lord Bart",
+    "キッシュア": "Kishua",
+    "ニンフェア": "Nymphaea",
+    "ブリム": "maid headdress / lace brim",
     "レディーズメイド / 侍女": "lady's maid",
     "ヴァレット / 従僕": "valet",
+    "フォートナム＆メイソン": "Fortnum & Mason",
+    "スカビオサ / マツムシソウ": "scabiosa",
     "メイド教育": "Maid Education"
   }
 }

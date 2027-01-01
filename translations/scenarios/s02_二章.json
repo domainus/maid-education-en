@@ -4,7 +4,7 @@
   "source_bin_rel": "_hxv4_hash/0FD3480DDD67B91E/00000124_75D864D159316033F3B76EE2AE3E275B381686A2029540448CED32F44E336ABC.bin",
   "source_json_rel": "_hxv4_hash/0FD3480DDD67B91E/00000124_75D864D159316033F3B76EE2AE3E275B381686A2029540448CED32F44E336ABC.bin.json",
   "scene_title_jp": "二章",
-  "scene_title_en": "",
+  "scene_title_en": "Chapter 2",
   "line_count": 15,
   "entries": [
     {
@@ -16,7 +16,7 @@
       "speaker_en": "",
       "jp": "「お帰りなさいませ、ご主人様」",
       "jp_plain": "「お帰りなさいませ、ご主人様」",
-      "en": "",
+      "en": "\"Welcome home, Master.\"",
       "tags": []
     },
     {
@@ -28,7 +28,7 @@
       "speaker_en": "",
       "jp": "夜。",
       "jp_plain": "夜。",
-      "en": "",
+      "en": "Night.",
       "tags": []
     },
     {
@@ -40,7 +40,7 @@
       "speaker_en": "",
       "jp": "豪華な装飾の馬車が到着して、\\n出迎えに並んでいたメイドたちが一斉に頭を下げる。",
       "jp_plain": "豪華な装飾の馬車が到着して、出迎えに並んでいたメイドたちが一斉に頭を下げる。",
-      "en": "",
+      "en": "An ornately decorated carriage pulled up to the entrance, and the maids lined up to greet him bowed their heads in unison.",
       "tags": []
     },
     {
@@ -52,7 +52,7 @@
       "speaker_en": "",
       "jp": "私もその頭を下げたメイドたちの一人だ。",
       "jp_plain": "私もその頭を下げたメイドたちの一人だ。",
-      "en": "",
+      "en": "I was one of those maids, bowing low.",
       "tags": []
     },
     {
@@ -64,7 +64,7 @@
       "speaker_en": "",
       "jp": "あれから一ヵ月%p-1;%fＭＳ ゴシック;――",
       "jp_plain": "あれから一ヵ月――",
-      "en": "",
+      "en": "One month had passed since then—",
       "tags": [
         "%p-1;",
         "%fＭＳ ゴシック;"
@@ -79,7 +79,7 @@
       "speaker_en": "",
       "jp": "「瑠璃川君、このまま私についてきなさい」",
       "jp_plain": "「瑠璃川君、このまま私についてきなさい」",
-      "en": "",
+      "en": "\"Miss Rurikawa, come with me at once.\"",
       "tags": []
     },
     {
@@ -91,7 +91,7 @@
       "speaker_en": "",
       "jp": "「分かりました、ご主人様」",
       "jp_plain": "「分かりました、ご主人様」",
-      "en": "",
+      "en": "\"Understood, Master.\"",
       "tags": []
     },
     {
@@ -103,7 +103,7 @@
       "speaker_en": "",
       "jp": "この屋敷の主人。\\nポイマンの手で……。",
       "jp_plain": "この屋敷の主人。ポイマンの手で……。",
-      "en": "",
+      "en": "At the hands of Poiman, the lord of this estate...",
       "tags": []
     },
     {
@@ -115,7 +115,7 @@
       "speaker_en": "",
       "jp": "私の“メイド教育”は続いている%p-1;%fＭＳ ゴシック;――",
       "jp_plain": "私の“メイド教育”は続いている――",
-      "en": "",
+      "en": "My \"maid education\" continued—",
       "tags": [
         "%p-1;",
         "%fＭＳ ゴシック;"
@@ -130,7 +130,7 @@
       "speaker_en": "",
       "jp": "「最近、椿先輩。\\n　呼び出されること多いですね？」",
       "jp_plain": "「最近、椿先輩。　呼び出されること多いですね？」",
-      "en": "",
+      "en": "\"Miss Tsubaki has been summoned quite often lately, hasn't she?\"",
       "tags": []
     },
     {
@@ -142,7 +142,7 @@
       "speaker_en": "",
       "jp": "「……そうね」",
       "jp_plain": "「……そうね」",
-      "en": "",
+      "en": "\"...So it seems.\"",
       "tags": []
     },
     {
@@ -154,7 +154,7 @@
       "speaker_en": "",
       "jp": "「それだけポイマン様に\\n信頼されてるってことですよね！　きっと」",
       "jp_plain": "「それだけポイマン様に信頼されてるってことですよね！　きっと」",
-      "en": "",
+      "en": "\"That must mean Lord Poiman trusts her that much! I'm sure of it.\"",
       "tags": []
     },
     {
@@ -166,7 +166,7 @@
       "speaker_en": "",
       "jp": "「ええ、そうね。\\nいつも頑張っているもの。彼女」",
       "jp_plain": "「ええ、そうね。いつも頑張っているもの。彼女」",
-      "en": "",
+      "en": "\"Yes, indeed. She always works so diligently, after all.\"",
       "tags": []
     },
     {
@@ -178,7 +178,7 @@
       "speaker_en": "",
       "jp": "「ですよね……！\\n私も椿先輩に負けないくらい頑張らないとっ」",
       "jp_plain": "「ですよね……！私も椿先輩に負けないくらい頑張らないとっ」",
-      "en": "",
+      "en": "\"She really does...! I'll have to work just as hard so I don't fall behind Miss Tsubaki!\"",
       "tags": []
     },
     {
@@ -190,7 +190,7 @@
       "speaker_en": "",
       "jp": "「…………」",
       "jp_plain": "「…………」",
-      "en": "",
+      "en": "\"......\"",
       "tags": []
     }
   ]

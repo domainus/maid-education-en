@@ -4,7 +4,7 @@
   "source_bin_rel": "_hxv4_hash/0FD3480DDD67B91E/0000012c_14991016D9083E96934742E53E261E06CD85750151BB6C263274641E060AC105.bin",
   "source_json_rel": "_hxv4_hash/0FD3480DDD67B91E/0000012c_14991016D9083E96934742E53E261E06CD85750151BB6C263274641E060AC105.bin.json",
   "scene_title_jp": "二章",
-  "scene_title_en": "",
+  "scene_title_en": "Chapter 2",
   "line_count": 203,
   "entries": [
     {
@@ -16,7 +16,7 @@
       "speaker_en": "",
       "jp": "手入れの行き届いた庭園に、\\n陽光がやわらかく降り注いでいた。",
       "jp_plain": "手入れの行き届いた庭園に、陽光がやわらかく降り注いでいた。",
-      "en": "",
+      "en": "Soft sunlight poured down over the meticulously tended garden.",
       "tags": []
     },
     {
@@ -28,7 +28,7 @@
       "speaker_en": "",
       "jp": "芽吹き始めた花壇の薔薇は瑞々しく、\\n低木の葉は艶やかに輝いている。",
       "jp_plain": "芽吹き始めた花壇の薔薇は瑞々しく、低木の葉は艶やかに輝いている。",
-      "en": "",
+      "en": "The budding roses in the flowerbeds looked fresh and dewy, and the leaves of the shrubs gleamed with luster.",
       "tags": []
     },
     {
@@ -40,7 +40,7 @@
       "speaker_en": "",
       "jp": "遠くでは噴水が静かに水を跳ね上げ、\\n小鳥の声が木々にこだましていた。",
       "jp_plain": "遠くでは噴水が静かに水を跳ね上げ、小鳥の声が木々にこだましていた。",
-      "en": "",
+      "en": "In the distance, a fountain sent quiet arcs of water into the air while birdsong echoed among the trees.",
       "tags": []
     },
     {
@@ -52,7 +52,7 @@
       "speaker_en": "",
       "jp": "胸いっぱいに吸い込んだ空気は涼しく甘い。\\nそれでも%p-1;%fＭＳ ゴシック;――%p;%fuser;どこか張り詰めた静けさがあった。",
       "jp_plain": "胸いっぱいに吸い込んだ空気は涼しく甘い。それでも――どこか張り詰めた静けさがあった。",
-      "en": "",
+      "en": "The air I drew deep into my lungs was cool and sweet. Even so—there was an oddly taut stillness about the place.",
       "tags": [
         "%p-1;",
         "%fＭＳ ゴシック;",
@@ -69,7 +69,7 @@
       "speaker_en": "",
       "jp": "「そういえば、この前……\\n食堂で庭師さんに会いましたよ！」",
       "jp_plain": "「そういえば、この前……食堂で庭師さんに会いましたよ！」",
-      "en": "",
+      "en": "\"Come to think of it, the other day... I met some of the gardeners in the dining hall!\"",
       "tags": []
     },
     {
@@ -81,7 +81,7 @@
       "speaker_en": "",
       "jp": "手に剪定ばさみを持ち、カレンは言った。\\n白い手袋は、今日は庭仕事用の革製だ。",
       "jp_plain": "手に剪定ばさみを持ち、カレンは言った。白い手袋は、今日は庭仕事用の革製だ。",
-      "en": "",
+      "en": "Holding a pair of pruning shears, Karen spoke up. Instead of our usual white gloves, today we wore leather ones for gardening.",
       "tags": []
     },
     {
@@ -93,7 +93,7 @@
       "speaker_en": "",
       "jp": "「……そう」",
       "jp_plain": "「……そう」",
-      "en": "",
+      "en": "\"...Oh?\"",
       "tags": []
     },
     {
@@ -105,7 +105,7 @@
       "speaker_en": "",
       "jp": "私は花の少し萎れたものを摘み取りながら応じた。",
       "jp_plain": "私は花の少し萎れたものを摘み取りながら応じた。",
-      "en": "",
+      "en": "I answered while pinching off a slightly wilted bloom.",
       "tags": []
     },
     {
@@ -117,7 +117,7 @@
       "speaker_en": "",
       "jp": "「来たばっかりの時は、こんなに広い庭なのに\\n庭師さんいないのかなって思ってたんです」",
       "jp_plain": "「来たばっかりの時は、こんなに広い庭なのに庭師さんいないのかなって思ってたんです」",
-      "en": "",
+      "en": "\"When I first arrived, I actually wondered if there weren't any gardeners at all, even with grounds this huge.\"",
       "tags": []
     },
     {
@@ -129,7 +129,7 @@
       "speaker_en": "",
       "jp": "「だって、いつ見ても綺麗に整っていて……\\nまるで魔法みたいに勝手に花が咲いてるみたいで」",
       "jp_plain": "「だって、いつ見ても綺麗に整っていて……まるで魔法みたいに勝手に花が咲いてるみたいで」",
-      "en": "",
+      "en": "\"I mean, everything always looks so spotless and neat... almost like the flowers just bloomed on their own by magic!\"",
       "tags": []
     },
     {
@@ -141,7 +141,7 @@
       "speaker_en": "",
       "jp": "「魔法じゃないわ。\\n誰かが必ず、朝から晩まで手を入れているの」",
       "jp_plain": "「魔法じゃないわ。誰かが必ず、朝から晩まで手を入れているの」",
-      "en": "",
+      "en": "\"It isn't magic. Someone is always tending it, morning till night.\"",
       "tags": []
     },
     {
@@ -153,7 +153,7 @@
       "speaker_en": "",
       "jp": "「あはは……ですよね」",
       "jp_plain": "「あはは……ですよね」",
-      "en": "",
+      "en": "\"Ahaha... of course.\"",
       "tags": []
     },
     {
@@ -165,7 +165,7 @@
       "speaker_en": "",
       "jp": "魔法の正体はごく当たり前のものだ。\\nつまり、私たち使用人こそが魔法。",
       "jp_plain": "魔法の正体はごく当たり前のものだ。つまり、私たち使用人こそが魔法。",
-      "en": "",
+      "en": "The secret behind the magic was entirely ordinary. In other words, we servants were the magic.",
       "tags": []
     },
     {
@@ -177,7 +177,7 @@
       "speaker_en": "",
       "jp": "「でも、やっぱりちゃんといたんですね！\\nしかも何十人も！\\nけど私たちもお庭のお手入れしますよね？」",
       "jp_plain": "「でも、やっぱりちゃんといたんですね！しかも何十人も！けど私たちもお庭のお手入れしますよね？」",
-      "en": "",
+      "en": "\"Still, they really were here! Dozens of them, too! Though I guess we maids still help tend the garden ourselves, don't we?\"",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
       "speaker_en": "",
       "jp": "「ポイマン様のご意向なのですって」",
       "jp_plain": "「ポイマン様のご意向なのですって」",
-      "en": "",
+      "en": "\"Apparently that is Lord Poiman's wish.\"",
       "tags": []
     },
     {
@@ -201,7 +201,7 @@
       "speaker_en": "",
       "jp": "「ご意向……？」",
       "jp_plain": "「ご意向……？」",
-      "en": "",
+      "en": "\"His wish...?\"",
       "tags": []
     },
     {
@@ -213,7 +213,7 @@
       "speaker_en": "",
       "jp": "「基本的には、庭園の手入れも可能な限り\\nメイドたちで行ってほしいと仰っているそうよ」",
       "jp_plain": "「基本的には、庭園の手入れも可能な限りメイドたちで行ってほしいと仰っているそうよ」",
-      "en": "",
+      "en": "\"In principle, he has expressed a desire for the maids to handle as much of the garden's upkeep as possible.\"",
       "tags": []
     },
     {
@@ -225,7 +225,7 @@
       "speaker_en": "",
       "jp": "「えっ……じゃあ、あの庭師さんたちは……？」",
       "jp_plain": "「えっ……じゃあ、あの庭師さんたちは……？」",
-      "en": "",
+      "en": "\"Huh... then what about all those gardeners?\"",
       "tags": []
     },
     {
@@ -237,7 +237,7 @@
       "speaker_en": "",
       "jp": "「庭師たちは“補佐”」",
       "jp_plain": "「庭師たちは“補佐”」",
-      "en": "",
+      "en": "\"The gardeners are 'assistants.'\"",
       "tags": []
     },
     {
@@ -249,7 +249,7 @@
       "speaker_en": "",
       "jp": "「この広大な庭園を、メイドだけで\\n維持・管理するのは不可能だから」",
       "jp_plain": "「この広大な庭園を、メイドだけで維持・管理するのは不可能だから」",
-      "en": "",
+      "en": "\"It would be impossible for the maids alone to maintain and manage grounds this vast.\"",
       "tags": []
     },
     {
@@ -261,7 +261,7 @@
       "speaker_en": "",
       "jp": "「……たしかに。花壇だけでも\\n十や二十じゃ足りませんもんね……」",
       "jp_plain": "「……たしかに。花壇だけでも十や二十じゃ足りませんもんね……」",
-      "en": "",
+      "en": "\"...True. There must be well over ten or twenty flowerbeds alone...\"",
       "tags": []
     },
     {
@@ -273,7 +273,7 @@
       "speaker_en": "",
       "jp": "「私たちメイドの仕事は日常的な“維持”」",
       "jp_plain": "「私たちメイドの仕事は日常的な“維持”」",
-      "en": "",
+      "en": "\"Our job as maids is the day-to-day 'upkeep.'\"",
       "tags": []
     },
     {
@@ -285,7 +285,7 @@
       "speaker_en": "",
       "jp": "「掃き清めたり、軽く刈り込んだり、水やりをする程度」",
       "jp_plain": "「掃き清めたり、軽く刈り込んだり、水やりをする程度」",
-      "en": "",
+      "en": "\"Sweeping the paths, light trimming, watering—that sort of thing.\"",
       "tags": []
     },
     {
@@ -297,7 +297,7 @@
       "speaker_en": "",
       "jp": "「庭園全体の設計や季節ごとの植え替え、\\n病害虫の対策や土壌の調整%p-1;%fＭＳ ゴシック;――%p;%fuser;」",
       "jp_plain": "「庭園全体の設計や季節ごとの植え替え、病害虫の対策や土壌の調整――」",
-      "en": "",
+      "en": "\"Designing the grounds as a whole, seasonal replanting, pest control, conditioning the soil—\"",
       "tags": [
         "%p-1;",
         "%fＭＳ ゴシック;",
@@ -314,7 +314,7 @@
       "speaker_en": "",
       "jp": "「そういった“管理”は、庭師たちの領分よ」",
       "jp_plain": "「そういった“管理”は、庭師たちの領分よ」",
-      "en": "",
+      "en": "\"That level of 'management' is the gardeners' domain.\"",
       "tags": []
     },
     {
@@ -326,7 +326,7 @@
       "speaker_en": "",
       "jp": "それにしても、と思う。\\n私たち素人に仕事をさせる意味は何なのか、と。",
       "jp_plain": "それにしても、と思う。私たち素人に仕事をさせる意味は何なのか、と。",
-      "en": "",
+      "en": "Even so, I couldn't help wondering what point there was in making amateurs like us do this work.",
       "tags": []
     },
     {
@@ -338,7 +338,7 @@
       "speaker_en": "",
       "jp": "本職の邪魔をしているのではないかと思う瞬間がある。\\nそれほどにメイドに仕事をさせていたいのか……。",
       "jp_plain": "本職の邪魔をしているのではないかと思う瞬間がある。それほどにメイドに仕事をさせていたいのか……。",
-      "en": "",
+      "en": "At times I suspected we were only getting in the professionals' way. Was he really that eager to keep his maids busy...?",
       "tags": []
     },
     {
@@ -350,7 +350,7 @@
       "speaker_en": "",
       "jp": "私たちの主はとんだ貧乏性なのかも知れない。",
       "jp_plain": "私たちの主はとんだ貧乏性なのかも知れない。",
-      "en": "",
+      "en": "Our master might just be an incurable busybody.",
       "tags": []
     },
     {
@@ -362,7 +362,7 @@
       "speaker_en": "",
       "jp": "「なるほど……\\nじゃあ、あの立派な薔薇も庭師さんたちが？」",
       "jp_plain": "「なるほど……じゃあ、あの立派な薔薇も庭師さんたちが？」",
-      "en": "",
+      "en": "\"I see... So the gardeners are the ones who grow those magnificent roses too?\"",
       "tags": []
     },
     {
@@ -374,7 +374,7 @@
       "speaker_en": "",
       "jp": "「ええ。土の配合から剪定の角度まで、\\n全部計算されている」",
       "jp_plain": "「ええ。土の配合から剪定の角度まで、全部計算されている」",
-      "en": "",
+      "en": "\"Yes. Everything from the soil blend to the angle of every pruning cut is calculated.\"",
       "tags": []
     },
     {
@@ -386,7 +386,7 @@
       "speaker_en": "",
       "jp": "「すごい……！」",
       "jp_plain": "「すごい……！」",
-      "en": "",
+      "en": "\"Amazing...!\"",
       "tags": []
     },
     {
@@ -398,7 +398,7 @@
       "speaker_en": "",
       "jp": "息を呑むカレンの素直さが羨ましい。",
       "jp_plain": "息を呑むカレンの素直さが羨ましい。",
-      "en": "",
+      "en": "I envied the sheer earnestness of Karen's gasp.",
       "tags": []
     },
     {
@@ -410,7 +410,7 @@
       "speaker_en": "",
       "jp": "私はかつて、それを当然のこととして享受していた。\\n今、手掛ける側になってその苦労が身に染みている。",
       "jp_plain": "私はかつて、それを当然のこととして享受していた。今、手掛ける側になってその苦労が身に染みている。",
-      "en": "",
+      "en": "Once, I had taken all of this for granted as something to enjoy. Now, standing on the side that produced it, the sheer labor sank deep into my bones.",
       "tags": []
     },
     {
@@ -422,7 +422,7 @@
       "speaker_en": "",
       "jp": "「この屋敷の広さでは、一人二人では到底足りない」",
       "jp_plain": "「この屋敷の広さでは、一人二人では到底足りない」",
-      "en": "",
+      "en": "\"With an estate this vast, one or two hands wouldn't come close to enough.\"",
       "tags": []
     },
     {
@@ -434,7 +434,7 @@
       "speaker_en": "",
       "jp": "「だから庭師は複数雇われていて、\\n持ち場ごとに分かれているの」",
       "jp_plain": "「だから庭師は複数雇われていて、持ち場ごとに分かれているの」",
-      "en": "",
+      "en": "\"That's why multiple gardeners are employed, each assigned their own section.\"",
       "tags": []
     },
     {
@@ -446,7 +446,7 @@
       "speaker_en": "",
       "jp": "「……あっ、それで！\\nあの時ずらーっと並んで歩いてました！」",
       "jp_plain": "「……あっ、それで！あの時ずらーっと並んで歩いてました！」",
-      "en": "",
+      "en": "\"...Oh, that explains it! That's why they were all marching along in a big row earlier!\"",
       "tags": []
     },
     {
@@ -458,7 +458,7 @@
       "speaker_en": "",
       "jp": "私たちは、既にそれを見ていた。\\n早起きした朝。着替えをしながら窓の外に気付いた。",
       "jp_plain": "私たちは、既にそれを見ていた。早起きした朝。着替えをしながら窓の外に気付いた。",
-      "en": "",
+      "en": "We had already seen it ourselves—early one morning, glancing out the window while getting dressed.",
       "tags": []
     },
     {
@@ -470,7 +470,7 @@
       "speaker_en": "",
       "jp": "一列に並んで芝生を刈り揃える庭師たち。\\n隣同士、確認しあいながらの作業は、\\n何かの整然としたスポーツを思わせた。",
       "jp_plain": "一列に並んで芝生を刈り揃える庭師たち。隣同士、確認しあいながらの作業は、何かの整然としたスポーツを思わせた。",
-      "en": "",
+      "en": "A line of gardeners mowing the lawn in unison, checking in with the man beside them as they worked; the precision reminded me of some orderly sport.",
       "tags": []
     },
     {
@@ -482,7 +482,7 @@
       "speaker_en": "",
       "jp": "「ちょっと行進みたいでした。\\n見ていてなんだか楽しかったというか……\\nちょっとだけ、仲間に入りたかったです」",
       "jp_plain": "「ちょっと行進みたいでした。見ていてなんだか楽しかったというか……ちょっとだけ、仲間に入りたかったです」",
-      "en": "",
+      "en": "\"It looked a bit like a parade. Watching them was kind of fun... I even wanted to join in a little!\"",
       "tags": []
     },
     {
@@ -494,7 +494,7 @@
       "speaker_en": "",
       "jp": "そう、それがきっと理由。\\nこの庭の手入れも、最終的な部分をメイドが担うのは。",
       "jp_plain": "そう、それがきっと理由。この庭の手入れも、最終的な部分をメイドが担うのは。",
-      "en": "",
+      "en": "Yes—surely that was the real reason why the maids were left with the finishing touches on the garden.",
       "tags": []
     },
     {
@@ -506,7 +506,7 @@
       "speaker_en": "",
       "jp": "ポイマンが私たちの姿を鑑賞するため。",
       "jp_plain": "ポイマンが私たちの姿を鑑賞するため。",
-      "en": "",
+      "en": "So that Poiman could admire the spectacle of us at work.",
       "tags": []
     },
     {
@@ -518,7 +518,7 @@
       "speaker_en": "",
       "jp": "「やっぱりすごい場所なんですね……」",
       "jp_plain": "「やっぱりすごい場所なんですね……」",
-      "en": "",
+      "en": "\"This really is an incredible place, isn't it...\"",
       "tags": []
     },
     {
@@ -530,7 +530,7 @@
       "speaker_en": "",
       "jp": "「“すごい”かどうかは……わからない」",
       "jp_plain": "「“すごい”かどうかは……わからない」",
-      "en": "",
+      "en": "\"Whether it's 'incredible' or not... I couldn't say.\"",
       "tags": []
     },
     {
@@ -542,7 +542,7 @@
       "speaker_en": "",
       "jp": "「え？」",
       "jp_plain": "「え？」",
-      "en": "",
+      "en": "\"Huh?\"",
       "tags": []
     },
     {
@@ -554,7 +554,7 @@
       "speaker_en": "",
       "jp": "「ごく自然に、本物の野原に見えるように\\n整えられる庭園もあるの。\\nこことは方向性が違うけれど、手間はかかっている」",
       "jp_plain": "「ごく自然に、本物の野原に見えるように整えられる庭園もあるの。こことは方向性が違うけれど、手間はかかっている」",
-      "en": "",
+      "en": "\"There are also gardens designed to look completely natural, like real wild meadows. A different philosophy from this one, though just as much work goes into them.\"",
       "tags": []
     },
     {
@@ -566,7 +566,7 @@
       "speaker_en": "",
       "jp": "心の奥に、もう人手に渡った瑠璃川の庭が浮かんだ。\\n柔らかな丘陵、芝生、そこに自然に樹木や花が配置されていた……",
       "jp_plain": "心の奥に、もう人手に渡った瑠璃川の庭が浮かんだ。柔らかな丘陵、芝生、そこに自然に樹木や花が配置されていた……",
-      "en": "",
+      "en": "Deep in my mind rose an image of the Rurikawa garden, now in another's hands. Gentle rolling hills, open lawns, trees and flowers arranged as though by nature itself...",
       "tags": []
     },
     {
@@ -578,7 +578,7 @@
       "speaker_en": "",
       "jp": "「私は自然に見える庭の方が好きよ。\\n整いすぎた庭では、自由に咲いた花が目立ってしまう」",
       "jp_plain": "「私は自然に見える庭の方が好きよ。整いすぎた庭では、自由に咲いた花が目立ってしまう」",
-      "en": "",
+      "en": "\"I prefer a garden that looks natural. In a garden this rigidly ordered, a flower that blooms freely only sticks out.\"",
       "tags": []
     },
     {
@@ -590,7 +590,7 @@
       "speaker_en": "",
       "jp": "私は視線を足元に落とす。",
       "jp_plain": "私は視線を足元に落とす。",
-      "en": "",
+      "en": "I lowered my gaze to our feet.",
       "tags": []
     },
     {
@@ -602,7 +602,7 @@
       "speaker_en": "",
       "jp": "こぼれ種から生えたのか、\\n[マ　ツ　ム　シ　ソ　ウ,4]スカビオサの小さな株が一本、\\n芝生の中からまだ開かない花茎を伸ばしていた。",
       "jp_plain": "こぼれ種から生えたのか、マツムシソウの小さな株が一本、芝生の中からまだ開かない花茎を伸ばしていた。",
-      "en": "",
+      "en": "Perhaps sprung from a stray seed, a single small scabiosa had sent an unopened flower stalk rising up through the turf.",
       "tags": []
     },
     {
@@ -614,7 +614,7 @@
       "speaker_en": "",
       "jp": "風がひとしきり枝葉を揺らし、\\n規則正しく並んだ花弁が波のように揺れた。",
       "jp_plain": "風がひとしきり枝葉を揺らし、規則正しく並んだ花弁が波のように揺れた。",
-      "en": "",
+      "en": "A gust of wind rustled through the foliage, sending the neatly arranged rows of petals rippling like waves.",
       "tags": []
     },
     {
@@ -626,7 +626,7 @@
       "speaker_en": "",
       "jp": "「…………これ、抜かれちゃうんですか？」",
       "jp_plain": "「…………これ、抜かれちゃうんですか？」",
-      "en": "",
+      "en": "\"......Is this one going to get pulled up?\"",
       "tags": []
     },
     {
@@ -638,7 +638,7 @@
       "speaker_en": "",
       "jp": "「多分そうなるわね。\\nここはこの花が咲いていいところじゃない」",
       "jp_plain": "「多分そうなるわね。ここはこの花が咲いていいところじゃない」",
-      "en": "",
+      "en": "\"Most likely. This isn't a place where it is permitted to bloom.\"",
       "tags": []
     },
     {
@@ -650,7 +650,7 @@
       "speaker_en": "",
       "jp": "カレンには通じているだろうか。\\n私たちとこの花が等しいということが。",
       "jp_plain": "カレンには通じているだろうか。私たちとこの花が等しいということが。",
-      "en": "",
+      "en": "I wondered if Karen understood—that this flower and we were one and the same.",
       "tags": []
     },
     {
@@ -662,7 +662,7 @@
       "speaker_en": "",
       "jp": "「怖いです、はみ出ちゃっただけなのに……。\\nどこかに移植してあげちゃいけないでしょうか」",
       "jp_plain": "「怖いです、はみ出ちゃっただけなのに……。どこかに移植してあげちゃいけないでしょうか」",
-      "en": "",
+      "en": "\"That's so harsh, just for straying out of line... Couldn't we transplant it somewhere else?\"",
       "tags": []
     },
     {
@@ -674,7 +674,7 @@
       "speaker_en": "",
       "jp": "「そうね……抜いておいて、\\n植木鉢に入れてあげたらいいんじゃないかしら」",
       "jp_plain": "「そうね……抜いておいて、植木鉢に入れてあげたらいいんじゃないかしら」",
-      "en": "",
+      "en": "\"Good idea... We could dig it up and put it in a flowerpot.\"",
       "tags": []
     },
     {
@@ -686,7 +686,7 @@
       "speaker_en": "",
       "jp": "カレンが移植ごてで丁寧に芝生の中から掘り起こす。\\n後で持ち帰るつもりか、植え込みの間にそっと横たえた。",
       "jp_plain": "カレンが移植ごてで丁寧に芝生の中から掘り起こす。後で持ち帰るつもりか、植え込みの間にそっと横たえた。",
-      "en": "",
+      "en": "Karen carefully lifted it from the grass with a hand trowel and laid it gently between the shrubs, evidently intending to take it back later.",
       "tags": []
     },
     {
@@ -698,7 +698,7 @@
       "speaker_en": "",
       "jp": "「……ごめんね、少し我慢してね」",
       "jp_plain": "「……ごめんね、少し我慢してね」",
-      "en": "",
+      "en": "\"...Sorry, little guy. Hang in there for a bit, okay?\"",
       "tags": []
     },
     {
@@ -710,7 +710,7 @@
       "speaker_en": "",
       "jp": "「さあ、私たちも手を動かしましょう。\\nメイドでもちゃんとできるところを見せなくては」",
       "jp_plain": "「さあ、私たちも手を動かしましょう。メイドでもちゃんとできるところを見せなくては」",
-      "en": "",
+      "en": "\"Now then, let's get our hands moving too. We have to show that maids can do proper work as well.\"",
       "tags": []
     },
     {
@@ -722,7 +722,7 @@
       "speaker_en": "",
       "jp": "「は、はいっ！」",
       "jp_plain": "「は、はいっ！」",
-      "en": "",
+      "en": "\"Y-Yes, ma'am!\"",
       "tags": []
     },
     {
@@ -734,7 +734,7 @@
       "speaker_en": "",
       "jp": "「（整いすぎた庭。整いすぎた屋敷）」",
       "jp_plain": "「（整いすぎた庭。整いすぎた屋敷）」",
-      "en": "",
+      "en": "(A garden too rigidly ordered. A manor too rigidly ordered.)",
       "tags": []
     },
     {
@@ -746,7 +746,7 @@
       "speaker_en": "",
       "jp": "私の育った瑠璃川の庭とは全く違う。\\n幾何学的で、自然を征服するような気概が溢れていて、",
       "jp_plain": "私の育った瑠璃川の庭とは全く違う。幾何学的で、自然を征服するような気概が溢れていて、",
-      "en": "",
+      "en": "Nothing at all like the Rurikawa garden where I grew up. Everything here was geometric, brimming with the arrogance of conquering nature—",
       "tags": []
     },
     {
@@ -758,7 +758,7 @@
       "speaker_en": "",
       "jp": "「（どれも美しすぎて%p-1;%fＭＳ ゴシック;――%p;%fuser;）」",
       "jp_plain": "「（どれも美しすぎて――）」",
-      "en": "",
+      "en": "(Everything is far too immaculate—)",
       "tags": [
         "%p-1;",
         "%fＭＳ ゴシック;",
@@ -775,7 +775,7 @@
       "speaker_en": "",
       "jp": "整える私たちの作業は、まるで儀式のようで、",
       "jp_plain": "整える私たちの作業は、まるで儀式のようで、",
-      "en": "",
+      "en": "Our labor to keep it tidy felt almost like a ritual—",
       "tags": []
     },
     {
@@ -787,7 +787,7 @@
       "speaker_en": "",
       "jp": "「（なんて息苦しいの）」",
       "jp_plain": "「（なんて息苦しいの）」",
-      "en": "",
+      "en": "(How suffocating it is.)",
       "tags": []
     },
     {
@@ -799,7 +799,7 @@
       "speaker_en": "",
       "jp": "背の高い生垣は、人目をしのぶ二人のために。",
       "jp_plain": "背の高い生垣は、人目をしのぶ二人のために。",
-      "en": "",
+      "en": "Tall hedges stood ready to shield two people stealing away from prying eyes.",
       "tags": []
     },
     {
@@ -811,7 +811,7 @@
       "speaker_en": "",
       "jp": "「あっちの高い木は触っちゃいけないんですね？」",
       "jp_plain": "「あっちの高い木は触っちゃいけないんですね？」",
-      "en": "",
+      "en": "\"We aren't supposed to touch those tall trees over there, right?\"",
       "tags": []
     },
     {
@@ -823,7 +823,7 @@
       "speaker_en": "",
       "jp": "結いあげた紐のような生垣……ノットガーデンを小さな鋏で手入れしながら、カレンは首を傾げた。",
       "jp_plain": "結いあげた紐のような生垣……ノットガーデンを小さな鋏で手入れしながら、カレンは首を傾げた。",
-      "en": "",
+      "en": "Trimming the knot garden—hedges woven like braided ribbons—with small shears, Karen tilted her head.",
       "tags": []
     },
     {
@@ -835,7 +835,7 @@
       "speaker_en": "",
       "jp": "「私たちは初心者ですもの。\\n本職の庭師に任せるしかないわ」",
       "jp_plain": "「私たちは初心者ですもの。本職の庭師に任せるしかないわ」",
-      "en": "",
+      "en": "\"We're only beginners, after all. We have to leave those to the professional gardeners.\"",
       "tags": []
     },
     {
@@ -847,7 +847,7 @@
       "speaker_en": "",
       "jp": "私たちには、柄の長い鋏は使いこなせない。\\n腕が重さに耐えられない。\\nとても悔しいが、できることを続けていく。",
       "jp_plain": "私たちには、柄の長い鋏は使いこなせない。腕が重さに耐えられない。とても悔しいが、できることを続けていく。",
-      "en": "",
+      "en": "We couldn't handle the long-handled shears anyway; our arms couldn't bear the weight. It was frustrating, yet we kept doing what we could.",
       "tags": []
     },
     {
@@ -859,7 +859,7 @@
       "speaker_en": "",
       "jp": "「かわりにこちらを手入れしろと言うけど……」",
       "jp_plain": "「かわりにこちらを手入れしろと言うけど……」",
-      "en": "",
+      "en": "\"Though they did tell us to tend this part instead...\"",
       "tags": []
     },
     {
@@ -871,7 +871,7 @@
       "speaker_en": "",
       "jp": "精緻を極めた当主の紋章型花壇。\\n白い花で獅子とユニコーンを。濃い色の葉を持つ草で裾がぼろぼろのマントを。",
       "jp_plain": "精緻を極めた当主の紋章型花壇。白い花で獅子とユニコーンを。濃い色の葉を持つ草で裾がぼろぼろのマントを。",
-      "en": "",
+      "en": "An exquisitely intricate flowerbed shaped into the master's coat of arms. White blossoms formed a lion and a unicorn; dark-leafed plants formed a mantle with a tattered hem.",
       "tags": []
     },
     {
@@ -883,7 +883,7 @@
       "speaker_en": "",
       "jp": "二つに分割された盾の中には青い地に黄色く鷲を。\\nその上を、赤い花で左下がりに、帯が渡してある。\\nなんて細やかに作っているのだろう。",
       "jp_plain": "二つに分割された盾の中には青い地に黄色く鷲を。その上を、赤い花で左下がりに、帯が渡してある。なんて細やかに作っているのだろう。",
-      "en": "",
+      "en": "Within a divided shield stood a yellow eagle upon a field of blue, crossed diagonally downward to the left by a band of red flowers. What astonishing craftsmanship.",
       "tags": []
     },
     {
@@ -895,7 +895,7 @@
       "speaker_en": "",
       "jp": "「あのー……間違えて切ったら、壊れちゃいますよね？\\nハゲたり、へこんだり、みっともなくなりそうです」",
       "jp_plain": "「あのー……間違えて切ったら、壊れちゃいますよね？ハゲたり、へこんだり、みっともなくなりそうです」",
-      "en": "",
+      "en": "\"Um... if we snip the wrong spot, we'll ruin it, won't we? It'll end up bald or dented and look awful...\"",
       "tags": []
     },
     {
@@ -907,7 +907,7 @@
       "speaker_en": "",
       "jp": "おそるおそる、表面だけ撫でるように剪定ばさみを動かしながら、カレンはとても不安げだ。",
       "jp_plain": "おそるおそる、表面だけ撫でるように剪定ばさみを動かしながら、カレンはとても不安げだ。",
-      "en": "",
+      "en": "Timidly skimming only the surface with her pruning shears, Karen looked terribly anxious.",
       "tags": []
     },
     {
@@ -919,7 +919,7 @@
       "speaker_en": "",
       "jp": "私もそう。おそるおそる、伸びすぎたところだけを切る。",
       "jp_plain": "私もそう。おそるおそる、伸びすぎたところだけを切る。",
-      "en": "",
+      "en": "I felt the same, gingerly snipping only the shoots that had grown slightly too long.",
       "tags": []
     },
     {
@@ -931,7 +931,7 @@
       "speaker_en": "",
       "jp": "「時が経てば伸びてくれるし、\\n花は枯れたら全て取り換えるはずよ」",
       "jp_plain": "「時が経てば伸びてくれるし、花は枯れたら全て取り換えるはずよ」",
-      "en": "",
+      "en": "\"It will grow back in time, and once the blooms fade they'll replace them all anyway.\"",
       "tags": []
     },
     {
@@ -943,7 +943,7 @@
       "speaker_en": "",
       "jp": "きっと、レイナが聞いていたら怒るでしょう。\\nけれどこれは本当のこと。",
       "jp_plain": "きっと、レイナが聞いていたら怒るでしょう。けれどこれは本当のこと。",
-      "en": "",
+      "en": "Reina would surely be furious if she heard me say that. Still, it was the truth.",
       "tags": []
     },
     {
@@ -955,7 +955,7 @@
       "speaker_en": "",
       "jp": "私たちも、みっともなくなったら取り換えられるのかしら。",
       "jp_plain": "私たちも、みっともなくなったら取り換えられるのかしら。",
-      "en": "",
+      "en": "I wondered if we, too, would simply be replaced the moment we became unsightly.",
       "tags": []
     },
     {
@@ -967,7 +967,7 @@
       "speaker_en": "",
       "jp": "心の内側に入り込みかけたその時、どこからか小さな声が聞こえた。",
       "jp_plain": "心の内側に入り込みかけたその時、どこからか小さな声が聞こえた。",
-      "en": "",
+      "en": "Just as I began to sink into my own thoughts, a tiny voice reached our ears from somewhere nearby.",
       "tags": []
     },
     {
@@ -979,7 +979,7 @@
       "speaker_en": "",
       "jp": "「……カレン、何か言った？」",
       "jp_plain": "「……カレン、何か言った？」",
-      "en": "",
+      "en": "\"...Karen, did you say something?\"",
       "tags": []
     },
     {
@@ -991,7 +991,7 @@
       "speaker_en": "",
       "jp": "「いえ、なにも……」",
       "jp_plain": "「いえ、なにも……」",
-      "en": "",
+      "en": "\"No, nothing...\"",
       "tags": []
     },
     {
@@ -1003,7 +1003,7 @@
       "speaker_en": "",
       "jp": "聞こえる。私たちは顔を見合わせた。",
       "jp_plain": "聞こえる。私たちは顔を見合わせた。",
-      "en": "",
+      "en": "There it was again. We exchanged a glance.",
       "tags": []
     },
     {
@@ -1015,7 +1015,7 @@
       "speaker_en": "",
       "jp": "この、紋章花壇の中から声がしている。",
       "jp_plain": "この、紋章花壇の中から声がしている。",
-      "en": "",
+      "en": "The sound was coming from inside the heraldic flowerbed.",
       "tags": []
     },
     {
@@ -1027,7 +1027,7 @@
       "speaker_en": "",
       "jp": "「迷い込んだんでしょうか。\\n花壇を壊される前に探しましょう」",
       "jp_plain": "「迷い込んだんでしょうか。花壇を壊される前に探しましょう」",
-      "en": "",
+      "en": "\"Did something wander in? Let's find it before it ruins the bed.\"",
       "tags": []
     },
     {
@@ -1039,7 +1039,7 @@
       "speaker_en": "",
       "jp": "「そうね。壊されたら大変だものね」",
       "jp_plain": "「そうね。壊されたら大変だものね」",
-      "en": "",
+      "en": "\"Yes. It would be terrible if it got trampled.\"",
       "tags": []
     },
     {
@@ -1051,7 +1051,7 @@
       "speaker_en": "",
       "jp": "……とても久しぶりに、心が純粋に喜んでいた。\\n小さな声を追って、息を潜めて花壇に入り、\\n花を踏まないよう、そっとかき分ける。",
       "jp_plain": "……とても久しぶりに、心が純粋に喜んでいた。小さな声を追って、息を潜めて花壇に入り、花を踏まないよう、そっとかき分ける。",
-      "en": "",
+      "en": "...For the first time in so long, my heart felt pure, unadulterated joy. Following the tiny cry, we held our breath and stepped into the bed, carefully parting the foliage so we wouldn't crush a single bloom.",
       "tags": []
     },
     {
@@ -1063,7 +1063,7 @@
       "speaker_en": "",
       "jp": "「ねこちゃーん、でておいでー……\\nお、ここかな？　ここかな？」",
       "jp_plain": "「ねこちゃーん、でておいでー……お、ここかな？　ここかな？」",
-      "en": "",
+      "en": "\"Here, kitty, kitty, come on out... Oh, in here? Maybe over here?\"",
       "tags": []
     },
     {
@@ -1075,7 +1075,7 @@
       "speaker_en": "",
       "jp": "「猫ちゃん、お腹がすくでしょう。\\n出てきて……大丈夫だから……」",
       "jp_plain": "「猫ちゃん、お腹がすくでしょう。出てきて……大丈夫だから……」",
-      "en": "",
+      "en": "\"You must be hungry, little kitten. Come on out... you're safe...\"",
       "tags": []
     },
     {
@@ -1087,7 +1087,7 @@
       "speaker_en": "",
       "jp": "「あ！　いた～」",
       "jp_plain": "「あ！　いた～」",
-      "en": "",
+      "en": "\"Oh! Found it!\"",
       "tags": []
     },
     {
@@ -1099,7 +1099,7 @@
       "speaker_en": "",
       "jp": "「まあ、こんなにちっちゃい……」",
       "jp_plain": "「まあ、こんなにちっちゃい……」",
-      "en": "",
+      "en": "\"My goodness, it's so tiny...\"",
       "tags": []
     },
     {
@@ -1111,7 +1111,7 @@
       "speaker_en": "",
       "jp": "黄色い花の茂みを覗き込みながら、私たちは声を潜めた。",
       "jp_plain": "黄色い花の茂みを覗き込みながら、私たちは声を潜めた。",
-      "en": "",
+      "en": "Peering into a cluster of yellow flowers, we kept our voices hushed.",
       "tags": []
     },
     {
@@ -1123,7 +1123,7 @@
       "speaker_en": "",
       "jp": "生まれてどれくらいだろう、目は開いていて、耳はまだ顔の下の方。白と茶のぶちの子猫だった。",
       "jp_plain": "生まれてどれくらいだろう、目は開いていて、耳はまだ顔の下の方。白と茶のぶちの子猫だった。",
-      "en": "",
+      "en": "How old could it be? Its eyes were open, though its ears still sat low on its head—a little white-and-brown patched kitten.",
       "tags": []
     },
     {
@@ -1135,7 +1135,7 @@
       "speaker_en": "",
       "jp": "「なんでこんなところにいるの。\\nお母さんはどこ？」",
       "jp_plain": "「なんでこんなところにいるの。お母さんはどこ？」",
-      "en": "",
+      "en": "\"Why are you all the way out here? Where is your mother?\"",
       "tags": []
     },
     {
@@ -1147,7 +1147,7 @@
       "speaker_en": "",
       "jp": "猫は子供の隠し場所を変えるために引っ越しをする。\\n母猫の姿を探したが、この辺りには見えない。",
       "jp_plain": "猫は子供の隠し場所を変えるために引っ越しをする。母猫の姿を探したが、この辺りには見えない。",
-      "en": "",
+      "en": "Mother cats often relocate their kittens to new hiding spots. I scanned the area for the mother, but saw no sign of her.",
       "tags": []
     },
     {
@@ -1159,7 +1159,7 @@
       "speaker_en": "",
       "jp": "「……見つけたのはいいですけど、困りましたね。\\nここには置いておけないし」",
       "jp_plain": "「……見つけたのはいいですけど、困りましたね。ここには置いておけないし」",
-      "en": "",
+      "en": "\"...It's great that we found it, though now we're in a bind. We can't just leave it here.\"",
       "tags": []
     },
     {
@@ -1171,7 +1171,7 @@
       "speaker_en": "",
       "jp": "本当に困っているのだろうか、子猫を抱き上げて、とろけそうな顔をしている。きっと私も同じ顔をしているけど。",
       "jp_plain": "本当に困っているのだろうか、子猫を抱き上げて、とろけそうな顔をしている。きっと私も同じ顔をしているけど。",
-      "en": "",
+      "en": "Was she truly in a bind? Cradling the kitten in her arms, her face was melting with affection—though mine probably looked no different.",
       "tags": []
     },
     {
@@ -1183,7 +1183,7 @@
       "speaker_en": "",
       "jp": "「……そうね。\\n私たちの部屋ではとても飼えないし」",
       "jp_plain": "「……そうね。私たちの部屋ではとても飼えないし」",
-      "en": "",
+      "en": "\"...Indeed. And we certainly can't keep it in our room.\"",
       "tags": []
     },
     {
@@ -1195,7 +1195,7 @@
       "speaker_en": "",
       "jp": "「うう……いい子にするから……\\nご飯ちゃんとあげるし面倒見るから……」",
       "jp_plain": "「うう……いい子にするから……ご飯ちゃんとあげるし面倒見るから……」",
-      "en": "",
+      "en": "\"Uuugh... I'll be good, I promise... I'll feed it properly and take care of it...\"",
       "tags": []
     },
     {
@@ -1207,7 +1207,7 @@
       "speaker_en": "",
       "jp": "私は少しばかり頭を使った。\\n楽しく懐かしいおもちゃを宝箱から取り出すように。",
       "jp_plain": "私は少しばかり頭を使った。楽しく懐かしいおもちゃを宝箱から取り出すように。",
-      "en": "",
+      "en": "I put my mind to work—like pulling a fond, forgotten toy back out of a treasure chest.",
       "tags": []
     },
     {
@@ -1219,7 +1219,7 @@
       "speaker_en": "",
       "jp": "「こういう時、学院の寮ではね、\\n誰か動物好きな人を巻き込むの。それも、複数」",
       "jp_plain": "「こういう時、学院の寮ではね、誰か動物好きな人を巻き込むの。それも、複数」",
-      "en": "",
+      "en": "\"Back at the academy dormitory, whenever this happened, we'd rope in other animal lovers—several of them.\"",
       "tags": []
     },
     {
@@ -1231,7 +1231,7 @@
       "speaker_en": "",
       "jp": "「何人も、ですか？」",
       "jp_plain": "「何人も、ですか？」",
-      "en": "",
+      "en": "\"Several people?\"",
       "tags": []
     },
     {
@@ -1243,7 +1243,7 @@
       "speaker_en": "",
       "jp": "「食べ物の心配もなくなるし、\\n誰も見ていない時間を減らせるわ。\\n急な見回りがあっても誰かが隠してくれる」",
       "jp_plain": "「食べ物の心配もなくなるし、誰も見ていない時間を減らせるわ。急な見回りがあっても誰かが隠してくれる」",
-      "en": "",
+      "en": "\"That way there's never any worry about food, and fewer hours when no one's watching it. If there's a surprise inspection, someone can hide it.\"",
       "tags": []
     },
     {
@@ -1255,7 +1255,7 @@
       "speaker_en": "",
       "jp": "「同級生だけではダメ。\\n使用人や他の建物の人も仲間になってもらうといい」",
       "jp_plain": "「同級生だけではダメ。使用人や他の建物の人も仲間になってもらうといい」",
-      "en": "",
+      "en": "\"Classmates alone won't do, either. It's best to make allies among the staff and people in other buildings too.\"",
       "tags": []
     },
     {
@@ -1267,7 +1267,7 @@
       "speaker_en": "",
       "jp": "「椿先輩、経験者っぽいですね？」",
       "jp_plain": "「椿先輩、経験者っぽいですね？」",
-      "en": "",
+      "en": "\"You sound like you speak from experience, Miss Tsubaki!\"",
       "tags": []
     },
     {
@@ -1279,7 +1279,7 @@
       "speaker_en": "",
       "jp": "私たちは花壇や植え込みの中に入って、中に何かいないかと覗き込みながら歩いていた。",
       "jp_plain": "私たちは花壇や植え込みの中に入って、中に何かいないかと覗き込みながら歩いていた。",
-      "en": "",
+      "en": "We were walking along the flowerbeds and hedges, peering inside to check whether anything else was hiding there.",
       "tags": []
     },
     {
@@ -1291,7 +1291,7 @@
       "speaker_en": "",
       "jp": "「くぉらあ！　花壇を踏むでない！」",
       "jp_plain": "「くぉらあ！　花壇を踏むでない！」",
-      "en": "",
+      "en": "\"Hey there! Keep off the flowerbeds!\"",
       "tags": []
     },
     {
@@ -1303,7 +1303,7 @@
       "speaker_en": "",
       "jp": "突然飛んできた胴間声にびくっとした。",
       "jp_plain": "突然飛んできた胴間声にびくっとした。",
-      "en": "",
+      "en": "A booming voice suddenly rang out, making me jump.",
       "tags": []
     },
     {
@@ -1315,7 +1315,7 @@
       "speaker_en": "",
       "jp": "「ご、ごめんなさいブラウンさんっ！」",
       "jp_plain": "「ご、ごめんなさいブラウンさんっ！」",
-      "en": "",
+      "en": "\"I-I'm sorry, Mr. Brown!\"",
       "tags": []
     },
     {
@@ -1327,7 +1327,7 @@
       "speaker_en": "",
       "jp": "柄の長い鋏を振り上げのしのしと歩いてくる老人に、カレンは反射的に謝っている。",
       "jp_plain": "柄の長い鋏を振り上げのしのしと歩いてくる老人に、カレンは反射的に謝っている。",
-      "en": "",
+      "en": "Karen apologized by reflex to an elderly man striding heavily toward us, brandishing a pair of long-handled shears.",
       "tags": []
     },
     {
@@ -1339,7 +1339,7 @@
       "speaker_en": "",
       "jp": "「その花壇にどれだけ手間がかかったと思っておるか！」",
       "jp_plain": "「その花壇にどれだけ手間がかかったと思っておるか！」",
-      "en": "",
+      "en": "\"Do you have any idea how much labor went into that bed?!\"",
       "tags": []
     },
     {
@@ -1351,7 +1351,7 @@
       "speaker_en": "",
       "jp": "このご老人の言ったことは正しい。\\n私も真面目に頭を下げた。",
       "jp_plain": "このご老人の言ったことは正しい。私も真面目に頭を下げた。",
-      "en": "",
+      "en": "The old man was completely right. I bowed my head in earnest apology as well.",
       "tags": []
     },
     {
@@ -1363,7 +1363,7 @@
       "speaker_en": "",
       "jp": "「ごめんなさい、子猫がまぎれていたのです。\\n踏んでしまったところは責任もって直します」",
       "jp_plain": "「ごめんなさい、子猫がまぎれていたのです。踏んでしまったところは責任もって直します」",
-      "en": "",
+      "en": "\"I am terribly sorry. A kitten had wandered inside. I will take full responsibility for repairing any plants we stepped on.\"",
       "tags": []
     },
     {
@@ -1375,7 +1375,7 @@
       "speaker_en": "",
       "jp": "老人は私たちを胡乱気に眺めながら鋏を降ろした。\\nその目は辺りをぐるりと見回す。",
       "jp_plain": "老人は私たちを胡乱気に眺めながら鋏を降ろした。その目は辺りをぐるりと見回す。",
-      "en": "",
+      "en": "Eyeing us suspiciously, the old man lowered his shears, his gaze sweeping over the area.",
       "tags": []
     },
     {
@@ -1387,7 +1387,7 @@
       "speaker_en": "",
       "jp": "「……ふん。\\n猫の糞で荒らされるよりはましじゃろうな。\\nでは今すぐに、踏んだ草花を直すように」",
       "jp_plain": "「……ふん。猫の糞で荒らされるよりはましじゃろうな。では今すぐに、踏んだ草花を直すように」",
-      "en": "",
+      "en": "\"...Hmph. Suppose it's better than having cats tear it up with their droppings. See that you fix the trampled greenery right away, then.\"",
       "tags": []
     },
     {
@@ -1399,7 +1399,7 @@
       "speaker_en": "",
       "jp": "私は素直に従い、私とカレンの足跡が台無しにした花を摘み取り、傾いてしまった草花を丁寧に植えなおした。",
       "jp_plain": "私は素直に従い、私とカレンの足跡が台無しにした花を摘み取り、傾いてしまった草花を丁寧に植えなおした。",
-      "en": "",
+      "en": "I obeyed at once, plucking the flowers ruined by Karen's and my footprints and carefully resetting the bent stems.",
       "tags": []
     },
     {
@@ -1411,7 +1411,7 @@
       "speaker_en": "",
       "jp": "「元に戻るのならいいのですが」",
       "jp_plain": "「元に戻るのならいいのですが」",
-      "en": "",
+      "en": "\"I do hope it recovers properly.\"",
       "tags": []
     },
     {
@@ -1423,7 +1423,7 @@
       "speaker_en": "",
       "jp": "「この程度ならまた伸びる。\\n数日様子を見て、無理そうならば取り換えるでな」",
       "jp_plain": "「この程度ならまた伸びる。数日様子を見て、無理そうならば取り換えるでな」",
-      "en": "",
+      "en": "\"Damage that slight'll grow right back. I'll watch it a few days and swap 'em out if they don't take.\"",
       "tags": []
     },
     {
@@ -1435,7 +1435,7 @@
       "speaker_en": "",
       "jp": "「この辺りを刈ったのもお前らか」",
       "jp_plain": "「この辺りを刈ったのもお前らか」",
-      "en": "",
+      "en": "\"You two the ones who trimmed this stretch too?\"",
       "tags": []
     },
     {
@@ -1447,7 +1447,7 @@
       "speaker_en": "",
       "jp": "「ダメ、だったでしょうか……」",
       "jp_plain": "「ダメ、だったでしょうか……」",
-      "en": "",
+      "en": "\"W-Was it no good...?\"",
       "tags": []
     },
     {
@@ -1459,7 +1459,7 @@
       "speaker_en": "",
       "jp": "気難しそうな目が、私たちの仕事ぶりを確かめる。\\nおそるおそる、カレンが尋ねる。私も心臓がドキドキする。",
       "jp_plain": "気難しそうな目が、私たちの仕事ぶりを確かめる。おそるおそる、カレンが尋ねる。私も心臓がドキドキする。",
-      "en": "",
+      "en": "His stern eyes inspected our handiwork. Karen asked timidly, and my own heart thumped nervously.",
       "tags": []
     },
     {
@@ -1471,7 +1471,7 @@
       "speaker_en": "",
       "jp": "「まあ悪くない。\\nおっかなびっくりやっておるのがようわかる」",
       "jp_plain": "「まあ悪くない。おっかなびっくりやっておるのがようわかる」",
-      "en": "",
+      "en": "\"Hmph, not half bad. Plain to see you were tiptoeing around it, though.\"",
       "tags": []
     },
     {
@@ -1483,7 +1483,7 @@
       "speaker_en": "",
       "jp": "よかった。私たちは顔を見合わせた。\\n怖そうに見えたけれど、話がわかる人かも知れない。",
       "jp_plain": "よかった。私たちは顔を見合わせた。怖そうに見えたけれど、話がわかる人かも知れない。",
-      "en": "",
+      "en": "Thank goodness. We exchanged a glance. He looked intimidating, yet perhaps he was reasonable once you talked to him.",
       "tags": []
     },
     {
@@ -1495,7 +1495,7 @@
       "speaker_en": "",
       "jp": "「旦那様の道楽にも困ったもんだ。\\nしぼんだ花を摘むだけでは終わらんのに。見ろ」",
       "jp_plain": "「旦那様の道楽にも困ったもんだ。しぼんだ花を摘むだけでは終わらんのに。見ろ」",
-      "en": "",
+      "en": "\"The master's little hobby is a real headache. There's more to gardening than pinching off dead blooms. Look here.\"",
       "tags": []
     },
     {
@@ -1507,7 +1507,7 @@
       "speaker_en": "",
       "jp": "老人が手を私に見せた。\\n爪は黒く、手の皮は岩のようにごつごつで、指先は何故か緑色に染まっていた。",
       "jp_plain": "老人が手を私に見せた。爪は黒く、手の皮は岩のようにごつごつで、指先は何故か緑色に染まっていた。",
-      "en": "",
+      "en": "The old man held his hands out for me to see. His nails were rimmed with black, his skin gnarled as stone, and for some reason his fingertips were stained green.",
       "tags": []
     },
     {
@@ -1519,7 +1519,7 @@
       "speaker_en": "",
       "jp": "「このような手になる覚悟のない娘を庭に出すな、\\nと旦那様に言うたんだがの」",
       "jp_plain": "「このような手になる覚悟のない娘を庭に出すな、と旦那様に言うたんだがの」",
-      "en": "",
+      "en": "\"Told the master not to send girls out into the garden unless they're prepared to end up with hands like these.\"",
       "tags": []
     },
     {
@@ -1531,7 +1531,7 @@
       "speaker_en": "",
       "jp": "この色は何ですか、と問う前に、老人が口を開く。",
       "jp_plain": "この色は何ですか、と問う前に、老人が口を開く。",
-      "en": "",
+      "en": "Before I could ask what the green stain was, the old man spoke.",
       "tags": []
     },
     {
@@ -1543,7 +1543,7 @@
       "speaker_en": "",
       "jp": "「植物についたアブラムシや芋虫を素手で潰すとこうなる。\\nそれくらいできんようではよい庭師にはなれん」",
       "jp_plain": "「植物についたアブラムシや芋虫を素手で潰すとこうなる。それくらいできんようではよい庭師にはなれん」",
-      "en": "",
+      "en": "\"You get that from crushing aphids and caterpillars on the plants bare-handed. Can't call yourself a proper gardener if you can't manage that much.\"",
       "tags": []
     },
     {
@@ -1555,7 +1555,7 @@
       "speaker_en": "",
       "jp": "芋虫を……素手でつぶす？\\n自分でそれをするのを考えた途端に、気が遠くなる。",
       "jp_plain": "芋虫を……素手でつぶす？自分でそれをするのを考えた途端に、気が遠くなる。",
-      "en": "",
+      "en": "Crush caterpillars... with my bare hands? The mere thought of doing it myself made me feel faint.",
       "tags": []
     },
     {
@@ -1567,7 +1567,7 @@
       "speaker_en": "",
       "jp": "「しなければ、いけませんか……？」",
       "jp_plain": "「しなければ、いけませんか……？」",
-      "en": "",
+      "en": "\"D-Do we have to do that...?\"",
       "tags": []
     },
     {
@@ -1579,7 +1579,7 @@
       "speaker_en": "",
       "jp": "「椿せんぱぁい……どうしましょう、私芋虫触れない」",
       "jp_plain": "「椿せんぱぁい……どうしましょう、私芋虫触れない」",
-      "en": "",
+      "en": "\"Miss Tsubakiii... what do we do, I can't touch caterpillars!\"",
       "tags": []
     },
     {
@@ -1591,7 +1591,7 @@
       "speaker_en": "",
       "jp": "「なに、お前たちには綺麗な仕事を割り振っておる。\\n生垣を剪定した後の手直しも承知の上じゃ」",
       "jp_plain": "「なに、お前たちには綺麗な仕事を割り振っておる。生垣を剪定した後の手直しも承知の上じゃ」",
-      "en": "",
+      "en": "\"Bah, we only assign you girls the neat, pretty work. And I know full well I'll be touching up the hedges after you trim 'em.\"",
       "tags": []
     },
     {
@@ -1603,7 +1603,7 @@
       "speaker_en": "",
       "jp": "庭仕事の奥深さと厳しさに、身が引き締まる。",
       "jp_plain": "庭仕事の奥深さと厳しさに、身が引き締まる。",
-      "en": "",
+      "en": "The depth and rigor of gardening made me straighten my posture.",
       "tags": []
     },
     {
@@ -1615,7 +1615,7 @@
       "speaker_en": "",
       "jp": "「……もっと丁寧にできるよう努力します。\\nブラウンさん……でしたか」",
       "jp_plain": "「……もっと丁寧にできるよう努力します。ブラウンさん……でしたか」",
-      "en": "",
+      "en": "\"...I will strive to work with even greater care. It was Mr. Brown, wasn't it?\"",
       "tags": []
     },
     {
@@ -1627,7 +1627,7 @@
       "speaker_en": "",
       "jp": "「そうです、ブラウンさんです。\\nこの間、お昼の時にお話させてもらったんです。\\nお庭で一番偉い人、ですよね？」",
       "jp_plain": "「そうです、ブラウンさんです。この間、お昼の時にお話させてもらったんです。お庭で一番偉い人、ですよね？」",
-      "en": "",
+      "en": "\"Yes, that's Mr. Brown! I got to chat with him at lunch the other day. You're the head of the whole garden, right?\"",
       "tags": []
     },
     {
@@ -1639,7 +1639,7 @@
       "speaker_en": "",
       "jp": "「偉いかどうかは知らんが、\\nこの庭を設計したのはわしじゃ」",
       "jp_plain": "「偉いかどうかは知らんが、この庭を設計したのはわしじゃ」",
-      "en": "",
+      "en": "\"Don't know about 'head,' but I'm the one who designed these grounds.\"",
       "tags": []
     },
     {
@@ -1651,7 +1651,7 @@
       "speaker_en": "",
       "jp": "庭の設計には、植物についての知識、美術的な感覚がともに必要になる。",
       "jp_plain": "庭の設計には、植物についての知識、美術的な感覚がともに必要になる。",
-      "en": "",
+      "en": "Designing a garden required both deep botanical knowledge and an artist's eye.",
       "tags": []
     },
     {
@@ -1663,7 +1663,7 @@
       "speaker_en": "",
       "jp": "そんな才能のある人に会えるなんて……。\\n尊敬の眼差しで見てしまう。\\nこの庭は本当に素晴らしいから。",
       "jp_plain": "そんな才能のある人に会えるなんて……。尊敬の眼差しで見てしまう。この庭は本当に素晴らしいから。",
-      "en": "",
+      "en": "To meet someone with such talent... I couldn't help looking at him with genuine respect. These grounds truly were extraordinary.",
       "tags": []
     },
     {
@@ -1675,7 +1675,7 @@
       "speaker_en": "",
       "jp": "「花壇に入ったこと、お詫びいたします。\\nこれからもこちらでお仕事をさせてください。\\n少しでもお役に立てたら嬉しいので」",
       "jp_plain": "「花壇に入ったこと、お詫びいたします。これからもこちらでお仕事をさせてください。少しでもお役に立てたら嬉しいので」",
-      "en": "",
+      "en": "\"Please forgive us for stepping into the flowerbed. And please allow us to keep working out here—I would be glad to be of even the smallest help.\"",
       "tags": []
     },
     {
@@ -1687,7 +1687,7 @@
       "speaker_en": "",
       "jp": "私の心はいつもより軽く自由だった。\\n庭師と仕事の話をしているに過ぎないのだけれど、\\n何故か心が解き放たれている気がする。",
       "jp_plain": "私の心はいつもより軽く自由だった。庭師と仕事の話をしているに過ぎないのだけれど、何故か心が解き放たれている気がする。",
-      "en": "",
+      "en": "My heart felt lighter and freer than usual. I was merely talking shop with a gardener, yet somehow it felt as though my spirit had been unshackled.",
       "tags": []
     },
     {
@@ -1699,7 +1699,7 @@
       "speaker_en": "",
       "jp": "「今は足手まといかも知れませんが、努力いたします」",
       "jp_plain": "「今は足手まといかも知れませんが、努力いたします」",
-      "en": "",
+      "en": "\"We may only be in your way for now, but I promise to work hard.\"",
       "tags": []
     },
     {
@@ -1711,7 +1711,7 @@
       "speaker_en": "",
       "jp": "太陽の下で。花と緑の香りの風が吹いていて。\\n私を庭仕事の素人として扱ってくれる人がいて。\\n猫がいて、カレンがいる。",
       "jp_plain": "太陽の下で。花と緑の香りの風が吹いていて。私を庭仕事の素人として扱ってくれる人がいて。猫がいて、カレンがいる。",
-      "en": "",
+      "en": "Beneath the open sun, with a breeze carrying the scent of blossoms and leaves. Someone who treated me simply as a novice gardener. A kitten, and Karen.",
       "tags": []
     },
     {
@@ -1723,7 +1723,7 @@
       "speaker_en": "",
       "jp": "ポイマンがいない。",
       "jp_plain": "ポイマンがいない。",
-      "en": "",
+      "en": "And no Poiman.",
       "tags": []
     },
     {
@@ -1735,7 +1735,7 @@
       "speaker_en": "",
       "jp": "「いいんじゃ。メイドはみんな無茶な仕事しとる。\\nこちらも皆承知の上じゃ」",
       "jp_plain": "「いいんじゃ。メイドはみんな無茶な仕事しとる。こちらも皆承知の上じゃ」",
-      "en": "",
+      "en": "\"Forget it. Every maid here gets handed unreasonable chores. We all know how it is.\"",
       "tags": []
     },
     {
@@ -1747,7 +1747,7 @@
       "speaker_en": "",
       "jp": "元貴族でもなく、『教育』もなく、相変わらずメイドだけれど真面目な仕事の話で……\\n目の前にすごい人と好きな仲間がいて……",
       "jp_plain": "元貴族でもなく、『教育』もなく、相変わらずメイドだけれど真面目な仕事の話で……目の前にすごい人と好きな仲間がいて……",
-      "en": "",
+      "en": "Not a fallen noblewoman, no \"education\"—still a maid, yes, yet having an honest conversation about work, standing before a master craftsman alongside a friend I liked...",
       "tags": []
     },
     {
@@ -1759,7 +1759,7 @@
       "speaker_en": "",
       "jp": "「ところで、その子猫。\\nお前たちが飼っとったのが逃げたのか？」",
       "jp_plain": "「ところで、その子猫。お前たちが飼っとったのが逃げたのか？」",
-      "en": "",
+      "en": "\"By the way, that kitten. One you girls were keeping that got loose?\"",
       "tags": []
     },
     {
@@ -1771,7 +1771,7 @@
       "speaker_en": "",
       "jp": "「違いますよぉ、お部屋で猫を飼うなんてできません。\\nこの子、花壇の中でひとりぼっちで鳴いてたんです」",
       "jp_plain": "「違いますよぉ、お部屋で猫を飼うなんてできません。この子、花壇の中でひとりぼっちで鳴いてたんです」",
-      "en": "",
+      "en": "\"No, no! We'd never be allowed to keep a cat in our room! This little one was crying all alone inside the flowerbed.\"",
       "tags": []
     },
     {
@@ -1783,7 +1783,7 @@
       "speaker_en": "",
       "jp": "どこかからまた、か細い鳴き声が聞こえた。",
       "jp_plain": "どこかからまた、か細い鳴き声が聞こえた。",
-      "en": "",
+      "en": "Just then, another thin mewl drifted over from somewhere nearby.",
       "tags": []
     },
     {
@@ -1795,7 +1795,7 @@
       "speaker_en": "",
       "jp": "「こりゃ他にもおるな。\\nおーい、全員聞け、手を休めて子猫を探せ」",
       "jp_plain": "「こりゃ他にもおるな。おーい、全員聞け、手を休めて子猫を探せ」",
-      "en": "",
+      "en": "\"Sounds like there's more of 'em. Hey, listen up, everybody! Put down your tools and look for kittens!\"",
       "tags": []
     },
     {
@@ -1807,7 +1807,7 @@
       "speaker_en": "",
       "jp": "ブラウンさんの声はとても遠くまで響いていった。\\n男たちやメイドたちがあちこちで屈み込み、生垣の中を覗き込む。",
       "jp_plain": "ブラウンさんの声はとても遠くまで響いていった。男たちやメイドたちがあちこちで屈み込み、生垣の中を覗き込む。",
-      "en": "",
+      "en": "Mr. Brown's voice carried remarkably far. Men and maids alike crouched here and there, peering into the hedges.",
       "tags": []
     },
     {
@@ -1819,7 +1819,7 @@
       "speaker_en": "",
       "jp": "ほどなく、もう一匹の猫が見つかり、カレンの腕に押し込まれた。",
       "jp_plain": "ほどなく、もう一匹の猫が見つかり、カレンの腕に押し込まれた。",
-      "en": "",
+      "en": "Before long, a second kitten was found and bundled straight into Karen's arms.",
       "tags": []
     },
     {
@@ -1831,7 +1831,7 @@
       "speaker_en": "",
       "jp": "「どうしましょう、見つけたのはいいのですが、\\n私たちでは飼えないのです」",
       "jp_plain": "「どうしましょう、見つけたのはいいのですが、私たちでは飼えないのです」",
-      "en": "",
+      "en": "\"What shall we do? I'm glad we found them, yet we cannot keep them ourselves.\"",
       "tags": []
     },
     {
@@ -1843,7 +1843,7 @@
       "speaker_en": "",
       "jp": "「はああ～かわいい、天国……\\nいてて、登らないで、お願い登らないで」",
       "jp_plain": "「はああ～かわいい、天国……いてて、登らないで、お願い登らないで」",
-      "en": "",
+      "en": "\"Haaah, so cute, this is heaven... Ow, ow, don't climb me, please don't climb!\"",
       "tags": []
     },
     {
@@ -1855,7 +1855,7 @@
       "speaker_en": "",
       "jp": "子猫によじ登られながら、カレンはうっとりしている。",
       "jp_plain": "子猫によじ登られながら、カレンはうっとりしている。",
-      "en": "",
+      "en": "Even as the kittens clambered up her, Karen beamed in pure bliss.",
       "tags": []
     },
     {
@@ -1867,7 +1867,7 @@
       "speaker_en": "",
       "jp": "……ここには天国がある気がする。\\n私が働き始める前に夢見ていたような世界。",
       "jp_plain": "……ここには天国がある気がする。私が働き始める前に夢見ていたような世界。",
-      "en": "",
+      "en": "...It almost felt as though heaven existed right here—the kind of world I had dreamed of before I began working.",
       "tags": []
     },
     {
@@ -1879,7 +1879,7 @@
       "speaker_en": "",
       "jp": "「次の休暇の時に、貰い手の張り紙をしてみる？」",
       "jp_plain": "「次の休暇の時に、貰い手の張り紙をしてみる？」",
-      "en": "",
+      "en": "\"Should we put up a notice looking for homes on our next day off?\"",
       "tags": []
     },
     {
@@ -1891,7 +1891,7 @@
       "speaker_en": "",
       "jp": "「一匹はうちで貰う。若いのに育てさせよう。\\nモグラ探しができるかも知れんしな」",
       "jp_plain": "「一匹はうちで貰う。若いのに育てさせよう。モグラ探しができるかも知れんしな」",
-      "en": "",
+      "en": "\"I'll take one of 'em. Have one of the young lads raise it—might turn out handy for hunting moles.\"",
       "tags": []
     },
     {
@@ -1903,7 +1903,7 @@
       "speaker_en": "",
       "jp": "「いいんですか！　……よかったぁ……」",
       "jp_plain": "「いいんですか！　……よかったぁ……」",
-      "en": "",
+      "en": "\"Really?! ...Oh, thank goodness!\"",
       "tags": []
     },
     {
@@ -1915,7 +1915,7 @@
       "speaker_en": "",
       "jp": "「倉庫番にも声をかけてみればよかろう。\\nネズミには手を焼いているはずじゃ」",
       "jp_plain": "「倉庫番にも声をかけてみればよかろう。ネズミには手を焼いているはずじゃ」",
-      "en": "",
+      "en": "\"Ask the storehouse keeper too. He's always griping about the mice.\"",
       "tags": []
     },
     {
@@ -1927,7 +1927,7 @@
       "speaker_en": "",
       "jp": "二匹とも貰い手がみつかった。\\nほっと安堵と同時に、微かな喪失感が胸をよぎった。",
       "jp_plain": "二匹とも貰い手がみつかった。ほっと安堵と同時に、微かな喪失感が胸をよぎった。",
-      "en": "",
+      "en": "Homes had been found for both kittens. Alongside a wave of relief, a faint pang of loss brushed my chest.",
       "tags": []
     },
     {
@@ -1939,7 +1939,7 @@
       "speaker_en": "",
       "jp": "猫、毎日一緒に暮らせたら心の慰めになりそうなのに。",
       "jp_plain": "猫、毎日一緒に暮らせたら心の慰めになりそうなのに。",
-      "en": "",
+      "en": "Living with a cat every day would have been such a comfort.",
       "tags": []
     },
     {
@@ -1951,7 +1951,7 @@
       "speaker_en": "",
       "jp": "「このお屋敷の中だったら、\\n猫ちゃんにいつでも会えますよね、椿先輩」",
       "jp_plain": "「このお屋敷の中だったら、猫ちゃんにいつでも会えますよね、椿先輩」",
-      "en": "",
+      "en": "\"Since they'll be right here on the estate, we can visit the kittens anytime, right, Miss Tsubaki?\"",
       "tags": []
     },
     {
@@ -1963,7 +1963,7 @@
       "speaker_en": "",
       "jp": "カレンが私の名を呼んだ途端、\\n老人のぼさぼさした眉が深く寄った。",
       "jp_plain": "カレンが私の名を呼んだ途端、老人のぼさぼさした眉が深く寄った。",
-      "en": "",
+      "en": "The instant Karen spoke my name, the old man's bushy brows furrowed deeply.",
       "tags": []
     },
     {
@@ -1975,7 +1975,7 @@
       "speaker_en": "",
       "jp": "「ツバキ……？　さっきもそう言っておったな。\\nつかぬことを聞くが、どういう意味の名だ？\\n姓はなんと？」",
       "jp_plain": "「ツバキ……？　さっきもそう言っておったな。つかぬことを聞くが、どういう意味の名だ？姓はなんと？」",
-      "en": "",
+      "en": "\"Tsubaki...? That's what you called her earlier, too. If I may ask, what sort of name is that? And what's your surname?\"",
       "tags": []
     },
     {
@@ -1987,7 +1987,7 @@
       "speaker_en": "",
       "jp": "私に問いが投げられて、\\nそういえばまだ名を名乗っていないことに気付いた。",
       "jp_plain": "私に問いが投げられて、そういえばまだ名を名乗っていないことに気付いた。",
-      "en": "",
+      "en": "Posed the question, I realized I hadn't actually introduced myself yet.",
       "tags": []
     },
     {
@@ -1999,7 +1999,7 @@
       "speaker_en": "",
       "jp": "「瑠璃川椿です。名は、カメリアの意味です」",
       "jp_plain": "「瑠璃川椿です。名は、カメリアの意味です」",
-      "en": "",
+      "en": "\"I am Tsubaki Rurikawa. My given name means camellia.\"",
       "tags": []
     },
     {
@@ -2011,7 +2011,7 @@
       "speaker_en": "",
       "jp": "庭師さんだし、名から別の話もできるかと思った。\\nそれで告げたのだが、老人の様子は露骨に変わった。\\n目を細め、私の顔に近づけた。",
       "jp_plain": "庭師さんだし、名から別の話もできるかと思った。それで告げたのだが、老人の様子は露骨に変わった。目を細め、私の顔に近づけた。",
-      "en": "",
+      "en": "Since he was a gardener, I thought my name might even spark a pleasant conversation. Yet the moment I spoke it, the old man's demeanor shifted unmistakably. Narrowing his eyes, he leaned closer to my face.",
       "tags": []
     },
     {
@@ -2023,7 +2023,7 @@
       "speaker_en": "",
       "jp": "「瑠璃川……[　　　魔]サ[　　　　]イ[　　　女]レン……」",
       "jp_plain": "「瑠璃川……魔イ女ン……」",
-      "en": "",
+      "en": "\"Rurikawa... the Siren... the witch...\"",
       "tags": []
     },
     {
@@ -2035,7 +2035,7 @@
       "speaker_en": "",
       "jp": "「よろしくお見知りおきください。\\nこれからもご指導のほどを」",
       "jp_plain": "「よろしくお見知りおきください。これからもご指導のほどを」",
-      "en": "",
+      "en": "\"Pleased to make your acquaintance. I look forward to your continued guidance.\"",
       "tags": []
     },
     {
@@ -2047,7 +2047,7 @@
       "speaker_en": "",
       "jp": "「結構じゃ！　それは、もういい！」",
       "jp_plain": "「結構じゃ！　それは、もういい！」",
-      "en": "",
+      "en": "\"No, no! That's quite enough—never mind that!\"",
       "tags": []
     },
     {
@@ -2059,7 +2059,7 @@
       "speaker_en": "",
       "jp": "老人が後ずさる。",
       "jp_plain": "老人が後ずさる。",
-      "en": "",
+      "en": "The old man stumbled back a step.",
       "tags": []
     },
     {
@@ -2071,7 +2071,7 @@
       "speaker_en": "",
       "jp": "「えっ……？」",
       "jp_plain": "「えっ……？」",
-      "en": "",
+      "en": "\"Eh...?\"",
       "tags": []
     },
     {
@@ -2083,7 +2083,7 @@
       "speaker_en": "",
       "jp": "背中に、冷や水が浴びせられた気がした。",
       "jp_plain": "背中に、冷や水が浴びせられた気がした。",
-      "en": "",
+      "en": "It felt as though ice water had been poured down my spine.",
       "tags": []
     },
     {
@@ -2095,7 +2095,7 @@
       "speaker_en": "",
       "jp": "庭木の間で猫を探してくれていた庭師たちの視線が、\\n一斉に私に向けられた。",
       "jp_plain": "庭木の間で猫を探してくれていた庭師たちの視線が、一斉に私に向けられた。",
-      "en": "",
+      "en": "All at once, the gardeners who had been searching for kittens among the shrubs turned their eyes toward me.",
       "tags": []
     },
     {
@@ -2107,7 +2107,7 @@
       "speaker_en": "",
       "jp": "そこにあるのは、畏怖か、好奇心か。",
       "jp_plain": "そこにあるのは、畏怖か、好奇心か。",
-      "en": "",
+      "en": "What filled those gazes—awe, or mere curiosity?",
       "tags": []
     },
     {
@@ -2119,7 +2119,7 @@
       "speaker_en": "",
       "jp": "「瑠璃川の娘に手を荒らさせるとは、\\n畏れ多いことじゃ……\\nわしらとともに仕事など、とんでもない！」",
       "jp_plain": "「瑠璃川の娘に手を荒らさせるとは、畏れ多いことじゃ……わしらとともに仕事など、とんでもない！」",
-      "en": "",
+      "en": "\"Making a daughter of House Rurikawa roughen her hands in the dirt—it's unthinkable... Working alongside the likes of us is completely out of the question!\"",
       "tags": []
     },
     {
@@ -2131,7 +2131,7 @@
       "speaker_en": "",
       "jp": "待って……",
       "jp_plain": "待って……",
-      "en": "",
+      "en": "Wait...",
       "tags": []
     },
     {
@@ -2143,7 +2143,7 @@
       "speaker_en": "",
       "jp": "「そのような名を持つお人は、\\n邸の奥深くでピアノを弾いていなさるべきですじゃ」",
       "jp_plain": "「そのような名を持つお人は、邸の奥深くでピアノを弾いていなさるべきですじゃ」",
-      "en": "",
+      "en": "\"Someone bearing that name belongs deep inside a grand manor, playing the piano!\"",
       "tags": []
     },
     {
@@ -2155,7 +2155,7 @@
       "speaker_en": "",
       "jp": "そんなことを、もうできもしないことを、\\n大声で言わないで……",
       "jp_plain": "そんなことを、もうできもしないことを、大声で言わないで……",
-      "en": "",
+      "en": "Don't shout about things like that—things I can never do again...",
       "tags": []
     },
     {
@@ -2167,7 +2167,7 @@
       "speaker_en": "",
       "jp": "「ブラウンさん……待ってください……\\n椿先輩、どうしたっていうんですか？」",
       "jp_plain": "「ブラウンさん……待ってください……椿先輩、どうしたっていうんですか？」",
-      "en": "",
+      "en": "\"Mr. Brown... please wait... Miss Tsubaki, what's going on?\"",
       "tags": []
     },
     {
@@ -2179,7 +2179,7 @@
       "speaker_en": "",
       "jp": "カレンも猫を両手に抱えながら、戸惑ったように呟く。",
       "jp_plain": "カレンも猫を両手に抱えながら、戸惑ったように呟く。",
-      "en": "",
+      "en": "Cradling both kittens in her arms, Karen murmured in bewilderment.",
       "tags": []
     },
     {
@@ -2191,7 +2191,7 @@
       "speaker_en": "",
       "jp": "「（私……どうして明かしてしまったの……）」",
       "jp_plain": "「（私……どうして明かしてしまったの……）」",
-      "en": "",
+      "en": "(Why... why did I let it slip...?)",
       "tags": []
     },
     {
@@ -2203,7 +2203,7 @@
       "speaker_en": "",
       "jp": "一瞬の判断のゆるみが、今の後悔を生んでいる。\\nポイマンが言っていたとおりに。\\nカレンのように考える人ばかりではないのに。",
       "jp_plain": "一瞬の判断のゆるみが、今の後悔を生んでいる。ポイマンが言っていたとおりに。カレンのように考える人ばかりではないのに。",
-      "en": "",
+      "en": "A single moment of lowered guard had brought this regret crashing down—just as Poiman had warned. Not everyone thought the way Karen did.",
       "tags": []
     },
     {
@@ -2215,7 +2215,7 @@
       "speaker_en": "",
       "jp": "やはり、自分の出自を明かさない方がいい。\\n貴族だったことは伏せて生きなくては。\\n知られても素知らぬ顔でいた方がいい。",
       "jp_plain": "やはり、自分の出自を明かさない方がいい。貴族だったことは伏せて生きなくては。知られても素知らぬ顔でいた方がいい。",
-      "en": "",
+      "en": "I really shouldn't reveal my origins after all. I had to keep my noble birth hidden—and even if someone found out, feign ignorance.",
       "tags": []
     },
     {
@@ -2227,7 +2227,7 @@
       "speaker_en": "",
       "jp": "草木を揺らす風に乗って、\\n低く抑えた『瑠璃川』『本当にいたんだな』『聞いちゃいたが』という囁きが渡ってくる。",
       "jp_plain": "草木を揺らす風に乗って、低く抑えた『瑠璃川』『本当にいたんだな』『聞いちゃいたが』という囁きが渡ってくる。",
-      "en": "",
+      "en": "Carried on the breeze rustling through the leaves came hushed whispers: \"Rurikawa,\" \"So she really is here,\" \"I'd heard the rumors, but...\"",
       "tags": []
     },
     {
@@ -2239,7 +2239,7 @@
       "speaker_en": "",
       "jp": "「（%p-1;%fＭＳ ゴシック;――%p;%fuser;こんなにみんなに知られて……）」",
       "jp_plain": "「（――こんなにみんなに知られて……）」",
-      "en": "",
+      "en": "(—How do this many people already know...?)",
       "tags": [
         "%p-1;",
         "%fＭＳ ゴシック;",
@@ -2256,7 +2256,7 @@
       "speaker_en": "",
       "jp": "何か、おかしい……\\n今、何かがおかしいのはわかるのに、\\nそれが何か考えられないほど、心が追い詰められていた。",
       "jp_plain": "何か、おかしい……今、何かがおかしいのはわかるのに、それが何か考えられないほど、心が追い詰められていた。",
-      "en": "",
+      "en": "Something was wrong... Even though I sensed something was off, my mind was too cornered to figure out what.",
       "tags": []
     },
     {
@@ -2268,7 +2268,7 @@
       "speaker_en": "",
       "jp": "「みんなと一緒にお仕事したいんですよ。\\nそうですよね椿先輩」",
       "jp_plain": "「みんなと一緒にお仕事したいんですよ。そうですよね椿先輩」",
-      "en": "",
+      "en": "\"She wants to work alongside everyone! Isn't that right, Miss Tsubaki?\"",
       "tags": []
     },
     {
@@ -2280,7 +2280,7 @@
       "speaker_en": "",
       "jp": "ただならぬ空気にカレンは私とブラウンの間をとりなすそうと必死に語り掛ける。",
       "jp_plain": "ただならぬ空気にカレンは私とブラウンの間をとりなすそうと必死に語り掛ける。",
-      "en": "",
+      "en": "Sensing the ominous atmosphere, Karen spoke desperately, trying to smooth things over between Mr. Brown and me.",
       "tags": []
     },
     {
@@ -2292,7 +2292,7 @@
       "speaker_en": "",
       "jp": "私は……カレンに応えたい。\\nにっこりと微笑んで、心を隠した。",
       "jp_plain": "私は……カレンに応えたい。にっこりと微笑んで、心を隠した。",
-      "en": "",
+      "en": "I wanted to... answer Karen's kindness. Putting on a bright smile, I hid my true feelings.",
       "tags": []
     },
     {
@@ -2304,7 +2304,7 @@
       "speaker_en": "",
       "jp": "「そうです、私のことは普通に扱ってください。\\nただのメイドですから」",
       "jp_plain": "「そうです、私のことは普通に扱ってください。ただのメイドですから」",
-      "en": "",
+      "en": "\"Yes, please treat me just like anyone else. I am only an ordinary maid.\"",
       "tags": []
     },
     {
@@ -2316,7 +2316,7 @@
       "speaker_en": "",
       "jp": "日頃の矜持と真逆な言葉を口にしながら、\\n一瞬見えた美しい世界が目の前で閉じるのを感じた……",
       "jp_plain": "日頃の矜持と真逆な言葉を口にしながら、一瞬見えた美しい世界が目の前で閉じるのを感じた……",
-      "en": "",
+      "en": "Speaking words directly opposite to my daily pride, I felt that brief glimpse of a beautiful world swing shut right before my eyes...",
       "tags": []
     },
     {
@@ -2328,7 +2328,7 @@
       "speaker_en": "",
       "jp": "何故だろう。苦しい。\\n貴族だから、瑠璃川だからと遠巻きにされたのは初めてではないのに。",
       "jp_plain": "何故だろう。苦しい。貴族だから、瑠璃川だからと遠巻きにされたのは初めてではないのに。",
-      "en": "",
+      "en": "Why did it hurt so much? It was hardly the first time people had kept me at arm's length for being a noble—for being a Rurikawa.",
       "tags": []
     },
     {
@@ -2340,7 +2340,7 @@
       "speaker_en": "",
       "jp": "「申し訳ない。赦してくだされ。わしは……わしらは、\\nあなたをどう扱っていいやら、皆目見当もつかんのです」",
       "jp_plain": "「申し訳ない。赦してくだされ。わしは……わしらは、あなたをどう扱っていいやら、皆目見当もつかんのです」",
-      "en": "",
+      "en": "\"Forgive me, my lady. I... none of us have the faintest notion how to treat someone like you.\"",
       "tags": []
     },
     {
@@ -2352,7 +2352,7 @@
       "speaker_en": "",
       "jp": "「わしらは……あなたのような[ブ　ル　ー　ブ　ラ　ッ　ド,5]高貴な青い血と\\n働いたことなど……ただの一度も……」",
       "jp_plain": "「わしらは……あなたのようなブルーブラッドと働いたことなど……ただの一度も……」",
-      "en": "",
+      "en": "\"Not once in our lives have the likes of us ever worked beside noble blue blood like yourself...\"",
       "tags": []
     },
     {
@@ -2364,7 +2364,7 @@
       "speaker_en": "",
       "jp": "もごもごと口の中で言い訳を続けるブラウン老人は、\\n私が憧れる専門家の姿ではなかった。",
       "jp_plain": "もごもごと口の中で言い訳を続けるブラウン老人は、私が憧れる専門家の姿ではなかった。",
-      "en": "",
+      "en": "Muttering excuses under his breath, Old Man Brown was no longer the proud craftsman I had admired.",
       "tags": []
     },
     {
@@ -2376,7 +2376,7 @@
       "speaker_en": "",
       "jp": "貴族の名に怯える小さな老人……",
       "jp_plain": "貴族の名に怯える小さな老人……",
-      "en": "",
+      "en": "Just a small old man cowering before an aristocratic name...",
       "tags": []
     },
     {
@@ -2388,7 +2388,7 @@
       "speaker_en": "",
       "jp": "なんだか心がとてもつらい。いたたまれない。\\nたまらない無力感がある。",
       "jp_plain": "なんだか心がとてもつらい。いたたまれない。たまらない無力感がある。",
-      "en": "",
+      "en": "My chest ached unbearably. I didn't know where to put myself. An overwhelming helplessness washed over me.",
       "tags": []
     },
     {
@@ -2400,7 +2400,7 @@
       "speaker_en": "",
       "jp": "瑠璃川の名を持つ限り、私はそういう風にしか見てもらえない。\\nそれでも。私は微笑まなくてはいけない。",
       "jp_plain": "瑠璃川の名を持つ限り、私はそういう風にしか見てもらえない。それでも。私は微笑まなくてはいけない。",
-      "en": "",
+      "en": "So long as I bore the name Rurikawa, this was the only way anyone would ever look at me. Even so, I had to keep smiling.",
       "tags": []
     },
     {
@@ -2412,7 +2412,7 @@
       "speaker_en": "",
       "jp": "ここは仕事場で、これからも働く場所だから。",
       "jp_plain": "ここは仕事場で、これからも働く場所だから。",
-      "en": "",
+      "en": "This was my workplace—the place where I had to go on working.",
       "tags": []
     },
     {
@@ -2424,7 +2424,7 @@
       "speaker_en": "",
       "jp": "「ブラウンさん、私は他のところで仕事をします。\\nでは、また次の機会に、ご指導ご鞭撻をお願いします。\\nカレン、行きましょう」",
       "jp_plain": "「ブラウンさん、私は他のところで仕事をします。では、また次の機会に、ご指導ご鞭撻をお願いします。カレン、行きましょう」",
-      "en": "",
+      "en": "\"Mr. Brown, I shall attend to duties elsewhere. Until next time, I look forward to your instruction. Come, Karen.\"",
       "tags": []
     },
     {
@@ -2436,7 +2436,7 @@
       "speaker_en": "",
       "jp": "「は、はいっ」",
       "jp_plain": "「は、はいっ」",
-      "en": "",
+      "en": "\"Y-Yes, ma'am.\"",
       "tags": []
     },
     {
@@ -2448,7 +2448,7 @@
       "speaker_en": "",
       "jp": "……私は、今、メイドらしかっただろうか。\\nそれとも、元貴族の瑠璃川だったのだろうか。",
       "jp_plain": "……私は、今、メイドらしかっただろうか。それとも、元貴族の瑠璃川だったのだろうか。",
-      "en": "",
+      "en": "...Just now, had I acted like a maid? Or like a former noblewoman of House Rurikawa?",
       "tags": []
     },
     {
@@ -2460,7 +2460,7 @@
       "speaker_en": "",
       "jp": "もうわからないが、この場を離れる足取りが早くならないように、それだけは気を配った……。",
       "jp_plain": "もうわからないが、この場を離れる足取りが早くならないように、それだけは気を配った……。",
-      "en": "",
+      "en": "I no longer knew. I took care only that my footsteps did not quicken as I walked away...",
       "tags": []
     }
   ]
