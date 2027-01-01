@@ -141,7 +141,63 @@ def build_scenarios(extracted_root: Path, staging_dir: Path, work_dir: Path, glo
     print(f"Rebuilt {rebuilt_count} scenario .scn files ({translated_lines_total} translated lines)")
 
 
-def build_ui_and_engine_overrides(extracted_root: Path, staging_dir: Path, include_ui_graphics: bool):
+def tjs_escape(s: str) -> str:
+    return (
+        s.replace("\\", "\\\\")
+        .replace('"', '\\"')
+        .replace("\r", "")
+        .replace("\n", "\\n")
+    )
+
+
+def norm_jp_preview_key(s: str) -> str:
+    s = re.sub(r"%[^;]*;", "", s)
+    s = re.sub(r"\[[^\]]*\]", "", s)
+    s = s.replace("\\n", "").replace("\n", "").replace("\r", "")
+    s = re.sub(r"[\s\u3000…]+", "", s)
+    return s
+
+
+def build_save_preview_map(staging_dir: Path, glossary: dict) -> None:
+    """Emit lazy-loaded en_savepreview.tjs so pre-patch Japanese saves & Continue
+    popups automatically translate their stored JP chapter title and lastText preview.
+    """
+    scn_dir = TRANSLATIONS_DIR / "scenarios"
+    title_map = dict(glossary.get("chapter_titles", {}))
+    prefix_map: dict[str, str] = {}
+    for tr_path in sorted(scn_dir.glob("*.json")):
+        tr = json.loads(tr_path.read_text(encoding="utf-8"))
+        for e in tr.get("entries", []):
+            en = (e.get("en") or "").strip()
+            jp = (e.get("jp") or "").strip()
+            if not en or not jp:
+                continue
+            plain_en = strip_tags(en)
+            key = norm_jp_preview_key(jp)
+            if not key:
+                continue
+            # Store 12-char normalized prefix (and full short lines) for fast lookup
+            k12 = key[:12]
+            if k12 not in prefix_map:
+                prefix_map[k12] = plain_en
+            if len(key) < 12 and key not in prefix_map:
+                prefix_map[key] = plain_en
+
+    lines = [
+        "// Auto-generated English preview map for pre-patch Japanese saves / Continue popups",
+        "global._enSaveTitleMap = %[",
+    ]
+    for k, v in title_map.items():
+        lines.append(f'\t"{tjs_escape(k)}" => "{tjs_escape(v)}",')
+    lines.append("];")
+    lines.append("global._enSavePreviewMap = %[")
+    for k, v in prefix_map.items():
+        lines.append(f'\t"{tjs_escape(k)}" => "{tjs_escape(v)}",')
+    lines.append("];")
+    write_utf16le(staging_dir / "en_savepreview.tjs", "\n".join(lines) + "\n")
+
+
+def build_ui_and_engine_overrides(extracted_root: Path, staging_dir: Path, include_ui_graphics: bool, glossary: dict | None = None):
     # 1. Copy translated UI files from translations/ui/en/
     ui_en_dir = TRANSLATIONS_DIR / "ui" / "en"
     copied = 0
@@ -403,11 +459,65 @@ addKagHookCallback("onKAGSetupMenuVisible", function(kag) {
 				return global._enOrigInputString(c2, p2, initial);
 			};
 		}
+		// Localize pre-patch Japanese save & Continue popup chapter titles and preview text on the fly
+		if (typeof global._enSavePreviewHooked == "undefined" && typeof global.SystemConfig == "Object" && typeof SystemConfig.qlpopupTextMap == "Object") {
+			global._enSavePreviewHooked = true;
+			global._enEnsureSavePreviewMap = function() {
+				if (typeof global._enSavePreviewMap == "undefined") {
+					try { Scripts.execStorage("en_savepreview.tjs"); } catch (e) {}
+				}
+			};
+			global._enTranslateSaveTitle = function(t) {
+				if (typeof t != "String" || t == "") return t;
+				global._enEnsureSavePreviewMap();
+				if (typeof global._enSaveTitleMap == "Object" && global._enSaveTitleMap[t] !== void) {
+					return global._enSaveTitleMap[t];
+				}
+				return t;
+			};
+			global._enTranslateSaveText = function(t) {
+				if (typeof t != "String" || t == "") return t;
+				// Fast path: pure ASCII needs no lookup
+				var hasNonAscii = false;
+				for (var i = 0; i < t.length; i++) {
+					if (#(t.charAt(i)) > 0x7F) { hasNonAscii = true; break; }
+				}
+				if (!hasNonAscii) return t;
+				global._enEnsureSavePreviewMap();
+				if (typeof global._enSavePreviewMap != "Object") return t;
+				var norm = t.replace(/[\r\n\t 　…]+/g, "");
+				var k = norm.length > 12 ? norm.substr(0, 12) : norm;
+				if (global._enSavePreviewMap[k] !== void) {
+					return global._enSavePreviewMap[k];
+				}
+				return t;
+			};
+			var qm = SystemConfig.qlpopupTextMap;
+			global._enOrigQlTitle = qm.title;
+			qm.title = function(info) {
+				var v = "";
+				if (typeof global._enOrigQlTitle == "Object") v = global._enOrigQlTitle(info);
+				else if (info !== void && info !== null && typeof global._enOrigQlTitle == "String") v = info[global._enOrigQlTitle];
+				else if (info !== void && info !== null) v = info.title;
+				return global._enTranslateSaveTitle(v);
+			};
+			global._enOrigQlText = qm.text;
+			qm.text = function(info) {
+				var v = "";
+				if (typeof global._enOrigQlText == "Object") v = global._enOrigQlText(info);
+				else if (info !== void && info !== null) v = (info.comment != "" ? info.comment : info.lastText);
+				return global._enTranslateSaveText(v);
+			};
+		}
 	} catch (e) {}
 }, 1);
 """
     write_utf16le(staging_dir / "custom.tjs", custom_text + en_hook)
     copied += 1
+
+    if glossary is not None:
+        build_save_preview_map(staging_dir, glossary)
+        copied += 1
 
     # 3. Patch default.tjs for English UI strings (speed sample, color picker, stream notice, English font sizing)
     default_src = next((extracted_root / "_hxv4_hash" / "F051058EFED71C42").glob("0000006f_*.txt"))
@@ -491,7 +601,7 @@ def main():
         d.mkdir(parents=True, exist_ok=True)
 
     build_scenarios(args.extracted, staging_dir, work_dir, glossary, args.include_untranslated)
-    build_ui_and_engine_overrides(args.extracted, staging_dir, include_ui_graphics=not args.no_ui_graphics)
+    build_ui_and_engine_overrides(args.extracted, staging_dir, include_ui_graphics=not args.no_ui_graphics, glossary=glossary)
 
     exe_path = args.game_dir / "maid01.exe"
     data_xp3 = args.game_dir / "data.xp3"
