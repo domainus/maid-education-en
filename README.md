@@ -1,12 +1,12 @@
 # Maid Education — English Translation Patch
 
-Lightweight (~9.4 MB), holistic, single-file drag-and-drop English translation patch for **メイド教育。―没落貴族・瑠璃川椿とメイドたち―** (*Maid Education: Fallen Aristocrat Tsubaki Rurikawa and the Maids*, Kyockcho-kyoku / Purple software, v1.02).
+Lightweight (~10 MB), holistic, single-file drag-and-drop English translation patch for **メイド教育。―没落貴族・瑠璃川椿とメイドたち―** (*Maid Education: Fallen Aristocrat Tsubaki Rurikawa and the Maids*, Kyockcho-kyoku / Purple software, v1.02).
 
 ## Coverage (v1.0)
 
-- **Main Story & All H-Scenes:** 100% translated — all **49 / 49 scenarios** (**7,588 / 7,588 lines**) across the Prologue and Chapters 1–4, with all 44 speaker names and chapter titles localized.
-- **UI Text & Engine:** Window title, version string (`1.02 [EN v1.0]`), all help/tips text, Config sample text, Standing Gallery text editor, BGM track list, native English space-delimited word wrapping (`global.LanguageWordBreaks = [ 0 ]`), English font sizing, and the full Win32 menu bar (`File`, `Display`, `Controls`, `Text`, `Help`).
-- **Baked UI Graphics (`uipsd/*.pimg`):** Reproducibly localized at build time across all 7 Japanese UI screens (**187 textures** across `dialog.pimg`, `file.pimg`, `option.pimg`, `extra.pimg`, `extra_cgview.pimg`, `extra_stand.pimg`, and `extra_voice.pimg`, including all confirmation dialogs, Save/Load plates, Config tabs, and the 29-label Keyboard Shortcuts diagram). Already-English `.pimg` screens (`title`, `message`, `bgmtitle`, `backlog`) are left untouched in `data.xp3` to keep the patch minimal.
+- **Main Story & All H-Scenes:** 100% translated — all **49 / 49 scenarios** (**7,588 / 7,588 lines**) across the Prologue and Chapters 1–4, with all 44 speaker names and chapter titles localized and pixel-verified to fit cleanly within the 3-line textbox.
+- **UI Text, New Game Choice & Win32 Menus:** Window title, version string (`1.02 [EN v1.0]`), New Game Poiman voice selection (`custom.ks`), confirmation/quick-save messages, all help/tips text, Config sample text, Standing Gallery text editor, BGM track list, native English space-delimited word wrapping (`global.LanguageWordBreaks = [ 0 ]`), English font sizing, and all 80 Win32 menu bar items (`File`, `Display`, `Controls`, `Text`, `Help`).
+- **Baked UI Graphics (`*.pimg`):** Reproducibly localized at build time across all 8 Japanese UI/boot screens (**189 textures** across `warning.pimg`, `dialog.pimg`, `file.pimg`, `option.pimg`, `extra.pimg`, `extra_cgview.pimg`, `extra_stand.pimg`, and `extra_voice.pimg`, including the boot warning screen, all confirmation dialogs, Save/Load plates, Config tabs, and the 29-label Keyboard Shortcuts diagram). Already-English `.pimg` screens (`title`, `message`, `bgmtitle`, `backlog`) are left untouched in `data.xp3` to keep the patch minimal.
 
 ## Install (Drag & Drop)
 

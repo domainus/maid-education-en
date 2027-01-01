@@ -279,6 +279,31 @@ addKagHookCallback("onKAGSetupMenuVisible", function(kag) {
 		"バージョン情報(F1)" => "About (F1)",
 	];
 	global._enPatchWalkMenu(kag.menu, enMenuMap);
+	// Also localize fallback/notification confirmation dialog strings
+	try {
+		if (typeof global.SystemConfig == "Object" && typeof SystemConfig.ConfirmDialogMessages == "Object") {
+			var m = SystemConfig.ConfirmDialogMessages;
+			m.AskTitle = "Return to Title?";
+			m.AskExit = "Exit the game?";
+			m.AskInit = "Reset all settings to defaults?";
+			m.AskLoad = "Load this data?";
+			m.AskSave = "Save here?";
+			m.AskOverwrite = "Overwrite this data?";
+			m.AskQSave = "Quick-save here?";
+			m.AskQLoad = "Quick-load data?";
+			m.DoneQSave = "Quick-saved.";
+			m.DoneQLoad = "Quick-loaded.";
+			m.AskBackTo = "Return to the previous choice?";
+			m.AskNext = "Skip to the next choice?";
+			m.AskJump = "Jump to this line?";
+			m.AskQuitReplay = "Exit scene replay?";
+			m.AskPrevScn = "Return to the previous scene?";
+			m.AskNextScn = "Skip to the next scene?";
+			m.AskCopy = "Copy data here?";
+			m.AskMove = "Swap data here?";
+			m.AskDelete = "Delete this data?";
+		}
+	} catch (e) {}
 }, 1);
 """
     write_utf16le(staging_dir / "custom.tjs", custom_text + en_hook)
@@ -313,7 +338,20 @@ addKagHookCallback("onKAGSetupMenuVisible", function(kag) {
     write_utf16le(staging_dir / "config.tjs", config_text)
     copied += 1
 
-    # 5. Generate and stage localized UI .pimg graphics (dialog, file, option, extra)
+    # 5. Patch custom.ks New Game Poiman voice selection prompt
+    custom_ks_src = next((extracted_root / "_hxv4_hash" / "F051058EFED71C42").glob("0000006d_*.txt"))
+    custom_ks_text = custom_ks_src.read_bytes()[2:].decode("utf-16le")
+    ks_replacements = [
+        ('text="ポイマンの音声を再生する"', 'text="Play Poiman\'s voice"'),
+        ('text="ポイマンの音声を再生しない"', 'text="Mute Poiman\'s voice"'),
+    ]
+    for old, new in ks_replacements:
+        assert old in custom_ks_text, f"Missing expected custom.ks string: {old}"
+        custom_ks_text = custom_ks_text.replace(old, new)
+    write_utf16le(staging_dir / "custom.ks", custom_ks_text)
+    copied += 1
+
+    # 6. Generate and stage localized UI .pimg graphics (dialog, file, option, extra*, warning)
     if include_ui_graphics:
         ui_pimg_out = REPO_ROOT / "work" / "ui_pimg_out"
         subprocess.run(

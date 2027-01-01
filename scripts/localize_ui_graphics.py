@@ -25,6 +25,7 @@ PACKER_BIN = REPO_ROOT / "src" / "patch_packer" / "target" / "release" / "maid-p
 
 DIR_UIPSD = "AF5FB0494CCF915F"
 DIR_FONT = "122C5CA31EF46C1F"
+DIR_SYSIMG = "6B00759063C1F50E"
 
 
 def load_font(extracted_root: Path, bold: bool = False, size: int = 20) -> ImageFont.FreeTypeFont:
@@ -639,6 +640,66 @@ def localize_extra_voice(extracted_root: Path, work_dir: Path, out_pimg: Path):
     subprocess.run([str(PACKER_BIN), "patch-pimg", str(src_bin), str(repl_dir), str(out_pimg)], check=True)
 
 
+def localize_warning_screen(extracted_root: Path, work_dir: Path, out_pimg: Path):
+    from PIL import ImageFilter
+
+    src_bin = next((extracted_root / "_hxv4_hash" / DIR_SYSIMG).glob("00000046_*.bin"))
+    dump_dir = work_dir / "warning_dump"
+    repl_dir = work_dir / "warning_repl"
+    for d in (dump_dir, repl_dir):
+        if d.exists():
+            shutil.rmtree(d)
+        d.mkdir(parents=True)
+
+    subprocess.run([str(PACKER_BIN), "dump-pimg", str(src_bin), str(dump_dir)], check=True)
+
+    def render_glow_text(size: tuple[int, int], lines: list[str], font_size: int, bold: bool = False, line_gap: int = 16) -> Image.Image:
+        # Render white text with subtle dark drop shadow matching the original warning.pimg style
+        shadow = Image.new("RGBA", size, (0, 0, 0, 0))
+        fg = Image.new("RGBA", size, (0, 0, 0, 0))
+        sdraw = ImageDraw.Draw(shadow)
+        fdraw = ImageDraw.Draw(fg)
+        font = load_font(extracted_root, bold=bold, size=font_size)
+        # Shrink font if any line exceeds width - 24
+        while font_size > 16:
+            font = load_font(extracted_root, bold=bold, size=font_size)
+            if all((fdraw.textbbox((0, 0), ln, font=font)[2] - fdraw.textbbox((0, 0), ln, font=font)[0]) <= size[0] - 24 for ln in lines):
+                break
+            font_size -= 1
+        metrics = [fdraw.textbbox((0, 0), ln, font=font) for ln in lines]
+        total_h = sum((b[3] - b[1]) for b in metrics) + line_gap * (len(lines) - 1)
+        y = (size[1] - total_h) / 2.0
+        for ln, b in zip(lines, metrics):
+            tw, th = b[2] - b[0], b[3] - b[1]
+            x = (size[0] - tw) / 2.0 - b[0]
+            yy = y - b[1]
+            for ox, oy in ((-1, 0), (1, 0), (0, -1), (0, 1), (0, 2)):
+                sdraw.text((x + ox, yy + oy), ln, font=font, fill=(20, 18, 22, 160))
+            fdraw.text((x, yy), ln, font=font, fill=(252, 252, 254, 255))
+            y += th + line_gap
+        shadow = shadow.filter(ImageFilter.GaussianBlur(radius=2.2))
+        return Image.alpha_composite(shadow, fg)
+
+    im0 = Image.open(dump_dir / "res_000.png")
+    render_glow_text(im0.size, ["WARNING"], font_size=40, bold=True).save(repl_dir / "res_000.png")
+
+    im1 = Image.open(dump_dir / "res_001.png")
+    render_glow_text(
+        im1.size,
+        [
+            "Distributing or streaming this work online without permission from the rights holder is illegal copyright infringement.",
+            "",
+            "Downloading material known to be illegally distributed does not qualify as private copying and is also illegal.",
+            "Thank you for your understanding and cooperation.",
+        ],
+        font_size=26,
+        bold=False,
+        line_gap=14,
+    ).save(repl_dir / "res_001.png")
+
+    subprocess.run([str(PACKER_BIN), "patch-pimg", str(src_bin), str(repl_dir), str(out_pimg)], check=True)
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--extracted", type=Path, default=DEFAULT_EXTRACTED)
@@ -654,6 +715,7 @@ def main():
     localize_extra_cgview(args.extracted, work_dir, args.out_dir / "extra_cgview.pimg")
     localize_extra_stand(args.extracted, work_dir, args.out_dir / "extra_stand.pimg")
     localize_extra_voice(args.extracted, work_dir, args.out_dir / "extra_voice.pimg")
+    localize_warning_screen(args.extracted, work_dir, args.out_dir / "warning.pimg")
 
 
 if __name__ == "__main__":

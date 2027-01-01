@@ -24,6 +24,32 @@ def main():
     warnings = []
     errors = []
 
+    # Optional pixel line-wrap check using the game's embedded font (32px, max 3 lines in 1155px box)
+    wrap_font = None
+    try:
+        from PIL import ImageFont
+        font_matches = list((REPO_ROOT / "extracted" / "data" / "_hxv4_hash" / "122C5CA31EF46C1F").glob("00000024_*.otf"))
+        if font_matches:
+            wrap_font = ImageFont.truetype(str(font_matches[0]), 32)
+    except Exception:
+        pass
+
+    def wrapped_line_count(text: str) -> int:
+        clean = re.sub(r"%[^;]*;", "", text)
+        lines = 0
+        for para in clean.split("\\n"):
+            cur = ""
+            for w in para.split(" "):
+                cand = w if not cur else (cur + " " + w)
+                if wrap_font.getlength(cand) <= 1155:
+                    cur = cand
+                else:
+                    if cur:
+                        lines += 1
+                    cur = w
+            lines += 1
+        return lines
+
     print(f"{'Scenario':28s} {'Done':>6s} / {'Total':<6s} {'Pct':>6s}")
     print("-" * 52)
     for fn in files:
@@ -47,8 +73,17 @@ def main():
             # KiriKiri PSB scripts require literal \\n (not raw 0x0A newline)
             if "\n" in en or "\r" in en:
                 errors.append(f"{fn.name}#{e['id']}: raw newline in EN (use literal \\\\n): {en[:60]!r}")
-            # Check extremely long single text box (>260 chars may overflow 4 lines)
-            if len(en) > 260:
+            # Check balanced quotes and parens
+            if en.count('"') % 2 != 0:
+                errors.append(f"{fn.name}#{e['id']}: unbalanced double quotes: {en[:60]!r}")
+            if en.count("(") != en.count(")"):
+                errors.append(f"{fn.name}#{e['id']}: unbalanced parentheses: {en[:60]!r}")
+            # Check pixel line wrap (max 3 lines in 1189x156 textbox at 32px)
+            if wrap_font is not None:
+                nlines = wrapped_line_count(en)
+                if nlines > 3:
+                    warnings.append(f"{fn.name}#{e['id']}: wraps to {nlines} lines at 32px: {en[:60]!r}")
+            elif len(en) > 260:
                 warnings.append(f"{fn.name}#{e['id']}: long line ({len(en)} chars): {en[:60]!r}")
 
         total_lines += len(entries)
