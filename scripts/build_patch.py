@@ -161,6 +161,12 @@ def build_ui_and_engine_overrides(extracted_root: Path, staging_dir: Path, inclu
 // word_break = 0 enables proper English space-delimited word wrapping in TextRender/LangRender & Backlog.
 global.LanguageWordBreaks = [ 0 ];
 global.LanguageWidthTimeScales = [ 1 ];
+try {
+	if (typeof global.SystemConfig == "Object") {
+		SystemConfig.gameContSuspendBootAskMessage = "Skip the title screen and continue from where you last left off?";
+		SystemConfig.EmergencyRebootFailed = "Failed to load resume data. Starting normally.";
+	}
+} catch (e) {}
 
 global._enPatchWalkMenu = function(item, enMenuMap) {
 	if (item === void || item === null) return;
@@ -279,29 +285,123 @@ addKagHookCallback("onKAGSetupMenuVisible", function(kag) {
 		"バージョン情報(F1)" => "About (F1)",
 	];
 	global._enPatchWalkMenu(kag.menu, enMenuMap);
-	// Also localize fallback/notification confirmation dialog strings
+	// Also localize Continue prompt, ConfirmDialogMessages, About title, GetSystemLangMessage, askYesNo & inputString
 	try {
-		if (typeof global.SystemConfig == "Object" && typeof SystemConfig.ConfirmDialogMessages == "Object") {
-			var m = SystemConfig.ConfirmDialogMessages;
-			m.AskTitle = "Return to Title?";
-			m.AskExit = "Exit the game?";
-			m.AskInit = "Reset all settings to defaults?";
-			m.AskLoad = "Load this data?";
-			m.AskSave = "Save here?";
-			m.AskOverwrite = "Overwrite this data?";
-			m.AskQSave = "Quick-save here?";
-			m.AskQLoad = "Quick-load data?";
-			m.DoneQSave = "Quick-saved.";
-			m.DoneQLoad = "Quick-loaded.";
-			m.AskBackTo = "Return to the previous choice?";
-			m.AskNext = "Skip to the next choice?";
-			m.AskJump = "Jump to this line?";
-			m.AskQuitReplay = "Exit scene replay?";
-			m.AskPrevScn = "Return to the previous scene?";
-			m.AskNextScn = "Skip to the next scene?";
-			m.AskCopy = "Copy data here?";
-			m.AskMove = "Swap data here?";
-			m.AskDelete = "Delete this data?";
+		if (typeof global.SystemConfig == "Object") {
+			SystemConfig.gameContSuspendBootAskMessage = "Skip the title screen and continue from where you last left off?";
+			SystemConfig.EmergencyRebootFailed = "Failed to load resume data. Starting normally.";
+			if (typeof SystemConfig.ConfirmDialogMessages == "Object") {
+				var m = SystemConfig.ConfirmDialogMessages;
+				m.AskTitle = "Return to Title?";
+				m.AskExit = "Exit the game?";
+				m.AskInit = "Reset all settings to defaults?";
+				m.AskLoad = "Load this data?";
+				m.AskSave = "Save here?";
+				m.AskOverwrite = "Overwrite this data?";
+				m.AskQSave = "Quick-save here?";
+				m.AskQLoad = "Quick-load data?";
+				m.DoneQSave = "Quick-saved.";
+				m.DoneQLoad = "Quick-loaded.";
+				m.AskBackTo = "Return to the previous choice?";
+				m.AskNext = "Skip to the next choice?";
+				m.AskJump = "Jump to this line?";
+				m.AskQuitReplay = "Exit scene replay?";
+				m.AskPrevScn = "Return to the previous scene?";
+				m.AskNextScn = "Skip to the next scene?";
+				m.AskCopy = "Copy data here?";
+				m.AskMove = "Move data here?";
+				m.AskSwap = "Swap these two save slots?";
+				m.AskDelete = "Delete this data?";
+				m.AskTryFirst = "Save data mismatch detected.\nRestart from the beginning of this scene?";
+				m.AskStartFail = "Save data mismatch detected.\nRestart from the beginning of this scene?";
+				m.AskJumpFirst = "Cannot jump to that position.\nStart from the beginning of this scene?";
+				m.AskLabelChanged = "Scenario data has changed.\nIgnore and resume anyway?";
+				m.AskBackOne = "Return to the previous line?";
+				m.AskFusenInit = "Reset all bookmarks?";
+			}
+		}
+		if (typeof kag.aboutDialogConfig == "Object" && kag.aboutDialogConfig !== null) {
+			kag.aboutDialogConfig.title = "About";
+		}
+		if (typeof global._enOrigGetSysLang == "undefined" && typeof global.GetSystemLangMessage == "Object") {
+			global._enOrigGetSysLang = global.GetSystemLangMessage;
+			global._enSysLangMap = %[
+				"DialogOK" => "OK",
+				"DialogCancel" => "Cancel",
+				"SaveCommentDialog" => "Edit Comment (${num})",
+				"EditStickyLabelComment" => "Comment:",
+				"EditStickyLabelIcon" => "Icon:",
+				"PanicModeConfirm" => "Confirm",
+				"PanicModeExit" => "Exit the game?",
+				"PanicModeMenu1" => "&Edit",
+				"PanicModeMenu3" => "&View",
+				"LangChangeConfirm" => "Return to the title screen to apply changes?",
+				"GamePadFailed" => "Could not enable gamepad because the plugin is not loaded.",
+				"MenuTreeSeparator" => " / ",
+			];
+			global.GetSystemLangMessage = function(key, def) {
+				if (typeof key == "String" && global._enSysLangMap[key] !== void) {
+					return global._enSysLangMap[key];
+				}
+				return global._enOrigGetSysLang(key, def);
+			};
+		}
+		if (typeof global._enOrigAskYesNo == "undefined" && typeof global.askYesNo == "Object") {
+			global._enOrigAskYesNo = global.askYesNo;
+			global._enAskExactMap = %[
+				"タイトル画面を飛ばして前回終了時の状態に復帰しますか？" => "Skip the title screen and continue from where you last left off?",
+				"ボイス登録しますか？" => "Add this voice to Favorites?",
+				"クイックセーブしました" => "Quick-saved.",
+				"クイックロードしました" => "Quick-loaded.",
+				"シナリオのラベル位置変更が検出されました。不整合の可能性がありますがそのまま再開しますか？" => "Scenario label positions changed.\nThere may be a mismatch. Resume anyway?",
+				"シナリオのラベル不整合が検出されました。正常動作は保障されませんが、該当シナリオの冒頭から再開しますか？" => "Scenario label mismatch detected.\nRestart from the beginning of this scenario?",
+				"セーブデータの不整合が検出されました。正常動作は保障されませんが、該当シナリオの冒頭から再開しますか？" => "Save data mismatch detected.\nRestart from the beginning of this scenario?",
+				"error:セーブデータの不整合が検出されました。正常動作は保障されませんが。該当シーンの冒頭から再開しますか？" => "Save data mismatch detected.\nRestart from the beginning of this scene?",
+				"変更を反映するにはタイトル画面に戻る必要があります。よろしいですか？" => "Return to the title screen to apply changes?",
+			];
+			global._enCapMap = %[
+				"確認" => "Confirm",
+				"通知" => "Notice",
+			];
+			global.askYesNo = function(msg, cap, yesfunc, nofunc, param, done) {
+				var c2 = (typeof cap == "String" && global._enCapMap[cap] !== void) ? global._enCapMap[cap] : cap;
+				var m2 = msg;
+				if (typeof msg == "String") {
+					var mappedByDialog = false;
+					try {
+						if (typeof global.MyYesNoDialog == "Object" && MyYesNoDialog.instance !== void && MyYesNoDialog.instance.yesnoMap[msg] !== void) {
+							mappedByDialog = true;
+						}
+					} catch (e) {}
+					if (!mappedByDialog) {
+						if (global._enAskExactMap[msg] !== void) {
+							m2 = global._enAskExactMap[msg];
+						} else if (msg.indexOf("まで戻りますか?") >= 0) {
+							m2 = "Return to this line?\n" + msg.replace("まで戻りますか?", "");
+						} else if (msg.indexOf("まで移動できません。") >= 0) {
+							m2 = "Could not jump to the saved position.\nRestart from the beginning of this scenario?";
+						}
+					}
+				}
+				return global._enOrigAskYesNo(m2, c2, yesfunc, nofunc, param, done);
+			};
+		}
+		if (typeof global._enOrigInputString == "undefined" && typeof System.inputString == "Object") {
+			global._enOrigInputString = System.inputString;
+			System.inputString = function(caption, prompt, initial) {
+				var c2 = caption;
+				var p2 = prompt;
+				if (typeof c2 == "String") {
+					if (c2 == "拡大割合指定") c2 = "Custom Zoom";
+					else if (c2 == "カラー値を入力") c2 = "Enter Color Value";
+					else if (c2.indexOf("のコメントを編集") >= 0) c2 = "Edit Save Comment (" + c2.replace("のコメントを編集", "").trim() + ")";
+				}
+				if (typeof p2 == "String") {
+					if (p2 == "0(内接)～100(外接)を入力") p2 = "Enter a value from 0 (Fit) to 100 (Fill):";
+					else if (p2.indexOf("のコメントを編集") >= 0) p2 = "Edit comment for slot " + p2.replace("のコメントを編集", "").trim() + ":";
+				}
+				return global._enOrigInputString(c2, p2, initial);
+			};
 		}
 	} catch (e) {}
 }, 1);
